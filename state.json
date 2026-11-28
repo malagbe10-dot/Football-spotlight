@@ -164,7 +164,8 @@
     "fdgoal-559612-2-4",
     "fdgoal-559612-2-5",
     "fdgoal-564759-1-2",
-    "fdgoal-560653-1-2"
+    "fdgoal-560653-1-2",
+    "fdgoal-565870-1-0"
   ],
   "history": [
     {
@@ -1562,6 +1563,14 @@
       "message": "⚽ BUUUT ! Aston Villa marque.\n\n📊 Ipswich Town 1 - 2 Aston Villa\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560653-1-2.png",
       "date": "2026-11-28T18:03:50.967762+00:00"
+    },
+    {
+      "id": "fdgoal-565870-1-0",
+      "type": "event",
+      "title": "Stuttgart 1 - 0 Frankfurt",
+      "message": "⚽ BUUUT ! Stuttgart marque.\n\n📊 Stuttgart 1 - 0 Frankfurt\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565870-1-0.png",
+      "date": "2026-11-28T18:17:40.459322+00:00"
     }
   ],
   "feed_health": {
@@ -1786,7 +1795,7 @@
       2
     ],
     "565870": [
-      0,
+      1,
       0
     ],
     "560653": [
@@ -2375,8 +2384,13 @@
       "h": "Ipswich Town",
       "a": "Aston Villa",
       "n": 3
+    },
+    {
+      "h": "Stuttgart",
+      "a": "Frankfurt",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-11-28T18:13:40.516772+00:00",
+  "apif_urgent": "2026-11-28T18:27:35.450844+00:00",
   "_cap_logged": "2026-11-28"
 }
