@@ -168,7 +168,11 @@
     "fdgoal-565870-1-0",
     "fdgoal-564759-1-3",
     "fdgoal-565870-1-1",
-    "fdgoal-558514-1-2"
+    "fdgoal-558514-1-2",
+    "fdgoal-564759-2-3",
+    "fdgoal-565870-2-1",
+    "fdgoal-560653-2-2",
+    "fdgoal-565870-2-2"
   ],
   "history": [
     {
@@ -1598,6 +1602,38 @@
       "message": "⚽ BUUUT ! Torino marque.\n\n📊 Torino 1 - 2 Lazio\n🏆 Serie A\n\n#Football #SerieA #Direct",
       "image": "cards/fdgoal-558514-1-2.png",
       "date": "2026-11-28T18:29:10.875820+00:00"
+    },
+    {
+      "id": "fdgoal-564759-2-3",
+      "type": "event",
+      "title": "Elche 2 - 3 Atleti",
+      "message": "⚽ BUUUT ! Elche marque.\n\n📊 Elche 2 - 3 Atleti\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564759-2-3.png",
+      "date": "2026-11-28T18:46:48.881192+00:00"
+    },
+    {
+      "id": "fdgoal-565870-2-1",
+      "type": "event",
+      "title": "Stuttgart 2 - 1 Frankfurt",
+      "message": "⚽ BUUUT ! Stuttgart marque.\n\n📊 Stuttgart 2 - 1 Frankfurt\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565870-2-1.png",
+      "date": "2026-11-28T18:50:38.585724+00:00"
+    },
+    {
+      "id": "fdgoal-560653-2-2",
+      "type": "event",
+      "title": "Ipswich Town 2 - 2 Aston Villa",
+      "message": "⚽ BUUUT ! Ipswich Town marque.\n\n📊 Ipswich Town 2 - 2 Aston Villa\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560653-2-2.png",
+      "date": "2026-11-28T18:50:43.822053+00:00"
+    },
+    {
+      "id": "fdgoal-565870-2-2",
+      "type": "event",
+      "title": "Stuttgart 2 - 2 Frankfurt",
+      "message": "⚽ BUUUT ! Frankfurt marque.\n\n📊 Stuttgart 2 - 2 Frankfurt\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565870-2-2.png",
+      "date": "2026-11-28T18:59:31.175114+00:00"
     }
   ],
   "feed_health": {
@@ -1818,15 +1854,15 @@
       2
     ],
     "564759": [
-      1,
+      2,
       3
     ],
     "565870": [
-      1,
-      1
+      2,
+      2
     ],
     "560653": [
-      1,
+      2,
       2
     ]
   },
@@ -2431,8 +2467,28 @@
       "h": "Torino",
       "a": "Lazio",
       "n": 3
+    },
+    {
+      "h": "Elche",
+      "a": "Atleti",
+      "n": 5
+    },
+    {
+      "h": "Stuttgart",
+      "a": "Frankfurt",
+      "n": 3
+    },
+    {
+      "h": "Ipswich Town",
+      "a": "Aston Villa",
+      "n": 4
+    },
+    {
+      "h": "Stuttgart",
+      "a": "Frankfurt",
+      "n": 4
     }
   ],
-  "apif_urgent": "2026-11-28T18:39:05.400948+00:00",
+  "apif_urgent": "2026-11-28T19:09:26.393591+00:00",
   "_cap_logged": "2026-11-28"
 }
