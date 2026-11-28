@@ -180,7 +180,10 @@
     "fdgoal-559614-1-0",
     "fdgoal-559620-2-1",
     "fdgoal-564762-0-1",
-    "fdgoal-558518-2-0"
+    "fdgoal-558518-2-0",
+    "fdgoal-558518-3-0",
+    "fdgoal-559617-1-0",
+    "fdgoal-558518-4-0"
   ],
   "history": [
     {
@@ -1706,6 +1709,30 @@
       "message": "⚽ BUUUT ! Inter marque.\n\n📊 Inter 2 - 0 Genoa\n🏆 Serie A\n\n#Football #SerieA #Direct",
       "image": "cards/fdgoal-558518-2-0.png",
       "date": "2026-11-28T20:33:37.603966+00:00"
+    },
+    {
+      "id": "fdgoal-558518-3-0",
+      "type": "event",
+      "title": "Inter 3 - 0 Genoa",
+      "message": "⚽ BUUUT ! Inter marque.\n\n📊 Inter 3 - 0 Genoa\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558518-3-0.png",
+      "date": "2026-11-28T20:37:39.012779+00:00"
+    },
+    {
+      "id": "fdgoal-559617-1-0",
+      "type": "event",
+      "title": "Le Mans 1 - 0 Lille",
+      "message": "⚽ BUUUT ! Le Mans marque.\n\n📊 Le Mans 1 - 0 Lille\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559617-1-0.png",
+      "date": "2026-11-28T20:37:44.761753+00:00"
+    },
+    {
+      "id": "fdgoal-558518-4-0",
+      "type": "event",
+      "title": "Inter 4 - 0 Genoa",
+      "message": "⚽ BUUUT ! Inter marque.\n\n📊 Inter 4 - 0 Genoa\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558518-4-0.png",
+      "date": "2026-11-28T21:08:14.346738+00:00"
     }
   ],
   "feed_health": {
@@ -1942,11 +1969,11 @@
       1
     ],
     "558518": [
-      2,
+      4,
       0
     ],
     "559617": [
-      0,
+      1,
       0
     ],
     "559620": [
@@ -2623,8 +2650,23 @@
       "h": "Inter",
       "a": "Genoa",
       "n": 2
+    },
+    {
+      "h": "Inter",
+      "a": "Genoa",
+      "n": 3
+    },
+    {
+      "h": "Le Mans",
+      "a": "Lille",
+      "n": 1
+    },
+    {
+      "h": "Inter",
+      "a": "Genoa",
+      "n": 4
     }
   ],
-  "apif_urgent": "2026-11-28T20:43:30.617709+00:00",
+  "apif_urgent": "2026-11-28T21:18:09.182156+00:00",
   "_cap_logged": "2026-11-28"
 }
