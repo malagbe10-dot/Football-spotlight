@@ -173,7 +173,8 @@
     "fdgoal-565870-2-1",
     "fdgoal-560653-2-2",
     "fdgoal-565870-2-2",
-    "fdgoal-559620-1-0"
+    "fdgoal-559620-1-0",
+    "fdgoal-559613-0-1"
   ],
   "history": [
     {
@@ -1643,6 +1644,14 @@
       "message": "⚽ BUUUT ! Nice marque.\n\n📊 Nice 1 - 0 Troyes\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
       "image": "cards/fdgoal-559620-1-0.png",
       "date": "2026-11-28T20:00:38.270644+00:00"
+    },
+    {
+      "id": "fdgoal-559613-0-1",
+      "type": "event",
+      "title": "Le Havre 0 - 1 Strasbourg",
+      "message": "⚽ BUUUT ! Strasbourg marque.\n\n📊 Le Havre 0 - 1 Strasbourg\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559613-0-1.png",
+      "date": "2026-11-28T20:03:03.335532+00:00"
     }
   ],
   "feed_health": {
@@ -1876,7 +1885,7 @@
     ],
     "559613": [
       0,
-      0
+      1
     ],
     "558518": [
       0,
@@ -1891,6 +1900,10 @@
       0
     ],
     "559614": [
+      0,
+      0
+    ],
+    "564762": [
       0,
       0
     ]
@@ -2521,8 +2534,13 @@
       "h": "Nice",
       "a": "Troyes",
       "n": 1
+    },
+    {
+      "h": "Le Havre",
+      "a": "Strasbourg",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-11-28T20:10:32.520572+00:00",
+  "apif_urgent": "2026-11-28T20:12:58.153623+00:00",
   "_cap_logged": "2026-11-28"
 }
