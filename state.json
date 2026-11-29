@@ -229,45 +229,13 @@
     "result-561965",
     "result-564767",
     "news-https://www.leparisien.fr/sports/running/hoka-semi-marathon-de-paris-2027-partout-leffet-waouh-le-nouveau-parcours-devoile-integralement-intra-muros-27-11-2026-NEFXJJTO4VADHP5D7GZO3ZAM5A.php",
-    "news-https://www.leparisien.fr/sports/basket/estonie-france-une-victoire-et-les-bleus-du-basket-valideront-leur-billet-pour-la-coupe-du-monde-2027-27-11-2026-X57BQEKHQ5GTTAUUBY5UYHOE7U.php"
+    "news-https://www.leparisien.fr/sports/basket/estonie-france-une-victoire-et-les-bleus-du-basket-valideront-leur-billet-pour-la-coupe-du-monde-2027-27-11-2026-X57BQEKHQ5GTTAUUBY5UYHOE7U.php",
+    "result-567357",
+    "result-558825",
+    "news-https://www.leparisien.fr/sports/football/affrontements-au-velodrome-jespere-que-plus-aucun-match-europeen-ne-sera-dispute-dans-ce-stade-reagit-un-dirigeant-du-levski-sofia-27-11-2026-QRDTGV2VV5BFHBKIFJYY2YBRDY.php",
+    "news-https://www.leparisien.fr/sports/a-jamais-dans-nos-pensees-apres-le-deces-de-deux-coequipieres-elles-se-lancent-dans-la-quete-dun-record-de-parachutisme-27-11-2026-5MF2CMZAFRE7TE3HXNFI2SPQLY.php"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/coupe-du-monde/merci-a-gianni-infantino-donald-trump-salue-le-president-de-la-fifa-apres-lattribution-du-mondial-feminin-2031-aux-etats-unis-24-11-2026-IHW5FIWH2JHBJOJB7GSBZOLAC4.php",
-      "type": "news",
-      "title": "« Merci à Gianni Infantino » : Donald Trump salue le président de la Fifa après l’attribution du Mondial féminin 2031 aux États-Unis",
-      "message": "🚨 « Merci à Gianni Infantino » : Donald Trump salue le président de la Fifa après l’attribution du Mondial féminin 2031 aux États-Unis\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/coupe-du-monde/merci-a-gianni-infantino-donald-trump-salue-le-president-de-la-fifa-apres-lattribution-du-mondial-feminin-2031-aux-etats-unis-24-11-2026-IHW5FIWH2JHBJOJB7GSBZOLAC4.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_coupe-du-monde_merci-a-gianni-inf.png",
-      "date": "2026-11-27T11:50:27.818095+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/elle-plongeait-a-92-m-sans-respirer-lancienne-championne-du-monde-dapnee-jeanine-grasmeijer-est-decedee-a-33-ans-24-11-2026-XEKXPZ76WRBPRECHQLUA6LGY2U.php",
-      "type": "news",
-      "title": "Elle plongeait à 92 m sans respirer : l’ancienne championne du monde d’apnée Jeanine Grasmeijer est décédée à 33 ans",
-      "message": "🚨 Elle plongeait à 92 m sans respirer : l’ancienne championne du monde d’apnée Jeanine Grasmeijer est décédée à 33 ans\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/elle-plongeait-a-92-m-sans-respirer-lancienne-championne-du-monde-dapnee-jeanine-grasmeijer-est-decedee-a-33-ans-24-11-2026-XEKXPZ76WRBPRECHQLUA6LGY2U.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_elle-plongeait-a-92-m-sans-respirer-lancie.png",
-      "date": "2026-11-27T11:50:31.649558+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/leipzig-lens-3-1-les-sang-et-or-payent-cher-leur-debut-de-match-rate-et-chutent-encore-en-ligue-des-champions-24-11-2026-2WMQF2HMRJE7ZIAVMCTFLYFKC4.php",
-      "type": "news",
-      "title": "Leipzig-Lens (3-1) : les Sang et Or payent cher leur début de match raté et chutent encore en Ligue des champions",
-      "message": "🚨 Leipzig-Lens (3-1) : les Sang et Or payent cher leur début de match raté et chutent encore en Ligue des champions\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/leipzig-lens-3-1-les-sang-et-or-payent-cher-leur-debut-de-match-rate-et-chutent-encore-en-ligue-des-champions-24-11-2026-2WMQF2HMRJE7ZIAVMCTFLYFKC4.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_leipzig-lens-.png",
-      "date": "2026-11-27T11:50:35.147181+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-combien-de-points-faut-il-a-paris-pour-se-qualifier-directement-pour-les-8es-de-finale-de-la-ligue-des-champions-25-11-2026-G4DUI2EVJZFJJJI3GJ6EFT55DA.php",
-      "type": "news",
-      "title": "PSG - AS Rome : combien de points faut-il à Paris pour se qualifier directement pour les 8es de finale de la Ligue des champions ?",
-      "message": "🚨 PSG - AS Rome : combien de points faut-il à Paris pour se qualifier directement pour les 8es de finale de la Ligue des champions ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-combien-de-points-faut-il-a-paris-pour-se-qualifier-directement-pour-les-8es-de-finale-de-la-ligue-des-champions-25-11-2026-G4DUI2EVJZFJJJI3GJ6EFT55DA.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_psg-as-rome-c.png",
-      "date": "2026-11-27T11:50:38.329959+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-montrer-que-paris-est-toujours-doue-25-11-2026-EA6BFJ5LNZBCJL4UFAQN63UPFI.php",
       "type": "news",
@@ -1909,6 +1877,40 @@
       "link": "https://www.leparisien.fr/sports/basket/estonie-france-une-victoire-et-les-bleus-du-basket-valideront-leur-billet-pour-la-coupe-du-monde-2027-27-11-2026-X57BQEKHQ5GTTAUUBY5UYHOE7U.php",
       "image": "cards/news-https___www_leparisien_fr_sports_basket_estonie-france-une-victoire-et-les-.png",
       "date": "2026-11-29T02:53:12.186120+00:00"
+    },
+    {
+      "id": "result-567357",
+      "type": "score",
+      "title": "Moreirense 0 - 2 Santa Clara",
+      "message": "⏱️ TERMINÉ\n\n⚽ MOREIRENSE 0 - 2 SANTA CLARA\n\n✅ Victoire de Santa Clara\n🏆 Primeira Liga · Journée 12\n\n#Football #PrimeiraLiga",
+      "image": "cards/result-567357.png",
+      "date": "2026-11-29T03:02:17.793795+00:00"
+    },
+    {
+      "id": "result-558825",
+      "type": "score",
+      "title": "Excelsior 1 - 0 Telstar",
+      "message": "⏱️ TERMINÉ\n\n⚽ EXCELSIOR 1 - 0 TELSTAR\n\n✅ Victoire de Excelsior\n🏆 Eredivisie · Journée 14\n\n#Football #Eredivisie",
+      "image": "cards/result-558825.png",
+      "date": "2026-11-29T03:02:23.150805+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/affrontements-au-velodrome-jespere-que-plus-aucun-match-europeen-ne-sera-dispute-dans-ce-stade-reagit-un-dirigeant-du-levski-sofia-27-11-2026-QRDTGV2VV5BFHBKIFJYY2YBRDY.php",
+      "type": "news",
+      "title": "Affrontements au Vélodrome : « J’espère que plus aucun match européen ne sera disputé dans ce stade », réagit un dirigeant du Levski Sofia",
+      "message": "🚨 Affrontements au Vélodrome : « J’espère que plus aucun match européen ne sera disputé dans ce stade », réagit un dirigeant du Levski Sofia\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/affrontements-au-velodrome-jespere-que-plus-aucun-match-europeen-ne-sera-dispute-dans-ce-stade-reagit-un-dirigeant-du-levski-sofia-27-11-2026-QRDTGV2VV5BFHBKIFJYY2YBRDY.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_affrontements-au-velodrome-jesper.png",
+      "date": "2026-11-29T03:02:27.273732+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/a-jamais-dans-nos-pensees-apres-le-deces-de-deux-coequipieres-elles-se-lancent-dans-la-quete-dun-record-de-parachutisme-27-11-2026-5MF2CMZAFRE7TE3HXNFI2SPQLY.php",
+      "type": "news",
+      "title": "« À jamais dans nos pensées » : après le décès de deux coéquipières, elles se lancent dans la quête d’un record de parachutisme",
+      "message": "🚨 « À jamais dans nos pensées » : après le décès de deux coéquipières, elles se lancent dans la quête d’un record de parachutisme\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/a-jamais-dans-nos-pensees-apres-le-deces-de-deux-coequipieres-elles-se-lancent-dans-la-quete-dun-record-de-parachutisme-27-11-2026-5MF2CMZAFRE7TE3HXNFI2SPQLY.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_a-jamais-dans-nos-pensees-apres-le-deces-d.png",
+      "date": "2026-11-29T03:02:31.286735+00:00"
     }
   ],
   "feed_health": {
