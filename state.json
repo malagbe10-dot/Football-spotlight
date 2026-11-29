@@ -253,36 +253,12 @@
     "fdgoal-564766-0-1",
     "fdgoal-564766-1-1",
     "fdgoal-560660-0-2",
-    "fdgoal-564766-1-2"
+    "fdgoal-564766-1-2",
+    "fdgoal-565873-2-1",
+    "fdgoal-560661-0-3",
+    "fdgoal-560661-1-3"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/coupe-d-afrique-des-nations/cest-archi-faux-le-president-de-la-federation-senegalaise-repond-aux-soupcons-du-maroc-sur-un-contact-telephonique-avec-un-arbitre-du-tas-25-11-2026-GWVGFZILCJHZRJ36GSMSB5KYPI.php",
-      "type": "news",
-      "title": "« C’est archi faux » : le président de la fédération sénégalaise répond aux soupçons du Maroc sur un contact téléphonique avec un arbitre du TAS",
-      "message": "🚨 « C’est archi faux » : le président de la fédération sénégalaise répond aux soupçons du Maroc sur un contact téléphonique avec un arbitre du TAS\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/coupe-d-afrique-des-nations/cest-archi-faux-le-president-de-la-federation-senegalaise-repond-aux-soupcons-du-maroc-sur-un-contact-telephonique-avec-un-arbitre-du-tas-25-11-2026-GWVGFZILCJHZRJ36GSMSB5KYPI.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_coupe-d-afrique-des-nations_cest-.png",
-      "date": "2026-11-27T13:50:56.302290+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/gironde-33/elle-a-vecu-trois-vies-un-mois-apres-la-mort-de-clea-17-ans-sa-famille-et-ses-amis-veulent-perpetuer-sa-memoire-25-11-2026-U4Y45KH6INHP7CBCAVUAKC5PXA.php",
-      "type": "news",
-      "title": "« Elle a vécu trois vies » : : un mois après la mort de Cléa, 17 ans, sa famille et ses amis veulent perpétuer sa mémoire",
-      "message": "🚨 « Elle a vécu trois vies » : : un mois après la mort de Cléa, 17 ans, sa famille et ses amis veulent perpétuer sa mémoire\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/gironde-33/elle-a-vecu-trois-vies-un-mois-apres-la-mort-de-clea-17-ans-sa-famille-et-ses-amis-veulent-perpetuer-sa-memoire-25-11-2026-U4Y45KH6INHP7CBCAVUAKC5PXA.php",
-      "image": "cards/news-https___www_leparisien_fr_gironde-33_elle-a-vecu-trois-vies-un-mois-apres-l.png",
-      "date": "2026-11-27T13:51:00.442301+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/coupe-d-afrique-des-nations/le-senegal-designe-vainqueur-de-la-can-2025-pourquoi-la-decision-du-tas-va-couter-cher-au-maroc-25-11-2026-L72N5PW4AFF5VJ4KSWRJWH5FNI.php",
-      "type": "news",
-      "title": "Le Sénégal désigné vainqueur de la CAN 2025 : pourquoi la décision du TAS va coûter cher au Maroc",
-      "message": "🚨 Le Sénégal désigné vainqueur de la CAN 2025 : pourquoi la décision du TAS va coûter cher au Maroc\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/coupe-d-afrique-des-nations/le-senegal-designe-vainqueur-de-la-can-2025-pourquoi-la-decision-du-tas-va-couter-cher-au-maroc-25-11-2026-L72N5PW4AFF5VJ4KSWRJWH5FNI.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_coupe-d-afrique-des-nations_le-se.png",
-      "date": "2026-11-27T13:51:03.511604+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/lille-bayern-paix-et-tranquillite-comment-le-club-allemand-tente-dapaiser-la-polemique-des-absences-passageres-de-jamal-musiala-25-11-2026-R5ANPTCVBJD2JCPE5ZLJRYEI3M.php",
       "type": "news",
@@ -1911,6 +1887,30 @@
       "message": "⚽ BUUUT ! Barça marque.\n\n📊 Deportivo 1 - 2 Barça\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
       "image": "cards/fdgoal-564766-1-2.png",
       "date": "2026-11-29T15:45:34.437542+00:00"
+    },
+    {
+      "id": "fdgoal-565873-2-1",
+      "type": "event",
+      "title": "Freiburg 2 - 1 RB Leipzig",
+      "message": "⚽ BUUUT ! RB Leipzig marque.\n\n📊 Freiburg 2 - 1 RB Leipzig\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565873-2-1.png",
+      "date": "2026-11-29T15:49:12.249075+00:00"
+    },
+    {
+      "id": "fdgoal-560661-0-3",
+      "type": "event",
+      "title": "Crystal Palace 0 - 3 Hull City",
+      "message": "⚽ BUUUT ! Hull City marque.\n\n📊 Crystal Palace 0 - 3 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560661-0-3.png",
+      "date": "2026-11-29T15:51:59.474978+00:00"
+    },
+    {
+      "id": "fdgoal-560661-1-3",
+      "type": "event",
+      "title": "Crystal Palace 1 - 3 Hull City",
+      "message": "⚽ BUUUT ! Crystal Palace marque.\n\n📊 Crystal Palace 1 - 3 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560661-1-3.png",
+      "date": "2026-11-29T16:00:51.000727+00:00"
     }
   ],
   "feed_health": {
@@ -2202,12 +2202,12 @@
       1
     ],
     "560661": [
-      0,
-      2
+      1,
+      3
     ],
     "565873": [
       2,
-      0
+      1
     ],
     "564766": [
       1,
@@ -3040,8 +3040,23 @@
       "h": "Deportivo",
       "a": "Barça",
       "n": 3
+    },
+    {
+      "h": "Freiburg",
+      "a": "RB Leipzig",
+      "n": 3
+    },
+    {
+      "h": "Crystal Palace",
+      "a": "Hull City",
+      "n": 3
+    },
+    {
+      "h": "Crystal Palace",
+      "a": "Hull City",
+      "n": 4
     }
   ],
-  "apif_urgent": "2026-11-29T15:55:29.399174+00:00",
+  "apif_urgent": "2026-11-29T16:10:45.157126+00:00",
   "_cap_logged": "2026-11-29"
 }
