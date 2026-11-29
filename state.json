@@ -247,45 +247,13 @@
     "fdgoal-560661-0-1",
     "fdgoal-564761-1-2",
     "fdgoal-559619-0-2",
-    "fdgoal-565873-2-0"
+    "fdgoal-565873-2-0",
+    "fdgoal-560661-0-2",
+    "fdgoal-560657-1-2",
+    "fdgoal-564766-0-1",
+    "fdgoal-564766-1-1"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/football-nouveau-duel-maroc-senegal-pour-le-titre-de-joueur-africain-de-lannee-25-11-2026-BL2QL76TGJCVJMWMYV4GOCMRXI.php",
-      "type": "news",
-      "title": "Football : nouveau duel Maroc-Sénégal pour le titre de joueur africain de l’année",
-      "message": "🚨 Football : nouveau duel Maroc-Sénégal pour le titre de joueur africain de l’année\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/football-nouveau-duel-maroc-senegal-pour-le-titre-de-joueur-africain-de-lannee-25-11-2026-BL2QL76TGJCVJMWMYV4GOCMRXI.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_football-nouveau-duel-maroc-seneg.png",
-      "date": "2026-11-27T13:20:48.992599+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-il-a-une-revanche-a-prendre-thomas-ramos-le-retour-dun-patron-25-11-2026-KDDT2GFJFZFGFM2HWWXK3VGNXY.php",
-      "type": "news",
-      "title": "France-Afrique du Sud : « Il a une revanche à prendre », Thomas Ramos, le retour d’un patron",
-      "message": "🚨 France-Afrique du Sud : « Il a une revanche à prendre », Thomas Ramos, le retour d’un patron\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-il-a-une-revanche-a-prendre-thomas-ramos-le-retour-dun-patron-25-11-2026-KDDT2GFJFZFGFM2HWWXK3VGNXY.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_france-afrique-du-sud-i.png",
-      "date": "2026-11-27T13:20:52.130188+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/conduite-dangereuse-gaz-hilarant-lancien-footballeurs-international-anglais-raheem-sterling-condamne-a-un-an-de-prison-avec-sursis-25-11-2026-XXKOIFBALNB7HLSPHIQEBPFOL4.php",
-      "type": "news",
-      "title": "Conduite dangereuse, gaz hilarant : l’ancien footballeurs international anglais Raheem Sterling condamné à un an de prison avec sursis",
-      "message": "🚨 Conduite dangereuse, gaz hilarant : l’ancien footballeurs international anglais Raheem Sterling condamné à un an de prison avec sursis\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/conduite-dangereuse-gaz-hilarant-lancien-footballeurs-international-anglais-raheem-sterling-condamne-a-un-an-de-prison-avec-sursis-25-11-2026-XXKOIFBALNB7HLSPHIQEBPFOL4.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_conduite-dangereuse-gaz-hilarant-.png",
-      "date": "2026-11-27T13:20:55.144201+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/je-suis-sur-un-beau-club-de-ligue-1-cyril-hanouna-ninvestira-pas-a-guingamp-mais-reste-interesse-par-le-football-25-11-2026-7QGDEHN5ZZCGNKZ4FDNBSSOPQ4.php",
-      "type": "news",
-      "title": "« Je suis sur un beau club de Ligue 1 » : Cyril Hanouna n’investira pas à Guingamp mais reste intéressé par le football",
-      "message": "🚨 « Je suis sur un beau club de Ligue 1 » : Cyril Hanouna n’investira pas à Guingamp mais reste intéressé par le football\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-1/je-suis-sur-un-beau-club-de-ligue-1-cyril-hanouna-ninvestira-pas-a-guingamp-mais-reste-interesse-par-le-football-25-11-2026-7QGDEHN5ZZCGNKZ4FDNBSSOPQ4.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_je-suis-sur-un-beau-club-.png",
-      "date": "2026-11-27T13:20:58.547668+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/formule-1/jai-termine-plus-de-80-des-missions-en-plein-week-end-de-gp-de-f1-a-las-vegas-max-verstappen-a-accumule-40-heures-de-jeu-sur-gta-6-25-11-2026-UOZC7YVBOZD6JDMS6IJD6FG6G4.php",
       "type": "news",
@@ -1911,6 +1879,38 @@
       "message": "⚽ BUUUT ! Freiburg marque.\n\n📊 Freiburg 2 - 0 RB Leipzig\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
       "image": "cards/fdgoal-565873-2-0.png",
       "date": "2026-11-29T15:18:30.858174+00:00"
+    },
+    {
+      "id": "fdgoal-560661-0-2",
+      "type": "event",
+      "title": "Crystal Palace 0 - 2 Hull City",
+      "message": "⚽ BUUUT ! Hull City marque.\n\n📊 Crystal Palace 0 - 2 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560661-0-2.png",
+      "date": "2026-11-29T15:19:44.240002+00:00"
+    },
+    {
+      "id": "fdgoal-560657-1-2",
+      "type": "event",
+      "title": "Fulham 1 - 2 Bournemouth",
+      "message": "⚽ BUUUT ! Bournemouth marque.\n\n📊 Fulham 1 - 2 Bournemouth\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560657-1-2.png",
+      "date": "2026-11-29T15:23:32.817118+00:00"
+    },
+    {
+      "id": "fdgoal-564766-0-1",
+      "type": "event",
+      "title": "Deportivo 0 - 1 Barça",
+      "message": "⚽ BUUUT ! Barça marque.\n\n📊 Deportivo 0 - 1 Barça\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564766-0-1.png",
+      "date": "2026-11-29T15:25:56.720473+00:00"
+    },
+    {
+      "id": "fdgoal-564766-1-1",
+      "type": "event",
+      "title": "Deportivo 1 - 1 Barça",
+      "message": "⚽ BUUUT ! Deportivo marque.\n\n📊 Deportivo 1 - 1 Barça\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564766-1-1.png",
+      "date": "2026-11-29T15:34:32.726935+00:00"
     }
   ],
   "feed_health": {
@@ -2191,7 +2191,7 @@
     ],
     "560657": [
       1,
-      1
+      2
     ],
     "560660": [
       0,
@@ -2203,17 +2203,21 @@
     ],
     "560661": [
       0,
-      1
+      2
     ],
     "565873": [
       2,
       0
+    ],
+    "564766": [
+      1,
+      1
     ]
   },
   "live_calls": {
     "date": "2026-11-29",
-    "n": 57,
-    "last": "2026-11-29T15:18:25.271914+00:00"
+    "n": 67,
+    "last": "2026-11-29T15:34:27.352139+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3006,8 +3010,28 @@
       "h": "Freiburg",
       "a": "RB Leipzig",
       "n": 2
+    },
+    {
+      "h": "Crystal Palace",
+      "a": "Hull City",
+      "n": 2
+    },
+    {
+      "h": "Fulham",
+      "a": "Bournemouth",
+      "n": 3
+    },
+    {
+      "h": "Deportivo",
+      "a": "Barça",
+      "n": 1
+    },
+    {
+      "h": "Deportivo",
+      "a": "Barça",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-11-29T15:28:25.271877+00:00",
+  "apif_urgent": "2026-11-29T15:44:27.352102+00:00",
   "_cap_logged": "2026-11-28"
 }
