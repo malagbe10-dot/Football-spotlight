@@ -293,27 +293,11 @@
     "fdgoal-558511-2-0",
     "fdgoal-564764-1-2",
     "fdgoal-559615-1-2",
-    "fdgoal-558511-3-0"
+    "fdgoal-558511-3-0",
+    "fdgoal-564764-1-3",
+    "fdgoal-559615-2-2"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/lille-bayern-munich-la-video-du-but-gag-qui-permet-aux-dogues-de-croire-en-lexploit-25-11-2026-USJAKEVMM5GCFG3OYSXW5CMRBQ.php",
-      "type": "news",
-      "title": "Lille - Bayern Munich : la vidéo du but gag qui permet aux Dogues de signer l’exploit",
-      "message": "🚨 Lille - Bayern Munich : la vidéo du but gag qui permet aux Dogues de signer l’exploit\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/lille-bayern-munich-la-video-du-but-gag-qui-permet-aux-dogues-de-croire-en-lexploit-25-11-2026-USJAKEVMM5GCFG3OYSXW5CMRBQ.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_lille-bayern-.png",
-      "date": "2026-11-28T01:11:20.008173+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-2-2-paris-tombe-sur-un-os-25-11-2026-AEY7KKYBW5CVXOWDY2LAYVCBPE.php",
-      "type": "news",
-      "title": "PSG-AS Rome (2-2) : Paris tombe sur un os",
-      "message": "🚨 PSG-AS Rome (2-2) : Paris tombe sur un os\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-2-2-paris-tombe-sur-un-os-25-11-2026-AEY7KKYBW5CVXOWDY2LAYVCBPE.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_psg-as-rome-2.png",
-      "date": "2026-11-28T01:11:23.555684+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/psg/psg-as-rome-2-2-les-notes-des-parisiens-avec-hakimi-tres-remuant-akliouche-et-torres-en-difficulte-25-11-2026-OCWO3Y257ZB2VDDNYRFTYWGB4Y.php",
       "type": "news",
@@ -1936,6 +1920,22 @@
       "message": "⚽ BUUUT ! Como 1907 marque.\n\n📊 Como 1907 3 - 0 Juventus\n🏆 Serie A\n\n#Football #SerieA #Direct",
       "image": "cards/fdgoal-558511-3-0.png",
       "date": "2026-11-29T21:31:37.473682+00:00"
+    },
+    {
+      "id": "fdgoal-564764-1-3",
+      "type": "event",
+      "title": "Real Sociedad 1 - 3 Sevilla FC",
+      "message": "⚽ BUUUT ! Sevilla FC marque.\n\n📊 Real Sociedad 1 - 3 Sevilla FC\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564764-1-3.png",
+      "date": "2026-11-29T21:32:49.108064+00:00"
+    },
+    {
+      "id": "fdgoal-559615-2-2",
+      "type": "event",
+      "title": "Olympique Lyon 2 - 2 Monaco",
+      "message": "⚽ BUUUT ! Olympique Lyon marque.\n\n📊 Olympique Lyon 2 - 2 Monaco\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559615-2-2.png",
+      "date": "2026-11-29T21:44:01.432097+00:00"
     }
   ],
   "feed_health": {
@@ -2260,7 +2260,7 @@
       2
     ],
     "559615": [
-      1,
+      2,
       2
     ],
     "558511": [
@@ -2269,7 +2269,7 @@
     ],
     "564764": [
       1,
-      2
+      3
     ]
   },
   "live_calls": {
@@ -3298,8 +3298,18 @@
       "h": "Como 1907",
       "a": "Juventus",
       "n": 3
+    },
+    {
+      "h": "Real Sociedad",
+      "a": "Sevilla FC",
+      "n": 4
+    },
+    {
+      "h": "Olympique Lyon",
+      "a": "Monaco",
+      "n": 4
     }
   ],
-  "apif_urgent": "2026-11-29T21:41:33.496554+00:00",
+  "apif_urgent": "2026-11-29T21:53:57.265031+00:00",
   "_cap_logged": "2026-11-29"
 }
