@@ -243,36 +243,12 @@
     "fdgoal-564761-1-1",
     "fdgoal-560657-1-1",
     "fdgoal-560660-0-1",
-    "fdgoal-565873-1-0"
+    "fdgoal-565873-1-0",
+    "fdgoal-560661-0-1",
+    "fdgoal-564761-1-2",
+    "fdgoal-559619-0-2"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/je-voudrais-commencer-avec-quelque-chose-de-plus-important-que-le-football-le-beau-message-de-soutien-de-rayan-cherki-a-desire-doue-25-11-2026-QZGIOAHGJZAE3OYNUGY6AHSPYM.php",
-      "type": "news",
-      "title": "« Je voudrais commencer avec quelque chose de plus important que le football... » : le beau message de soutien de Rayan Cherki à Désiré Doué",
-      "message": "🚨 « Je voudrais commencer avec quelque chose de plus important que le football... » : le beau message de soutien de Rayan Cherki à Désiré Doué\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/je-voudrais-commencer-avec-quelque-chose-de-plus-important-que-le-football-le-beau-message-de-soutien-de-rayan-cherki-a-desire-doue-25-11-2026-QZGIOAHGJZAE3OYNUGY6AHSPYM.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_je-voudrais-c.png",
-      "date": "2026-11-27T12:50:50.324911+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-le-groupe-des-23-joueurs-parisiens-retenus-par-luis-enrique-pour-le-5e-match-de-ligue-des-champions-25-11-2026-ZLG567ZBTBFHBDR7M3MMHF7VPE.php",
-      "type": "news",
-      "title": "PSG - AS Rome : le groupe des 23 joueurs parisiens retenus par Luis Enrique pour le 5e match de Ligue des champions",
-      "message": "🚨 PSG - AS Rome : le groupe des 23 joueurs parisiens retenus par Luis Enrique pour le 5e match de Ligue des champions\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-le-groupe-des-23-joueurs-parisiens-retenus-par-luis-enrique-pour-le-5e-match-de-ligue-des-champions-25-11-2026-ZLG567ZBTBFHBDR7M3MMHF7VPE.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_psg-as-rome-l.png",
-      "date": "2026-11-27T12:50:53.482145+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/rugby-le-prix-jaureguy-dominici-decerne-a-philippe-sella-25-11-2026-MPOI5ODD7VGUHDPQHC5BZ5G5FM.php",
-      "type": "news",
-      "title": "Rugby : le prix Jauréguy-Dominici décerné à Philippe Sella",
-      "message": "🚨 Rugby : le prix Jauréguy-Dominici décerné à Philippe Sella\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/rugby-le-prix-jaureguy-dominici-decerne-a-philippe-sella-25-11-2026-MPOI5ODD7VGUHDPQHC5BZ5G5FM.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_rugby-le-prix-jaureguy-dominici-dece.png",
-      "date": "2026-11-27T13:20:43.252275+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/aujourdhui-on-a-deux-mvp-le-geste-fort-de-kylian-mbappe-envers-vinicius-jr-apres-la-victoire-du-real-madrid-25-11-2026-S2RZXWC5WFES7ERZ36UY2MBZOM.php",
       "type": "news",
@@ -1911,6 +1887,30 @@
       "message": "⚽ BUUUT ! Freiburg marque.\n\n📊 Freiburg 1 - 0 RB Leipzig\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
       "image": "cards/fdgoal-565873-1-0.png",
       "date": "2026-11-29T14:46:31.034057+00:00"
+    },
+    {
+      "id": "fdgoal-560661-0-1",
+      "type": "event",
+      "title": "Crystal Palace 0 - 1 Hull City",
+      "message": "⚽ BUUUT ! Hull City marque.\n\n📊 Crystal Palace 0 - 1 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560661-0-1.png",
+      "date": "2026-11-29T14:50:17.687075+00:00"
+    },
+    {
+      "id": "fdgoal-564761-1-2",
+      "type": "event",
+      "title": "Valencia 1 - 2 Osasuna",
+      "message": "⚽ BUUUT ! Osasuna marque.\n\n📊 Valencia 1 - 2 Osasuna\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564761-1-2.png",
+      "date": "2026-11-29T14:51:29.176958+00:00"
+    },
+    {
+      "id": "fdgoal-559619-0-2",
+      "type": "event",
+      "title": "Auxerre 0 - 2 Marseille",
+      "message": "⚽ BUUUT ! Marseille marque.\n\n📊 Auxerre 0 - 2 Marseille\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559619-0-2.png",
+      "date": "2026-11-29T14:58:40.933144+00:00"
     }
   ],
   "feed_health": {
@@ -2179,7 +2179,7 @@
     ],
     "564761": [
       1,
-      1
+      2
     ],
     "558509": [
       0,
@@ -2187,7 +2187,7 @@
     ],
     "559619": [
       0,
-      1
+      2
     ],
     "560657": [
       1,
@@ -2203,7 +2203,7 @@
     ],
     "560661": [
       0,
-      0
+      1
     ],
     "565873": [
       1,
@@ -2212,8 +2212,8 @@
   },
   "live_calls": {
     "date": "2026-11-29",
-    "n": 42,
-    "last": "2026-11-29T14:45:32.195543+00:00"
+    "n": 50,
+    "last": "2026-11-29T14:58:11.154060+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -2986,8 +2986,23 @@
       "h": "Freiburg",
       "a": "RB Leipzig",
       "n": 1
+    },
+    {
+      "h": "Crystal Palace",
+      "a": "Hull City",
+      "n": 1
+    },
+    {
+      "h": "Valencia",
+      "a": "Osasuna",
+      "n": 3
+    },
+    {
+      "h": "Auxerre",
+      "a": "Marseille",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-11-29T14:56:21.911416+00:00",
+  "apif_urgent": "2026-11-29T15:08:36.345613+00:00",
   "_cap_logged": "2026-11-28"
 }
