@@ -290,36 +290,12 @@
     "fdgoal-565872-1-2",
     "fdgoal-558511-1-0",
     "fdgoal-564764-0-2",
-    "fdgoal-558511-2-0"
+    "fdgoal-558511-2-0",
+    "fdgoal-564764-1-2",
+    "fdgoal-559615-1-2",
+    "fdgoal-558511-3-0"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/hier-le-mauvais-perdant-le-competiteur-a-parle-la-mise-au-point-de-florian-thauvin-au-lendemain-de-son-interview-polemique-25-11-2026-PPJ3FIS7XJAJFJXX3F54Z6DEYE.php",
-      "type": "news",
-      "title": "« Hier, le mauvais perdant, le compétiteur a parlé » : la mise au point de Florian Thauvin au lendemain de son interview polémique",
-      "message": "🚨 « Hier, le mauvais perdant, le compétiteur a parlé » : la mise au point de Florian Thauvin au lendemain de son interview polémique\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/hier-le-mauvais-perdant-le-competiteur-a-parle-la-mise-au-point-de-florian-thauvin-au-lendemain-de-son-interview-polemique-25-11-2026-PPJ3FIS7XJAJFJXX3F54Z6DEYE.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_hier-le-mauva.png",
-      "date": "2026-11-28T01:11:09.930982+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-roma-legalisation-de-zabarnyi-en-video-sixieme-but-sur-corner-des-parisiens-en-ligue-des-champions-25-11-2026-ZMR73X2HRZEX7F2TNCGEGS5FWU.php",
-      "type": "news",
-      "title": "PSG - AS Roma : l’égalisation de Zabarnyi en vidéo, sixième but sur corner des Parisiens en Ligue des champions",
-      "message": "🚨 PSG - AS Roma : l’égalisation de Zabarnyi en vidéo, sixième but sur corner des Parisiens en Ligue des champions\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-roma-legalisation-de-zabarnyi-en-video-sixieme-but-sur-corner-des-parisiens-en-ligue-des-champions-25-11-2026-ZMR73X2HRZEX7F2TNCGEGS5FWU.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_psg-as-roma-l.png",
-      "date": "2026-11-28T01:11:13.003409+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/biathlon/mon-cerveau-a-oublie-et-ca-ma-echappe-la-nouvelle-regle-du-biathlon-qui-bouscule-les-athletes-sur-le-pas-de-tir-25-11-2026-POCJFZKKPRC3VOEEDTTTNSJS54.php",
-      "type": "news",
-      "title": "« Mon cerveau a oublié et ça m’a échappé » : la nouvelle règle du biathlon qui bouscule les athlètes sur le pas de tir",
-      "message": "🚨 « Mon cerveau a oublié et ça m’a échappé » : la nouvelle règle du biathlon qui bouscule les athlètes sur le pas de tir\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/biathlon/mon-cerveau-a-oublie-et-ca-ma-echappe-la-nouvelle-regle-du-biathlon-qui-bouscule-les-athletes-sur-le-pas-de-tir-25-11-2026-POCJFZKKPRC3VOEEDTTTNSJS54.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_biathlon_mon-cerveau-a-oublie-et-ca-ma-ech.png",
-      "date": "2026-11-28T01:11:16.364211+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/lille-bayern-munich-la-video-du-but-gag-qui-permet-aux-dogues-de-croire-en-lexploit-25-11-2026-USJAKEVMM5GCFG3OYSXW5CMRBQ.php",
       "type": "news",
@@ -1936,6 +1912,30 @@
       "message": "⚽ BUUUT ! Como 1907 marque.\n\n📊 Como 1907 2 - 0 Juventus\n🏆 Serie A\n\n#Football #SerieA #Direct",
       "image": "cards/fdgoal-558511-2-0.png",
       "date": "2026-11-29T21:15:37.453529+00:00"
+    },
+    {
+      "id": "fdgoal-564764-1-2",
+      "type": "event",
+      "title": "Real Sociedad 1 - 2 Sevilla FC",
+      "message": "⚽ BUUUT ! Real Sociedad marque.\n\n📊 Real Sociedad 1 - 2 Sevilla FC\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564764-1-2.png",
+      "date": "2026-11-29T21:16:49.970559+00:00"
+    },
+    {
+      "id": "fdgoal-559615-1-2",
+      "type": "event",
+      "title": "Olympique Lyon 1 - 2 Monaco",
+      "message": "⚽ BUUUT ! Monaco marque.\n\n📊 Olympique Lyon 1 - 2 Monaco\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559615-1-2.png",
+      "date": "2026-11-29T21:24:13.697569+00:00"
+    },
+    {
+      "id": "fdgoal-558511-3-0",
+      "type": "event",
+      "title": "Como 1907 3 - 0 Juventus",
+      "message": "⚽ BUUUT ! Como 1907 marque.\n\n📊 Como 1907 3 - 0 Juventus\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558511-3-0.png",
+      "date": "2026-11-29T21:31:37.473682+00:00"
     }
   ],
   "feed_health": {
@@ -2261,14 +2261,14 @@
     ],
     "559615": [
       1,
-      1
+      2
     ],
     "558511": [
-      2,
+      3,
       0
     ],
     "564764": [
-      0,
+      1,
       2
     ]
   },
@@ -3283,8 +3283,23 @@
       "h": "Como 1907",
       "a": "Juventus",
       "n": 2
+    },
+    {
+      "h": "Real Sociedad",
+      "a": "Sevilla FC",
+      "n": 3
+    },
+    {
+      "h": "Olympique Lyon",
+      "a": "Monaco",
+      "n": 3
+    },
+    {
+      "h": "Como 1907",
+      "a": "Juventus",
+      "n": 3
     }
   ],
-  "apif_urgent": "2026-11-29T21:25:33.381599+00:00",
+  "apif_urgent": "2026-11-29T21:41:33.496554+00:00",
   "_cap_logged": "2026-11-29"
 }
