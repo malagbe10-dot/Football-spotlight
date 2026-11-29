@@ -287,26 +287,11 @@
     "fdgoal-559615-1-0",
     "fdgoal-564764-0-1",
     "fdgoal-559615-1-1",
-    "fdgoal-565872-1-2"
+    "fdgoal-565872-1-2",
+    "fdgoal-558511-1-0",
+    "fdgoal-564764-0-2"
   ],
   "history": [
-    {
-      "id": "result-561968",
-      "type": "score",
-      "title": "Southampton 2 - 0 Middlesbrough",
-      "message": "⏱️ TERMINÉ\n\n⚽ SOUTHAMPTON 2 - 0 MIDDLESBROUGH\n\n✅ Victoire de Southampton\n🏆 Championship · Journée 18\n\n#Football #Championship",
-      "image": "cards/result-561968.png",
-      "date": "2026-11-28T00:41:13.232586+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/football-un-biopic-sur-zinedine-zidane-en-preparation-a-marseille-25-11-2026-ZURIKOK3WZEDHK7XUYUDIENOJ4.php",
-      "type": "news",
-      "title": "Football : un biopic sur Zinedine Zidane en préparation à Marseille ?",
-      "message": "🚨 Football : un biopic sur Zinedine Zidane en préparation à Marseille ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/football-un-biopic-sur-zinedine-zidane-en-preparation-a-marseille-25-11-2026-ZURIKOK3WZEDHK7XUYUDIENOJ4.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_football-un-biopic-sur-zinedine-z.png",
-      "date": "2026-11-28T00:41:16.330354+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/basket/basket-la-nba-devoile-un-plan-de-10-milliards-deuros-pour-le-developpement-des-salles-modernes-en-europe-25-11-2026-FW3EXL2GN5FLXPIEVCNS5X2N34.php",
       "type": "news",
@@ -1935,6 +1920,22 @@
       "message": "⚽ BUUUT ! Leverkusen marque.\n\n📊 Dortmund 1 - 2 Leverkusen\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
       "image": "cards/fdgoal-565872-1-2.png",
       "date": "2026-11-29T20:17:13.294229+00:00"
+    },
+    {
+      "id": "fdgoal-558511-1-0",
+      "type": "event",
+      "title": "Como 1907 1 - 0 Juventus",
+      "message": "⚽ BUUUT ! Como 1907 marque.\n\n📊 Como 1907 1 - 0 Juventus\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558511-1-0.png",
+      "date": "2026-11-29T20:39:38.098261+00:00"
+    },
+    {
+      "id": "fdgoal-564764-0-2",
+      "type": "event",
+      "title": "Real Sociedad 0 - 2 Sevilla FC",
+      "message": "⚽ BUUUT ! Sevilla FC marque.\n\n📊 Real Sociedad 0 - 2 Sevilla FC\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564764-0-2.png",
+      "date": "2026-11-29T20:47:13.855369+00:00"
     }
   ],
   "feed_health": {
@@ -2263,12 +2264,12 @@
       1
     ],
     "558511": [
-      0,
+      1,
       0
     ],
     "564764": [
       0,
-      1
+      2
     ]
   },
   "live_calls": {
@@ -3267,8 +3268,18 @@
       "h": "Dortmund",
       "a": "Leverkusen",
       "n": 3
+    },
+    {
+      "h": "Como 1907",
+      "a": "Juventus",
+      "n": 1
+    },
+    {
+      "h": "Real Sociedad",
+      "a": "Sevilla FC",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-11-29T20:27:08.944623+00:00",
+  "apif_urgent": "2026-11-29T20:57:09.407794+00:00",
   "_cap_logged": "2026-11-29"
 }
