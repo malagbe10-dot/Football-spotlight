@@ -278,25 +278,11 @@
     "fdgoal-559618-3-0",
     "fdgoal-564758-1-1",
     "fdgoal-559618-3-1",
-    "fdgoal-560654-2-2"
+    "fdgoal-560654-2-2",
+    "fdgoal-559618-3-2",
+    "fdgoal-565872-1-0"
   ],
   "history": [
-    {
-      "id": "fixtures-2026-11-28",
-      "type": "fixtures",
-      "title": "Matchs du samedi 28 novembre 2026",
-      "message": "📅 MATCHS DU JOUR – samedi 28 novembre 2026\n\n🕒 12:30 – Lincoln City vs Wolverhampton (Championship)\n🕒 12:30 – Blackburn vs Charlton (Championship)\n🕒 12:30 – Preston NE vs Norwich (Championship)\n🕒 13:00 – Real Betis vs Rayo Vallecano (Primera Division)\n🕒 14:00 – Frosinone vs Parma (Serie A)\n🕒 14:30 – SC Paderborn vs Schalke (Bundesliga)\n🕒 14:30 – 1. FC Köln vs Elversberg (Bundesliga)\n🕒 14:30 – HSV vs Bayern (Bundesliga)\n🕒 14:30 – Mainz vs Union Berlin (Bundesliga)\n🕒 15:00 – West Ham vs Stoke (Championship)\n🕒 15:00 – Man United vs Brentford (Premier League)\n🕒 15:00 – Birmingham vs Bolton (Championship)\n🕒 15:00 – QPR vs Sheffield Utd (Championship)\n🕒 15:00 – Leeds United vs Coventry City (Premier League)\n🕒 15:00 – Wrexham vs Portsmouth (Championship)\n\n🔥 Bon match à tous !\n\n#Football",
-      "image": "cards/fixtures-2026-11-28.png",
-      "date": "2026-11-28T00:11:12.000122+00:00"
-    },
-    {
-      "id": "result-558820",
-      "type": "score",
-      "title": "Groningen 1 - 1 Willem II",
-      "message": "⏱️ TERMINÉ\n\n⚽ GRONINGEN 1 - 1 WILLEM II\n\n🤝 Match nul\n🏆 Eredivisie · Journée 14\n\n#Football #Eredivisie",
-      "image": "cards/result-558820.png",
-      "date": "2026-11-28T00:11:16.713445+00:00"
-    },
     {
       "id": "result-565869",
       "type": "score",
@@ -1928,6 +1914,22 @@
       "message": "⚽ BUUUT ! Arsenal marque.\n\n📊 Arsenal 2 - 2 Man City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560654-2-2.png",
       "date": "2026-11-29T18:19:09.228226+00:00"
+    },
+    {
+      "id": "fdgoal-559618-3-2",
+      "type": "event",
+      "title": "Toulouse 3 - 2 Stade Rennais",
+      "message": "⚽ BUUUT ! Stade Rennais marque.\n\n📊 Toulouse 3 - 2 Stade Rennais\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559618-3-2.png",
+      "date": "2026-11-29T18:24:23.476775+00:00"
+    },
+    {
+      "id": "fdgoal-565872-1-0",
+      "type": "event",
+      "title": "Dortmund 1 - 0 Leverkusen",
+      "message": "⚽ BUUUT ! Dortmund marque.\n\n📊 Dortmund 1 - 0 Leverkusen\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565872-1-0.png",
+      "date": "2026-11-29T18:44:47.573697+00:00"
     }
   ],
   "feed_health": {
@@ -2229,7 +2231,7 @@
     ],
     "559618": [
       3,
-      1
+      2
     ],
     "560654": [
       2,
@@ -2246,6 +2248,10 @@
     "564758": [
       1,
       1
+    ],
+    "565872": [
+      1,
+      0
     ]
   },
   "live_calls": {
@@ -3199,8 +3205,18 @@
       "h": "Arsenal",
       "a": "Man City",
       "n": 4
+    },
+    {
+      "h": "Toulouse",
+      "a": "Stade Rennais",
+      "n": 5
+    },
+    {
+      "h": "Dortmund",
+      "a": "Leverkusen",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-11-29T18:29:04.276170+00:00",
+  "apif_urgent": "2026-11-29T18:54:42.185211+00:00",
   "_cap_logged": "2026-11-29"
 }
