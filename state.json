@@ -235,27 +235,11 @@
     "news-https://www.leparisien.fr/sports/football/affrontements-au-velodrome-jespere-que-plus-aucun-match-europeen-ne-sera-dispute-dans-ce-stade-reagit-un-dirigeant-du-levski-sofia-27-11-2026-QRDTGV2VV5BFHBKIFJYY2YBRDY.php",
     "news-https://www.leparisien.fr/sports/a-jamais-dans-nos-pensees-apres-le-deces-de-deux-coequipieres-elles-se-lancent-dans-la-quete-dun-record-de-parachutisme-27-11-2026-5MF2CMZAFRE7TE3HXNFI2SPQLY.php",
     "fdgoal-560656-0-1",
-    "fdgoal-560656-1-1"
+    "fdgoal-560656-1-1",
+    "fdgoal-559619-0-1",
+    "fdgoal-560659-0-1"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-treize-ans-apres-son-arrivee-a-paris-marquinhos-est-devenu-un-monument-25-11-2026-Z3GLXCHRSNGPRDSRZ3W63HKCNE.php",
-      "type": "news",
-      "title": "PSG-AS Rome : treize ans après son arrivée à Paris, Marquinhos est devenu un monument",
-      "message": "🚨 PSG-AS Rome : treize ans après son arrivée à Paris, Marquinhos est devenu un monument\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-treize-ans-apres-son-arrivee-a-paris-marquinhos-est-devenu-un-monument-25-11-2026-Z3GLXCHRSNGPRDSRZ3W63HKCNE.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_psg-as-rome-t.png",
-      "date": "2026-11-27T12:20:35.857509+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-pourquoi-leonardo-balerdi-le-nouveau-roc-romain-offrira-un-gros-cheque-a-marseille-sil-joue-beaucoup-25-11-2026-G7REVHDEZNCBFKEINOFWBHDI2A.php",
-      "type": "news",
-      "title": "PSG - AS Rome : pourquoi Leonardo Balerdi, le nouveau roc romain, offrira un gros chèque à Marseille s’il joue beaucoup",
-      "message": "🚨 PSG - AS Rome : pourquoi Leonardo Balerdi, le nouveau roc romain, offrira un gros chèque à Marseille s’il joue beaucoup\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-pourquoi-leonardo-balerdi-le-nouveau-roc-romain-offrira-un-gros-cheque-a-marseille-sil-joue-beaucoup-25-11-2026-G7REVHDEZNCBFKEINOFWBHDI2A.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_psg-as-rome-p.png",
-      "date": "2026-11-27T12:20:38.853915+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/tennis/je-serai-innocente-de-cette-accusation-le-tennisman-arthur-rinderknech-dement-avoir-refuse-de-se-soumettre-a-un-controle-antidopage-25-11-2026-4A5Y52CIXJBAZCEEYCNGGW63G4.php",
       "type": "news",
@@ -1911,6 +1895,22 @@
       "message": "⚽ BUUUT ! Everton marque.\n\n📊 Everton 1 - 1 Liverpool\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560656-1-1.png",
       "date": "2026-11-29T12:33:01.491244+00:00"
+    },
+    {
+      "id": "fdgoal-559619-0-1",
+      "type": "event",
+      "title": "Auxerre 0 - 1 Marseille",
+      "message": "⚽ BUUUT ! Marseille marque.\n\n📊 Auxerre 0 - 1 Marseille\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559619-0-1.png",
+      "date": "2026-11-29T14:13:38.220316+00:00"
+    },
+    {
+      "id": "fdgoal-560659-0-1",
+      "type": "event",
+      "title": "Brighton Hove 0 - 1 Newcastle",
+      "message": "⚽ BUUUT ! Newcastle marque.\n\n📊 Brighton Hove 0 - 1 Newcastle\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560659-0-1.png",
+      "date": "2026-11-29T14:18:26.685456+00:00"
     }
   ],
   "feed_health": {
@@ -2187,7 +2187,7 @@
     ],
     "559619": [
       0,
-      0
+      1
     ],
     "560657": [
       0,
@@ -2199,7 +2199,7 @@
     ],
     "560659": [
       0,
-      0
+      1
     ],
     "560661": [
       0,
@@ -2208,8 +2208,8 @@
   },
   "live_calls": {
     "date": "2026-11-29",
-    "n": 21,
-    "last": "2026-11-29T14:10:08.411606+00:00"
+    "n": 27,
+    "last": "2026-11-29T14:21:32.411243+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -2942,8 +2942,18 @@
       "h": "Everton",
       "a": "Liverpool",
       "n": 2
+    },
+    {
+      "h": "Auxerre",
+      "a": "Marseille",
+      "n": 1
+    },
+    {
+      "h": "Brighton Hove",
+      "a": "Newcastle",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-11-29T12:42:56.867241+00:00",
+  "apif_urgent": "2026-11-29T14:28:21.577435+00:00",
   "_cap_logged": "2026-11-28"
 }
