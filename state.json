@@ -289,18 +289,10 @@
     "fdgoal-559615-1-1",
     "fdgoal-565872-1-2",
     "fdgoal-558511-1-0",
-    "fdgoal-564764-0-2"
+    "fdgoal-564764-0-2",
+    "fdgoal-558511-2-0"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/basket/basket-la-nba-devoile-un-plan-de-10-milliards-deuros-pour-le-developpement-des-salles-modernes-en-europe-25-11-2026-FW3EXL2GN5FLXPIEVCNS5X2N34.php",
-      "type": "news",
-      "title": "Basket : la NBA dévoile un plan de 10 milliards d’euros pour le développement « des salles modernes » en Europe",
-      "message": "🚨 Basket : la NBA dévoile un plan de 10 milliards d’euros pour le développement « des salles modernes » en Europe\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/basket/basket-la-nba-devoile-un-plan-de-10-milliards-deuros-pour-le-developpement-des-salles-modernes-en-europe-25-11-2026-FW3EXL2GN5FLXPIEVCNS5X2N34.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_basket_basket-la-nba-devoile-un-plan-de-10.png",
-      "date": "2026-11-28T00:41:20.316938+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/hier-le-mauvais-perdant-le-competiteur-a-parle-la-mise-au-point-de-florian-thauvin-au-lendemain-de-son-interview-polemique-25-11-2026-PPJ3FIS7XJAJFJXX3F54Z6DEYE.php",
       "type": "news",
@@ -1936,6 +1928,14 @@
       "message": "⚽ BUUUT ! Sevilla FC marque.\n\n📊 Real Sociedad 0 - 2 Sevilla FC\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
       "image": "cards/fdgoal-564764-0-2.png",
       "date": "2026-11-29T20:47:13.855369+00:00"
+    },
+    {
+      "id": "fdgoal-558511-2-0",
+      "type": "event",
+      "title": "Como 1907 2 - 0 Juventus",
+      "message": "⚽ BUUUT ! Como 1907 marque.\n\n📊 Como 1907 2 - 0 Juventus\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558511-2-0.png",
+      "date": "2026-11-29T21:15:37.453529+00:00"
     }
   ],
   "feed_health": {
@@ -2264,7 +2264,7 @@
       1
     ],
     "558511": [
-      1,
+      2,
       0
     ],
     "564764": [
@@ -3278,8 +3278,13 @@
       "h": "Real Sociedad",
       "a": "Sevilla FC",
       "n": 2
+    },
+    {
+      "h": "Como 1907",
+      "a": "Juventus",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-11-29T20:57:09.407794+00:00",
+  "apif_urgent": "2026-11-29T21:25:33.381599+00:00",
   "_cap_logged": "2026-11-29"
 }
