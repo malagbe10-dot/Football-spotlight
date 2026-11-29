@@ -251,27 +251,11 @@
     "fdgoal-560661-0-2",
     "fdgoal-560657-1-2",
     "fdgoal-564766-0-1",
-    "fdgoal-564766-1-1"
+    "fdgoal-564766-1-1",
+    "fdgoal-560660-0-2",
+    "fdgoal-564766-1-2"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/formule-1/jai-termine-plus-de-80-des-missions-en-plein-week-end-de-gp-de-f1-a-las-vegas-max-verstappen-a-accumule-40-heures-de-jeu-sur-gta-6-25-11-2026-UOZC7YVBOZD6JDMS6IJD6FG6G4.php",
-      "type": "news",
-      "title": "« J’ai terminé plus de 80 % des missions » : en plein week-end de GP de F1 à Las Vegas, Max Verstappen a accumulé 40 heures de jeu sur GTA 6",
-      "message": "🚨 « J’ai terminé plus de 80 % des missions » : en plein week-end de GP de F1 à Las Vegas, Max Verstappen a accumulé 40 heures de jeu sur GTA 6\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/formule-1/jai-termine-plus-de-80-des-missions-en-plein-week-end-de-gp-de-f1-a-las-vegas-max-verstappen-a-accumule-40-heures-de-jeu-sur-gta-6-25-11-2026-UOZC7YVBOZD6JDMS6IJD6FG6G4.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_formule-1_jai-termine-plus-de-80-des-missi.png",
-      "date": "2026-11-27T13:50:49.016233+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-on-ne-sy-attendait-pas-du-tout-comment-le-surprenant-donyell-malen-est-devenu-lun-des-attaquants-les-plus-dangereux-deurope-25-11-2026-BCVUS35ECZFWTLK6N7MSZUIVYQ.php",
-      "type": "news",
-      "title": "PSG - AS Rome : « On ne s’y attendait pas du tout ! », comment le surprenant Donyell Malen est devenu l’un des attaquants les plus dangereux d’Europe ?",
-      "message": "🚨 PSG - AS Rome : « On ne s’y attendait pas du tout ! », comment le surprenant Donyell Malen est devenu l’un des attaquants les plus dangereux d’Europe ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-on-ne-sy-attendait-pas-du-tout-comment-le-surprenant-donyell-malen-est-devenu-lun-des-attaquants-les-plus-dangereux-deurope-25-11-2026-BCVUS35ECZFWTLK6N7MSZUIVYQ.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_psg-as-rome-o.png",
-      "date": "2026-11-27T13:50:53.151108+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/coupe-d-afrique-des-nations/cest-archi-faux-le-president-de-la-federation-senegalaise-repond-aux-soupcons-du-maroc-sur-un-contact-telephonique-avec-un-arbitre-du-tas-25-11-2026-GWVGFZILCJHZRJ36GSMSB5KYPI.php",
       "type": "news",
@@ -1911,6 +1895,22 @@
       "message": "⚽ BUUUT ! Deportivo marque.\n\n📊 Deportivo 1 - 1 Barça\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
       "image": "cards/fdgoal-564766-1-1.png",
       "date": "2026-11-29T15:34:32.726935+00:00"
+    },
+    {
+      "id": "fdgoal-560660-0-2",
+      "type": "event",
+      "title": "Sunderland 0 - 2 Tottenham",
+      "message": "⚽ BUUUT ! Tottenham marque.\n\n📊 Sunderland 0 - 2 Tottenham\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560660-0-2.png",
+      "date": "2026-11-29T15:40:46.206824+00:00"
+    },
+    {
+      "id": "fdgoal-564766-1-2",
+      "type": "event",
+      "title": "Deportivo 1 - 2 Barça",
+      "message": "⚽ BUUUT ! Barça marque.\n\n📊 Deportivo 1 - 2 Barça\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564766-1-2.png",
+      "date": "2026-11-29T15:45:34.437542+00:00"
     }
   ],
   "feed_health": {
@@ -2195,7 +2195,7 @@
     ],
     "560660": [
       0,
-      1
+      2
     ],
     "560659": [
       0,
@@ -2211,13 +2211,13 @@
     ],
     "564766": [
       1,
-      1
+      2
     ]
   },
   "live_calls": {
     "date": "2026-11-29",
-    "n": 67,
-    "last": "2026-11-29T15:34:27.352139+00:00"
+    "n": 70,
+    "last": "2026-11-29T15:39:16.189189+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3030,8 +3030,18 @@
       "h": "Deportivo",
       "a": "Barça",
       "n": 2
+    },
+    {
+      "h": "Sunderland",
+      "a": "Tottenham",
+      "n": 2
+    },
+    {
+      "h": "Deportivo",
+      "a": "Barça",
+      "n": 3
     }
   ],
-  "apif_urgent": "2026-11-29T15:44:27.352102+00:00",
-  "_cap_logged": "2026-11-28"
+  "apif_urgent": "2026-11-29T15:55:29.399174+00:00",
+  "_cap_logged": "2026-11-29"
 }
