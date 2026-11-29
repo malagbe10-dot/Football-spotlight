@@ -296,17 +296,10 @@
     "fdgoal-558511-3-0",
     "fdgoal-564764-1-3",
     "fdgoal-559615-2-2",
-    "fdgoal-564764-2-3"
+    "fdgoal-564764-2-3",
+    "fdgoal-564764-2-4"
   ],
   "history": [
-    {
-      "id": "result-567361",
-      "type": "score",
-      "title": "Marítimo 1 - 2 CD Nacional",
-      "message": "⏱️ TERMINÉ\n\n⚽ MARÍTIMO 1 - 2 CD NACIONAL\n\n✅ Victoire de CD Nacional\n🏆 Primeira Liga · Journée 12\n\n#Football #PrimeiraLiga",
-      "image": "cards/result-567361.png",
-      "date": "2026-11-28T01:41:19.204546+00:00"
-    },
     {
       "id": "result-555105",
       "type": "score",
@@ -1936,6 +1929,14 @@
       "message": "⚽ BUUUT ! Real Sociedad marque.\n\n📊 Real Sociedad 2 - 3 Sevilla FC\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
       "image": "cards/fdgoal-564764-2-3.png",
       "date": "2026-11-29T22:00:27.792754+00:00"
+    },
+    {
+      "id": "fdgoal-564764-2-4",
+      "type": "event",
+      "title": "Real Sociedad 2 - 4 Sevilla FC",
+      "message": "⚽ BUUUT ! Sevilla FC marque.\n\n📊 Real Sociedad 2 - 4 Sevilla FC\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564764-2-4.png",
+      "date": "2026-11-29T22:05:27.652531+00:00"
     }
   ],
   "feed_health": {
@@ -1955,57 +1956,57 @@
     "https://www.20minutes.fr/feeds/rss-sport.xml": {},
     "https://www.leparisien.fr/sports/rss.xml": {},
     "https://www.goal.com/feeds/fr/news": {
-      "fails": 25,
-      "next": "2026-11-29T22:23:10.067497+00:00"
+      "fails": 26,
+      "next": "2026-11-30T04:33:35.325320+00:00"
     },
     "https://www.actufoot.com/feed": {
-      "fails": 25,
-      "next": "2026-11-29T22:23:10.067497+00:00"
+      "fails": 26,
+      "next": "2026-11-30T04:33:35.325320+00:00"
     },
     "https://www.footsur7.fr/feed/": {
-      "fails": 25,
-      "next": "2026-11-29T22:23:10.067497+00:00"
+      "fails": 26,
+      "next": "2026-11-30T04:33:35.325320+00:00"
     },
     "https://www.mercato365.com/rss": {},
     "https://www.africatopsports.com/feed/": {},
     "https://www.afrik-foot.com/feed": {},
     "https://www.footafrica365.fr/feed": {
-      "fails": 25,
-      "next": "2026-11-29T22:23:10.067497+00:00"
+      "fails": 26,
+      "next": "2026-11-30T04:33:35.325320+00:00"
     },
     "https://www.bbc.com/afrique/sport/rss.xml": {
-      "fails": 25,
-      "next": "2026-11-29T22:23:10.067497+00:00"
+      "fails": 26,
+      "next": "2026-11-30T04:33:35.325320+00:00"
     },
     "https://www.goal.com/feeds/en/news": {
-      "fails": 25,
-      "next": "2026-11-29T22:23:10.067497+00:00"
+      "fails": 26,
+      "next": "2026-11-30T04:33:35.325320+00:00"
     },
     "https://www.fourfourtwo.com/feed": {
-      "fails": 25,
-      "next": "2026-11-29T22:23:10.067497+00:00"
+      "fails": 26,
+      "next": "2026-11-30T04:33:35.325320+00:00"
     },
     "https://www.independent.co.uk/sport/football/rss": {
-      "fails": 25,
-      "next": "2026-11-29T22:23:10.067497+00:00"
+      "fails": 26,
+      "next": "2026-11-30T04:33:35.325320+00:00"
     },
     "https://www.telegraph.co.uk/football/rss.xml": {},
     "https://www.cbssports.com/rss/headlines/soccer/": {},
     "https://talksport.com/football/feed/": {},
     "https://www.90min.com/posts.rss": {},
     "https://www.sport.es/es/rss/futbol/rss.xml": {
-      "fails": 25,
-      "next": "2026-11-29T22:23:10.067497+00:00"
+      "fails": 26,
+      "next": "2026-11-30T04:33:35.325320+00:00"
     },
     "https://www.gazzetta.it/rss/calcio.xml": {},
     "https://www.corrieredellosport.it/rss/calcio": {},
     "https://rss.kicker.de/news/aktuell": {
-      "fails": 25,
-      "next": "2026-11-29T22:23:10.067497+00:00"
+      "fails": 26,
+      "next": "2026-11-30T04:33:35.325320+00:00"
     },
     "https://www.record.pt/rss/futebol.xml": {
-      "fails": 25,
-      "next": "2026-11-29T22:23:10.067497+00:00"
+      "fails": 26,
+      "next": "2026-11-30T04:33:35.325320+00:00"
     }
   },
   "lineup_calls": {
@@ -2269,7 +2270,7 @@
     ],
     "564764": [
       2,
-      3
+      4
     ]
   },
   "live_calls": {
@@ -3313,8 +3314,13 @@
       "h": "Real Sociedad",
       "a": "Sevilla FC",
       "n": 5
+    },
+    {
+      "h": "Real Sociedad",
+      "a": "Sevilla FC",
+      "n": 6
     }
   ],
-  "apif_urgent": "2026-11-29T22:10:23.842534+00:00",
+  "apif_urgent": "2026-11-29T22:15:23.799964+00:00",
   "_cap_logged": "2026-11-29"
 }
