@@ -239,45 +239,13 @@
     "fdgoal-559619-0-1",
     "fdgoal-560659-0-1",
     "fdgoal-564761-0-1",
-    "fdgoal-560657-0-1"
+    "fdgoal-560657-0-1",
+    "fdgoal-564761-1-1",
+    "fdgoal-560657-1-1",
+    "fdgoal-560660-0-1",
+    "fdgoal-565873-1-0"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/rennes-premier-contrat-professionnel-pour-lattaquant-mouhammad-valmy-25-11-2026-274INJQ4PNGYFD6K4M5KMLXXLA.php",
-      "type": "news",
-      "title": "Rennes : premier contrat professionnel pour l’attaquant Mouhammad Valmy",
-      "message": "🚨 Rennes : premier contrat professionnel pour l’attaquant Mouhammad Valmy\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-1/rennes-premier-contrat-professionnel-pour-lattaquant-mouhammad-valmy-25-11-2026-274INJQ4PNGYFD6K4M5KMLXXLA.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_rennes-premier-contrat-pr.png",
-      "date": "2026-11-27T12:50:37.721766+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/ligue-des-champions-ladorable-reaction-du-fils-de-rafael-nadal-apres-le-but-exceptionnel-de-jude-bellingham-avec-le-real-madrid-25-11-2026-I75JO2IBEVEPHPFHEKLSKVFELE.php",
-      "type": "news",
-      "title": "Ligue des champions : l’adorable réaction du fils de Rafael Nadal après le but exceptionnel de Jude Bellingham avec le Real Madrid",
-      "message": "🚨 Ligue des champions : l’adorable réaction du fils de Rafael Nadal après le but exceptionnel de Jude Bellingham avec le Real Madrid\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/ligue-des-champions-ladorable-reaction-du-fils-de-rafael-nadal-apres-le-but-exceptionnel-de-jude-bellingham-avec-le-real-madrid-25-11-2026-I75JO2IBEVEPHPFHEKLSKVFELE.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_ligue-des-cha.png",
-      "date": "2026-11-27T12:50:40.618677+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/je-suis-fatigue-florian-thauvin-ecourte-une-interview-apres-la-nouvelle-deroute-du-rc-lens-en-ligue-des-champions-25-11-2026-6MNIHU5AYNFHZLJK7HQDFSZQVM.php",
-      "type": "news",
-      "title": "« Je suis fatigué » : Florian Thauvin écourte une interview après la nouvelle déroute du RC Lens en Ligue des champions",
-      "message": "🚨 « Je suis fatigué » : Florian Thauvin écourte une interview après la nouvelle déroute du RC Lens en Ligue des champions\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/je-suis-fatigue-florian-thauvin-ecourte-une-interview-apres-la-nouvelle-deroute-du-rc-lens-en-ligue-des-champions-25-11-2026-6MNIHU5AYNFHZLJK7HQDFSZQVM.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_je-suis-fatig.png",
-      "date": "2026-11-27T12:50:43.805192+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/bresil-deux-ingenieurs-condamnes-a-huit-ans-de-prison-apres-la-mort-de-dix-joueurs-du-centre-de-formation-de-flamengo-25-11-2026-LTGMU7SN3FHRZEJGUO2RMIXHN4.php",
-      "type": "news",
-      "title": "Brésil : deux ingénieurs condamnés à huit ans de prison après la mort de dix joueurs du centre de formation de Flamengo",
-      "message": "🚨 Brésil : deux ingénieurs condamnés à huit ans de prison après la mort de dix joueurs du centre de formation de Flamengo\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/bresil-deux-ingenieurs-condamnes-a-huit-ans-de-prison-apres-la-mort-de-dix-joueurs-du-centre-de-formation-de-flamengo-25-11-2026-LTGMU7SN3FHRZEJGUO2RMIXHN4.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_bresil-deux-ingenieurs-condamnes-.png",
-      "date": "2026-11-27T12:50:47.177336+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/je-voudrais-commencer-avec-quelque-chose-de-plus-important-que-le-football-le-beau-message-de-soutien-de-rayan-cherki-a-desire-doue-25-11-2026-QZGIOAHGJZAE3OYNUGY6AHSPYM.php",
       "type": "news",
@@ -1911,6 +1879,38 @@
       "message": "⚽ BUUUT ! Bournemouth marque.\n\n📊 Fulham 0 - 1 Bournemouth\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560657-0-1.png",
       "date": "2026-11-29T14:33:12.774709+00:00"
+    },
+    {
+      "id": "fdgoal-564761-1-1",
+      "type": "event",
+      "title": "Valencia 1 - 1 Osasuna",
+      "message": "⚽ BUUUT ! Valencia marque.\n\n📊 Valencia 1 - 1 Osasuna\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564761-1-1.png",
+      "date": "2026-11-29T14:38:02.216211+00:00"
+    },
+    {
+      "id": "fdgoal-560657-1-1",
+      "type": "event",
+      "title": "Fulham 1 - 1 Bournemouth",
+      "message": "⚽ BUUUT ! Fulham marque.\n\n📊 Fulham 1 - 1 Bournemouth\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560657-1-1.png",
+      "date": "2026-11-29T14:40:26.373426+00:00"
+    },
+    {
+      "id": "fdgoal-560660-0-1",
+      "type": "event",
+      "title": "Sunderland 0 - 1 Tottenham",
+      "message": "⚽ BUUUT ! Tottenham marque.\n\n📊 Sunderland 0 - 1 Tottenham\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560660-0-1.png",
+      "date": "2026-11-29T14:46:26.567073+00:00"
+    },
+    {
+      "id": "fdgoal-565873-1-0",
+      "type": "event",
+      "title": "Freiburg 1 - 0 RB Leipzig",
+      "message": "⚽ BUUUT ! Freiburg marque.\n\n📊 Freiburg 1 - 0 RB Leipzig\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565873-1-0.png",
+      "date": "2026-11-29T14:46:31.034057+00:00"
     }
   ],
   "feed_health": {
@@ -2178,7 +2178,7 @@
       1
     ],
     "564761": [
-      0,
+      1,
       1
     ],
     "558509": [
@@ -2190,12 +2190,12 @@
       1
     ],
     "560657": [
-      0,
+      1,
       1
     ],
     "560660": [
       0,
-      0
+      1
     ],
     "560659": [
       0,
@@ -2204,12 +2204,16 @@
     "560661": [
       0,
       0
+    ],
+    "565873": [
+      1,
+      0
     ]
   },
   "live_calls": {
     "date": "2026-11-29",
-    "n": 34,
-    "last": "2026-11-29T14:32:41.104867+00:00"
+    "n": 42,
+    "last": "2026-11-29T14:45:32.195543+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -2962,8 +2966,28 @@
       "h": "Fulham",
       "a": "Bournemouth",
       "n": 1
+    },
+    {
+      "h": "Valencia",
+      "a": "Osasuna",
+      "n": 2
+    },
+    {
+      "h": "Fulham",
+      "a": "Bournemouth",
+      "n": 2
+    },
+    {
+      "h": "Sunderland",
+      "a": "Tottenham",
+      "n": 1
+    },
+    {
+      "h": "Freiburg",
+      "a": "RB Leipzig",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-11-29T14:43:08.038303+00:00",
+  "apif_urgent": "2026-11-29T14:56:21.911416+00:00",
   "_cap_logged": "2026-11-28"
 }
