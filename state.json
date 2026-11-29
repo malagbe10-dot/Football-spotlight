@@ -260,26 +260,11 @@
     "fdgoal-560661-2-3",
     "fdgoal-559618-1-0",
     "fdgoal-565873-2-2",
-    "fdgoal-564766-1-3"
+    "fdgoal-564766-1-3",
+    "fdgoal-559618-2-0",
+    "fdgoal-565871-0-1"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/psg/psg-un-fond-blanc-des-ailes-noires-le-maillot-wings-en-passe-de-faire-son-retour-25-11-2026-BG5GY3FTUFBTJPYD4DKYU53PR4.php",
-      "type": "news",
-      "title": "PSG : un fond blanc, des ailes noires… Le maillot « Wings » en passe de faire son retour ?",
-      "message": "🚨 PSG : un fond blanc, des ailes noires… Le maillot « Wings » en passe de faire son retour ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/psg/psg-un-fond-blanc-des-ailes-noires-le-maillot-wings-en-passe-de-faire-son-retour-25-11-2026-BG5GY3FTUFBTJPYD4DKYU53PR4.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_psg_psg-un-fond-blanc-des-ailes-n.png",
-      "date": "2026-11-27T14:21:06.420374+00:00"
-    },
-    {
-      "id": "fdgoal-565869-0-1",
-      "type": "event",
-      "title": "Bremen 0 - 1 M'gladbach",
-      "message": "⚽ BUUUT ! M'gladbach marque.\n\n📊 Bremen 0 - 1 M'gladbach\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565869-0-1.png",
-      "date": "2026-11-27T20:03:19.686548+00:00"
-    },
     {
       "id": "fdgoal-558515-1-0",
       "type": "event",
@@ -1911,6 +1896,22 @@
       "message": "⚽ BUUUT ! Barça marque.\n\n📊 Deportivo 1 - 3 Barça\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
       "image": "cards/fdgoal-564766-1-3.png",
       "date": "2026-11-29T16:34:44.770404+00:00"
+    },
+    {
+      "id": "fdgoal-559618-2-0",
+      "type": "event",
+      "title": "Toulouse 2 - 0 Stade Rennais",
+      "message": "⚽ BUUUT ! Toulouse marque.\n\n📊 Toulouse 2 - 0 Stade Rennais\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559618-2-0.png",
+      "date": "2026-11-29T16:43:09.941106+00:00"
+    },
+    {
+      "id": "fdgoal-565871-0-1",
+      "type": "event",
+      "title": "Hoffenheim 0 - 1 Augsburg",
+      "message": "⚽ BUUUT ! Augsburg marque.\n\n📊 Hoffenheim 0 - 1 Augsburg\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565871-0-1.png",
+      "date": "2026-11-29T16:47:58.958449+00:00"
     }
   ],
   "feed_health": {
@@ -2214,8 +2215,16 @@
       3
     ],
     "559618": [
-      1,
+      2,
       0
+    ],
+    "560654": [
+      0,
+      0
+    ],
+    "565871": [
+      0,
+      1
     ]
   },
   "live_calls": {
@@ -3079,8 +3088,18 @@
       "h": "Deportivo",
       "a": "Barça",
       "n": 4
+    },
+    {
+      "h": "Toulouse",
+      "a": "Stade Rennais",
+      "n": 2
+    },
+    {
+      "h": "Hoffenheim",
+      "a": "Augsburg",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-11-29T16:44:40.009546+00:00",
+  "apif_urgent": "2026-11-29T16:57:54.202049+00:00",
   "_cap_logged": "2026-11-29"
 }
