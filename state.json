@@ -1949,7 +1949,9 @@
     "https://www.france24.com/fr/sports/rss": {},
     "https://www.rfi.fr/fr/sport/rss": {},
     "https://www.20minutes.fr/feeds/rss-sport.xml": {},
-    "https://www.leparisien.fr/sports/rss.xml": {},
+    "https://www.leparisien.fr/sports/rss.xml": {
+      "fails": 1
+    },
     "https://www.goal.com/feeds/fr/news": {
       "fails": 25,
       "next": "2026-11-29T22:23:10.067497+00:00"
