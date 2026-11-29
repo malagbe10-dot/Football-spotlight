@@ -237,27 +237,11 @@
     "fdgoal-560656-0-1",
     "fdgoal-560656-1-1",
     "fdgoal-559619-0-1",
-    "fdgoal-560659-0-1"
+    "fdgoal-560659-0-1",
+    "fdgoal-564761-0-1",
+    "fdgoal-560657-0-1"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/tennis/je-serai-innocente-de-cette-accusation-le-tennisman-arthur-rinderknech-dement-avoir-refuse-de-se-soumettre-a-un-controle-antidopage-25-11-2026-4A5Y52CIXJBAZCEEYCNGGW63G4.php",
-      "type": "news",
-      "title": "« Je serai innocenté de cette accusation » : le tennisman Arthur Rinderknech dément avoir refusé de se soumettre à un contrôle antidopage",
-      "message": "🚨 « Je serai innocenté de cette accusation » : le tennisman Arthur Rinderknech dément avoir refusé de se soumettre à un contrôle antidopage\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/tennis/je-serai-innocente-de-cette-accusation-le-tennisman-arthur-rinderknech-dement-avoir-refuse-de-se-soumettre-a-un-controle-antidopage-25-11-2026-4A5Y52CIXJBAZCEEYCNGGW63G4.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_tennis_je-serai-innocente-de-cette-accusat.png",
-      "date": "2026-11-27T12:20:42.398143+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/marquinhos-cest-le-numero-un-luis-fernandez-fait-du-bresilien-la-legende-du-psg-25-11-2026-7SQ2J2VBVBBEDARRW236CLIEPM.php",
-      "type": "news",
-      "title": "« Marquinhos, c’est le numéro un ! » : Luis Fernandez fait du Brésilien « LA légende » du PSG",
-      "message": "🚨 « Marquinhos, c’est le numéro un ! » : Luis Fernandez fait du Brésilien « LA légende » du PSG\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/marquinhos-cest-le-numero-un-luis-fernandez-fait-du-bresilien-la-legende-du-psg-25-11-2026-7SQ2J2VBVBBEDARRW236CLIEPM.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_marquinhos-ce.png",
-      "date": "2026-11-27T12:20:45.578290+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/ligue-1/rennes-premier-contrat-professionnel-pour-lattaquant-mouhammad-valmy-25-11-2026-274INJQ4PNGYFD6K4M5KMLXXLA.php",
       "type": "news",
@@ -1911,6 +1895,22 @@
       "message": "⚽ BUUUT ! Newcastle marque.\n\n📊 Brighton Hove 0 - 1 Newcastle\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560659-0-1.png",
       "date": "2026-11-29T14:18:26.685456+00:00"
+    },
+    {
+      "id": "fdgoal-564761-0-1",
+      "type": "event",
+      "title": "Valencia 0 - 1 Osasuna",
+      "message": "⚽ BUUUT ! Osasuna marque.\n\n📊 Valencia 0 - 1 Osasuna\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564761-0-1.png",
+      "date": "2026-11-29T14:28:11.589031+00:00"
+    },
+    {
+      "id": "fdgoal-560657-0-1",
+      "type": "event",
+      "title": "Fulham 0 - 1 Bournemouth",
+      "message": "⚽ BUUUT ! Bournemouth marque.\n\n📊 Fulham 0 - 1 Bournemouth\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560657-0-1.png",
+      "date": "2026-11-29T14:33:12.774709+00:00"
     }
   ],
   "feed_health": {
@@ -2179,7 +2179,7 @@
     ],
     "564761": [
       0,
-      0
+      1
     ],
     "558509": [
       0,
@@ -2191,7 +2191,7 @@
     ],
     "560657": [
       0,
-      0
+      1
     ],
     "560660": [
       0,
@@ -2208,8 +2208,8 @@
   },
   "live_calls": {
     "date": "2026-11-29",
-    "n": 28,
-    "last": "2026-11-29T14:23:05.112828+00:00"
+    "n": 34,
+    "last": "2026-11-29T14:32:41.104867+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -2952,8 +2952,18 @@
       "h": "Brighton Hove",
       "a": "Newcastle",
       "n": 1
+    },
+    {
+      "h": "Valencia",
+      "a": "Osasuna",
+      "n": 1
+    },
+    {
+      "h": "Fulham",
+      "a": "Bournemouth",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-11-29T14:28:21.577435+00:00",
+  "apif_urgent": "2026-11-29T14:43:08.038303+00:00",
   "_cap_logged": "2026-11-28"
 }
