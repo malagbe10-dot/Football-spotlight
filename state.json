@@ -193,7 +193,13 @@
     "fdgoal-564762-1-2",
     "fdgoal-559617-2-1",
     "fdgoal-559613-0-3",
-    "fdgoal-559613-1-3"
+    "fdgoal-559613-1-3",
+    "fixtures-2026-11-29",
+    "result-564760",
+    "result-558513",
+    "result-565867",
+    "news-https://www.leparisien.fr/sports/formule-1/f1-je-ne-cherche-pas-a-etre-son-meilleur-ami-la-reponse-de-russell-a-verstappen-qui-lavait-juge-tellement-loin-de-son-niveau-26-11-2026-YKSYSVUFOVDJBOYZRZXHRGGPHU.php",
+    "news-https://www.leparisien.fr/sports/rugby/rugby-touche-aux-cervicales-linternational-francais-gaetan-barlot-contrait-darreter-sa-carriere-a-29-ans-26-11-2026-2O32RL7KUBEL3OJWX2BKIBDQGM.php"
   ],
   "history": [
     {
@@ -1823,6 +1829,56 @@
       "message": "⚽ BUUUT ! Le Havre marque.\n\n📊 Le Havre 1 - 3 Strasbourg\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
       "image": "cards/fdgoal-559613-1-3.png",
       "date": "2026-11-28T21:48:29.904872+00:00"
+    },
+    {
+      "id": "fixtures-2026-11-29",
+      "type": "fixtures",
+      "title": "Matchs du dimanche 29 novembre 2026",
+      "message": "📅 MATCHS DU JOUR – dimanche 29 novembre 2026\n\n🕒 11:15 – Den Haag vs Utrecht (Eredivisie)\n🕒 11:30 – Udinese vs Fiorentina (Serie A)\n🕒 12:00 – Swansea vs Cardiff (Championship)\n🕒 12:00 – Everton vs Liverpool (Premier League)\n🕒 13:00 – Valencia vs Osasuna (Primera Division)\n🕒 13:30 – Sittard vs Heerenveen (Eredivisie)\n🕒 13:30 – Feyenoord vs Ajax (Eredivisie)\n🕒 14:00 – Auxerre vs Marseille (Ligue 1)\n🕒 14:00 – Sassuolo vs Napoli (Serie A)\n🕒 14:05 – Fulham vs Bournemouth (Premier League)\n🕒 14:05 – Sunderland vs Tottenham (Premier League)\n🕒 14:05 – Crystal Palace vs Hull City (Premier League)\n🕒 14:05 – Brighton Hove vs Newcastle (Premier League)\n🕒 14:30 – Freiburg vs RB Leipzig (Bundesliga)\n🕒 15:15 – Deportivo vs Barça (Primera Division)\n\n🔥 Bon match à tous !\n\n#Football",
+      "image": "cards/fixtures-2026-11-29.png",
+      "date": "2026-11-29T00:22:27.873661+00:00"
+    },
+    {
+      "id": "result-564760",
+      "type": "score",
+      "title": "Real Betis 0 - 1 Rayo Vallecano",
+      "message": "⏱️ TERMINÉ\n\n⚽ REAL BETIS 0 - 1 RAYO VALLECANO\n\n✅ Victoire de Rayo Vallecano\n🏆 Primera Division · Journée 14\n\n#Football #PrimeraDivision",
+      "image": "cards/result-564760.png",
+      "date": "2026-11-29T00:22:31.933123+00:00"
+    },
+    {
+      "id": "result-558513",
+      "type": "score",
+      "title": "Frosinone 3 - 0 Parma",
+      "message": "⏱️ TERMINÉ\n\n⚽ FROSINONE 3 - 0 PARMA\n\n✅ Victoire de Frosinone\n🏆 Serie A · Journée 13\n\n#Football #SerieA",
+      "image": "cards/result-558513.png",
+      "date": "2026-11-29T00:22:36.145834+00:00"
+    },
+    {
+      "id": "result-565867",
+      "type": "score",
+      "title": "Mainz 2 - 1 Union Berlin",
+      "message": "⏱️ TERMINÉ\n\n⚽ MAINZ 2 - 1 UNION BERLIN\n\n✅ Victoire de Mainz\n🏆 Bundesliga · Journée 11\n\n#Football #Bundesliga",
+      "image": "cards/result-565867.png",
+      "date": "2026-11-29T00:22:40.098701+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/formule-1/f1-je-ne-cherche-pas-a-etre-son-meilleur-ami-la-reponse-de-russell-a-verstappen-qui-lavait-juge-tellement-loin-de-son-niveau-26-11-2026-YKSYSVUFOVDJBOYZRZXHRGGPHU.php",
+      "type": "news",
+      "title": "F1 : « Je ne cherche pas à être son meilleur ami », la réponse de Russell à Verstappen, qui l’avait jugé « tellement loin » de son niveau",
+      "message": "🚨 F1 : « Je ne cherche pas à être son meilleur ami », la réponse de Russell à Verstappen, qui l’avait jugé « tellement loin » de son niveau\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/formule-1/f1-je-ne-cherche-pas-a-etre-son-meilleur-ami-la-reponse-de-russell-a-verstappen-qui-lavait-juge-tellement-loin-de-son-niveau-26-11-2026-YKSYSVUFOVDJBOYZRZXHRGGPHU.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_formule-1_f1-je-ne-cherche-pas-a-etre-son-.png",
+      "date": "2026-11-29T00:22:43.401348+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/rugby/rugby-touche-aux-cervicales-linternational-francais-gaetan-barlot-contrait-darreter-sa-carriere-a-29-ans-26-11-2026-2O32RL7KUBEL3OJWX2BKIBDQGM.php",
+      "type": "news",
+      "title": "Rugby : touché aux cervicales, l’international français Gaëtan Barlot contrait d’arrêter sa carrière à 29 ans",
+      "message": "🚨 Rugby : touché aux cervicales, l’international français Gaëtan Barlot contrait d’arrêter sa carrière à 29 ans\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/rugby/rugby-touche-aux-cervicales-linternational-francais-gaetan-barlot-contrait-darreter-sa-carriere-a-29-ans-26-11-2026-2O32RL7KUBEL3OJWX2BKIBDQGM.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_rugby_rugby-touche-aux-cervicales-linterna.png",
+      "date": "2026-11-29T00:22:46.908053+00:00"
     }
   ],
   "feed_health": {
@@ -2808,5 +2864,6 @@
     }
   ],
   "apif_urgent": "2026-11-28T21:58:25.495130+00:00",
-  "_cap_logged": "2026-11-28"
+  "_cap_logged": "2026-11-28",
+  "_out_logged": true
 }
