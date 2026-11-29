@@ -211,59 +211,15 @@
     "result-561969",
     "result-565874",
     "news-https://www.leparisien.fr/sports/football/psg/ibrahimovic-di-maria-verratti-neymar-les-anecdotes-savoureuses-dun-ancien-titi-sur-les-stars-du-psg-quil-a-croisees-26-11-2026-F5KBROHLARCCHDVVOZT4WBWWIQ.php",
-    "news-https://www.leparisien.fr/sports/handball/handball-a-une-semaine-de-leuro-les-bleues-balayees-par-lallemagne-en-amical-26-11-2026-SYLI6W6C35AA5O72HZY3VPSNKI.php"
+    "news-https://www.leparisien.fr/sports/handball/handball-a-une-semaine-de-leuro-les-bleues-balayees-par-lallemagne-en-amical-26-11-2026-SYLI6W6C35AA5O72HZY3VPSNKI.php",
+    "result-565866",
+    "result-565868",
+    "result-561971",
+    "result-561966",
+    "news-https://www.leparisien.fr/sports/football/aime-jacquet-fete-ses-85-ans-sa-vie-apres-letoile-il-continue-a-trouver-son-bonheur-dans-la-nature-et-son-silence-27-11-2026-6QLU5DNIDZELZN25UVVOPOZQSI.php",
+    "news-https://www.leparisien.fr/sports/football/ligue-1/capitaux-talents-ambitions-avec-le-psg-et-le-pfc-paris-saffirme-comme-la-capitale-du-football-francais-27-11-2026-XKBTWP4POBD35GT7DIMZOCPVSA.php"
   ],
   "history": [
-    {
-      "id": "standings-PD-2026-W48",
-      "type": "standings",
-      "title": "Classement Primera Division",
-      "message": "📊 Classement Primera Division (top 10)\n\n🥇 Barça – 36 pts\n🥈 Real Madrid – 33 pts\n🥉 Atleti – 31 pts\n4. Real Betis – 27 pts\n5. Real Sociedad – 22 pts\n6. Sevilla FC – 19 pts\n7. Santander – 17 pts\n8. Athletic – 16 pts\n9. Alavés – 16 pts\n10. Villarreal – 15 pts\n\n📌 Barça est en tête avec 36 points en 13 matchs, 3 point(s) d'avance sur Real Madrid.\n\n#Football",
-      "image": "cards/standings-PD-2026-W48.png",
-      "date": "2026-11-24T00:12:48.763455+00:00"
-    },
-    {
-      "id": "standings-SA-2026-W48",
-      "type": "standings",
-      "title": "Classement Serie A",
-      "message": "📊 Classement Serie A (top 10)\n\n🥇 Lazio – 32 pts\n🥈 Roma – 30 pts\n🥉 Inter – 29 pts\n4. Milan – 27 pts\n5. Como 1907 – 26 pts\n6. Juventus – 21 pts\n7. Frosinone – 20 pts\n8. Napoli – 18 pts\n9. Bologna – 18 pts\n10. Genoa – 16 pts\n\n📌 Lazio est en tête avec 32 points en 12 matchs, 2 point(s) d'avance sur Roma.\n\n#Football",
-      "image": "cards/standings-SA-2026-W48.png",
-      "date": "2026-11-24T00:12:58.189143+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/nous-sommes-comme-ses-soldats-antoine-dupont-genie-du-rugby-devenu-capitaine-inconteste-du-xv-de-france-21-11-2026-CBRMM36WPVGTFBSPQHLOVYCICQ.php",
-      "type": "news",
-      "title": "« Nous sommes comme ses soldats » : Antoine Dupont, génie du rugby devenu capitaine incontesté du XV de France",
-      "message": "🚨 « Nous sommes comme ses soldats » : Antoine Dupont, génie du rugby devenu capitaine incontesté du XV de France\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/nous-sommes-comme-ses-soldats-antoine-dupont-genie-du-rugby-devenu-capitaine-inconteste-du-xv-de-france-21-11-2026-CBRMM36WPVGTFBSPQHLOVYCICQ.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_nous-sommes-comme-ses-s.png",
-      "date": "2026-11-24T00:13:01.594698+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/formule-1/formule-1-max-verstappen-partira-en-pole-position-au-grand-prix-de-las-vegas-apres-la-penalite-de-kimi-antonelli-21-11-2026-36SNLH2DTZEXBJADQ6EVTGAWEE.php",
-      "type": "news",
-      "title": "Formule 1 : Max Verstappen partira en pole position au Grand Prix de Las Vegas après la pénalité de Kimi Antonelli",
-      "message": "🚨 Formule 1 : Max Verstappen partira en pole position au Grand Prix de Las Vegas après la pénalité de Kimi Antonelli\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/formule-1/formule-1-max-verstappen-partira-en-pole-position-au-grand-prix-de-las-vegas-apres-la-penalite-de-kimi-antonelli-21-11-2026-36SNLH2DTZEXBJADQ6EVTGAWEE.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_formule-1_formule-1-max-verstappen-partira.png",
-      "date": "2026-11-24T00:13:04.755771+00:00"
-    },
-    {
-      "id": "standings-BL1-2026-W48",
-      "type": "standings",
-      "title": "Classement Bundesliga",
-      "message": "📊 Classement Bundesliga (top 10)\n\n🥇 Dortmund – 24 pts\n🥈 Bayern – 22 pts\n🥉 Freiburg – 22 pts\n4. RB Leipzig – 21 pts\n5. Leverkusen – 19 pts\n6. Bremen – 18 pts\n7. Frankfurt – 15 pts\n8. Stuttgart – 13 pts\n9. Elversberg – 13 pts\n10. Augsburg – 12 pts\n\n📌 Dortmund est en tête avec 24 points en 10 matchs, 2 point(s) d'avance sur Bayern.\n\n#Football",
-      "image": "cards/standings-BL1-2026-W48.png",
-      "date": "2026-11-24T00:42:29.449702+00:00"
-    },
-    {
-      "id": "standings-PPL-2026-W48",
-      "type": "standings",
-      "title": "Classement Primeira Liga",
-      "message": "📊 Classement Primeira Liga (top 10)\n\n🥇 Porto – 33 pts\n🥈 SL Benfica – 28 pts\n🥉 Sporting CP – 24 pts\n4. Santa Clara – 21 pts\n5. Arouca – 20 pts\n6. Acad. Viseu – 20 pts\n7. Gil Vicente – 18 pts\n8. Braga – 17 pts\n9. Moreirense – 14 pts\n10. Famalicão – 13 pts\n\n📌 Porto est en tête avec 33 points en 11 matchs, 5 point(s) d'avance sur SL Benfica.\n\n#Football",
-      "image": "cards/standings-PPL-2026-W48.png",
-      "date": "2026-11-24T00:42:38.693662+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/france-argentine-pourquoi-cela-sarreterait-maintenant-le-xv-de-france-en-route-vers-la-grande-finale-21-11-2026-K2GZNNURQVDXZFHLKND3Z5FGN4.php",
       "type": "news",
@@ -1897,6 +1853,56 @@
       "link": "https://www.leparisien.fr/sports/handball/handball-a-une-semaine-de-leuro-les-bleues-balayees-par-lallemagne-en-amical-26-11-2026-SYLI6W6C35AA5O72HZY3VPSNKI.php",
       "image": "cards/news-https___www_leparisien_fr_sports_handball_handball-a-une-semaine-de-leuro-l.png",
       "date": "2026-11-29T01:22:49.328690+00:00"
+    },
+    {
+      "id": "result-565866",
+      "type": "score",
+      "title": "1. FC Köln 5 - 0 Elversberg",
+      "message": "⏱️ TERMINÉ\n\n⚽ 1. FC KÖLN 5 - 0 ELVERSBERG\n\n✅ Victoire de 1. FC Köln\n🏆 Bundesliga · Journée 11\n\n#Football #Bundesliga",
+      "image": "cards/result-565866.png",
+      "date": "2026-11-29T01:52:41.430298+00:00"
+    },
+    {
+      "id": "result-565868",
+      "type": "score",
+      "title": "SC Paderborn 8 - 1 Schalke",
+      "message": "⏱️ TERMINÉ\n\n⚽ SC PADERBORN 8 - 1 SCHALKE\n\n✅ Victoire de SC Paderborn\n🏆 Bundesliga · Journée 11\n\n#Football #Bundesliga",
+      "image": "cards/result-565868.png",
+      "date": "2026-11-29T01:52:46.076826+00:00"
+    },
+    {
+      "id": "result-561971",
+      "type": "score",
+      "title": "Derby County 0 - 0 Watford",
+      "message": "⏱️ TERMINÉ\n\n⚽ DERBY COUNTY 0 - 0 WATFORD\n\n🤝 Match nul\n🏆 Championship · Journée 18\n\n#Football #Championship",
+      "image": "cards/result-561971.png",
+      "date": "2026-11-29T01:52:50.056693+00:00"
+    },
+    {
+      "id": "result-561966",
+      "type": "score",
+      "title": "QPR 1 - 1 Sheffield Utd",
+      "message": "⏱️ TERMINÉ\n\n⚽ QPR 1 - 1 SHEFFIELD UTD\n\n🤝 Match nul\n🏆 Championship · Journée 18\n\n#Football #Championship",
+      "image": "cards/result-561966.png",
+      "date": "2026-11-29T01:52:53.881654+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/aime-jacquet-fete-ses-85-ans-sa-vie-apres-letoile-il-continue-a-trouver-son-bonheur-dans-la-nature-et-son-silence-27-11-2026-6QLU5DNIDZELZN25UVVOPOZQSI.php",
+      "type": "news",
+      "title": "Aimé Jacquet fête ses 85 ans, sa vie après l’étoile : « Il continue à trouver son bonheur dans la nature et son silence »",
+      "message": "🚨 Aimé Jacquet fête ses 85 ans, sa vie après l’étoile : « Il continue à trouver son bonheur dans la nature et son silence »\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/aime-jacquet-fete-ses-85-ans-sa-vie-apres-letoile-il-continue-a-trouver-son-bonheur-dans-la-nature-et-son-silence-27-11-2026-6QLU5DNIDZELZN25UVVOPOZQSI.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_aime-jacquet-fete-ses-85-ans-sa-v.png",
+      "date": "2026-11-29T01:52:57.232953+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/capitaux-talents-ambitions-avec-le-psg-et-le-pfc-paris-saffirme-comme-la-capitale-du-football-francais-27-11-2026-XKBTWP4POBD35GT7DIMZOCPVSA.php",
+      "type": "news",
+      "title": "Capitaux, talents, ambitions : avec le PSG et le PFC, Paris s’affirme comme la capitale du football français",
+      "message": "🚨 Capitaux, talents, ambitions : avec le PSG et le PFC, Paris s’affirme comme la capitale du football français\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/ligue-1/capitaux-talents-ambitions-avec-le-psg-et-le-pfc-paris-saffirme-comme-la-capitale-du-football-francais-27-11-2026-XKBTWP4POBD35GT7DIMZOCPVSA.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_capitaux-talents-ambition.png",
+      "date": "2026-11-29T01:53:00.331979+00:00"
     }
   ],
   "feed_health": {
