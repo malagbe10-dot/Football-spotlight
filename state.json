@@ -256,18 +256,10 @@
     "fdgoal-564766-1-2",
     "fdgoal-565873-2-1",
     "fdgoal-560661-0-3",
-    "fdgoal-560661-1-3"
+    "fdgoal-560661-1-3",
+    "fdgoal-560661-2-3"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/lille-bayern-paix-et-tranquillite-comment-le-club-allemand-tente-dapaiser-la-polemique-des-absences-passageres-de-jamal-musiala-25-11-2026-R5ANPTCVBJD2JCPE5ZLJRYEI3M.php",
-      "type": "news",
-      "title": "Lille-Bayern : « Paix et tranquillité », comment le club allemand tente d’apaiser la polémique des « absences passagères » de Jamal Musiala",
-      "message": "🚨 Lille-Bayern : « Paix et tranquillité », comment le club allemand tente d’apaiser la polémique des « absences passagères » de Jamal Musiala\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/lille-bayern-paix-et-tranquillite-comment-le-club-allemand-tente-dapaiser-la-polemique-des-absences-passageres-de-jamal-musiala-25-11-2026-R5ANPTCVBJD2JCPE5ZLJRYEI3M.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_lille-bayern-.png",
-      "date": "2026-11-27T13:51:07.806043+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/equipe-de-france/jaime-bien-la-tomate-tas-un-probleme-burger-king-devoile-le-betiser-de-sa-publicite-avec-didier-deschamps-25-11-2026-2LAW5IXCZNDOTBA54CTYRVPAAY.php",
       "type": "news",
@@ -1911,6 +1903,14 @@
       "message": "⚽ BUUUT ! Crystal Palace marque.\n\n📊 Crystal Palace 1 - 3 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560661-1-3.png",
       "date": "2026-11-29T16:00:51.000727+00:00"
+    },
+    {
+      "id": "fdgoal-560661-2-3",
+      "type": "event",
+      "title": "Crystal Palace 2 - 3 Hull City",
+      "message": "⚽ BUUUT ! Crystal Palace marque.\n\n📊 Crystal Palace 2 - 3 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560661-2-3.png",
+      "date": "2026-11-29T16:06:53.053931+00:00"
     }
   ],
   "feed_health": {
@@ -1930,39 +1930,39 @@
     "https://www.20minutes.fr/feeds/rss-sport.xml": {},
     "https://www.leparisien.fr/sports/rss.xml": {},
     "https://www.goal.com/feeds/fr/news": {
-      "fails": 24,
-      "next": "2026-11-29T16:12:33.996086+00:00"
+      "fails": 25,
+      "next": "2026-11-29T22:23:10.067497+00:00"
     },
     "https://www.actufoot.com/feed": {
-      "fails": 24,
-      "next": "2026-11-29T16:12:33.996086+00:00"
+      "fails": 25,
+      "next": "2026-11-29T22:23:10.067497+00:00"
     },
     "https://www.footsur7.fr/feed/": {
-      "fails": 24,
-      "next": "2026-11-29T16:12:33.996086+00:00"
+      "fails": 25,
+      "next": "2026-11-29T22:23:10.067497+00:00"
     },
     "https://www.mercato365.com/rss": {},
     "https://www.africatopsports.com/feed/": {},
     "https://www.afrik-foot.com/feed": {},
     "https://www.footafrica365.fr/feed": {
-      "fails": 24,
-      "next": "2026-11-29T16:12:33.996086+00:00"
+      "fails": 25,
+      "next": "2026-11-29T22:23:10.067497+00:00"
     },
     "https://www.bbc.com/afrique/sport/rss.xml": {
-      "fails": 24,
-      "next": "2026-11-29T16:12:33.996086+00:00"
+      "fails": 25,
+      "next": "2026-11-29T22:23:10.067497+00:00"
     },
     "https://www.goal.com/feeds/en/news": {
-      "fails": 24,
-      "next": "2026-11-29T16:12:33.996086+00:00"
+      "fails": 25,
+      "next": "2026-11-29T22:23:10.067497+00:00"
     },
     "https://www.fourfourtwo.com/feed": {
-      "fails": 24,
-      "next": "2026-11-29T16:12:33.996086+00:00"
+      "fails": 25,
+      "next": "2026-11-29T22:23:10.067497+00:00"
     },
     "https://www.independent.co.uk/sport/football/rss": {
-      "fails": 24,
-      "next": "2026-11-29T16:12:33.996086+00:00"
+      "fails": 25,
+      "next": "2026-11-29T22:23:10.067497+00:00"
     },
     "https://www.telegraph.co.uk/football/rss.xml": {},
     "https://www.cbssports.com/rss/headlines/soccer/": {},
@@ -1972,18 +1972,18 @@
     },
     "https://www.90min.com/posts.rss": {},
     "https://www.sport.es/es/rss/futbol/rss.xml": {
-      "fails": 24,
-      "next": "2026-11-29T16:12:33.996086+00:00"
+      "fails": 25,
+      "next": "2026-11-29T22:23:10.067497+00:00"
     },
     "https://www.gazzetta.it/rss/calcio.xml": {},
     "https://www.corrieredellosport.it/rss/calcio": {},
     "https://rss.kicker.de/news/aktuell": {
-      "fails": 24,
-      "next": "2026-11-29T16:12:33.996086+00:00"
+      "fails": 25,
+      "next": "2026-11-29T22:23:10.067497+00:00"
     },
     "https://www.record.pt/rss/futebol.xml": {
-      "fails": 24,
-      "next": "2026-11-29T16:12:33.996086+00:00"
+      "fails": 25,
+      "next": "2026-11-29T22:23:10.067497+00:00"
     }
   },
   "lineup_calls": {
@@ -2202,7 +2202,7 @@
       1
     ],
     "560661": [
-      1,
+      2,
       3
     ],
     "565873": [
@@ -2212,6 +2212,10 @@
     "564766": [
       1,
       2
+    ],
+    "559618": [
+      0,
+      0
     ]
   },
   "live_calls": {
@@ -3055,8 +3059,13 @@
       "h": "Crystal Palace",
       "a": "Hull City",
       "n": 4
+    },
+    {
+      "h": "Crystal Palace",
+      "a": "Hull City",
+      "n": 5
     }
   ],
-  "apif_urgent": "2026-11-29T16:10:45.157126+00:00",
+  "apif_urgent": "2026-11-29T16:16:47.992808+00:00",
   "_cap_logged": "2026-11-29"
 }
