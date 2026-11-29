@@ -269,33 +269,12 @@
     "fdgoal-560654-0-1",
     "fdgoal-564766-1-5",
     "fdgoal-560654-1-1",
-    "fdgoal-558512-1-0"
+    "fdgoal-558512-1-0",
+    "fdgoal-565871-0-4",
+    "fdgoal-558512-2-0",
+    "fdgoal-564758-0-1"
   ],
   "history": [
-    {
-      "id": "fdgoal-560658-2-0",
-      "type": "event",
-      "title": "Nottingham 2 - 0 Chelsea",
-      "message": "⚽ BUUUT ! Nottingham marque.\n\n📊 Nottingham 2 - 0 Chelsea\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560658-2-0.png",
-      "date": "2026-11-27T21:16:18.576919+00:00"
-    },
-    {
-      "id": "fdgoal-560658-2-1",
-      "type": "event",
-      "title": "Nottingham 2 - 1 Chelsea",
-      "message": "⚽ BUUUT ! Chelsea marque.\n\n📊 Nottingham 2 - 1 Chelsea\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560658-2-1.png",
-      "date": "2026-11-27T21:18:54.342337+00:00"
-    },
-    {
-      "id": "fdgoal-565869-2-3",
-      "type": "event",
-      "title": "Bremen 2 - 3 M'gladbach",
-      "message": "⚽ BUUUT ! Bremen marque.\n\n📊 Bremen 2 - 3 M'gladbach\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565869-2-3.png",
-      "date": "2026-11-27T21:22:42.342460+00:00"
-    },
     {
       "id": "fdgoal-565869-3-3",
       "type": "event",
@@ -1919,6 +1898,30 @@
       "message": "⚽ BUUUT ! Roma marque.\n\n📊 Roma 1 - 0 Monza\n🏆 Serie A\n\n#Football #SerieA #Direct",
       "image": "cards/fdgoal-558512-1-0.png",
       "date": "2026-11-29T17:19:46.969127+00:00"
+    },
+    {
+      "id": "fdgoal-565871-0-4",
+      "type": "event",
+      "title": "Hoffenheim 0 - 4 Augsburg",
+      "message": "⚽ BUUUT ! Augsburg marque.\n\n📊 Hoffenheim 0 - 4 Augsburg\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565871-0-4.png",
+      "date": "2026-11-29T17:27:49.067732+00:00"
+    },
+    {
+      "id": "fdgoal-558512-2-0",
+      "type": "event",
+      "title": "Roma 2 - 0 Monza",
+      "message": "⚽ BUUUT ! Roma marque.\n\n📊 Roma 2 - 0 Monza\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558512-2-0.png",
+      "date": "2026-11-29T17:31:38.767134+00:00"
+    },
+    {
+      "id": "fdgoal-564758-0-1",
+      "type": "event",
+      "title": "Celta 0 - 1 Villarreal",
+      "message": "⚽ BUUUT ! Villarreal marque.\n\n📊 Celta 0 - 1 Villarreal\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564758-0-1.png",
+      "date": "2026-11-29T17:41:38.011354+00:00"
     }
   ],
   "feed_health": {
@@ -2228,11 +2231,15 @@
     ],
     "565871": [
       0,
-      3
+      4
     ],
     "558512": [
-      1,
+      2,
       0
+    ],
+    "564758": [
+      0,
+      1
     ]
   },
   "live_calls": {
@@ -3141,8 +3148,23 @@
       "h": "Roma",
       "a": "Monza",
       "n": 1
+    },
+    {
+      "h": "Hoffenheim",
+      "a": "Augsburg",
+      "n": 4
+    },
+    {
+      "h": "Roma",
+      "a": "Monza",
+      "n": 2
+    },
+    {
+      "h": "Celta",
+      "a": "Villarreal",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-11-29T17:29:41.825338+00:00",
+  "apif_urgent": "2026-11-29T17:51:33.183188+00:00",
   "_cap_logged": "2026-11-29"
 }
