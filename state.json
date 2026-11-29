@@ -246,18 +246,10 @@
     "fdgoal-565873-1-0",
     "fdgoal-560661-0-1",
     "fdgoal-564761-1-2",
-    "fdgoal-559619-0-2"
+    "fdgoal-559619-0-2",
+    "fdgoal-565873-2-0"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/aujourdhui-on-a-deux-mvp-le-geste-fort-de-kylian-mbappe-envers-vinicius-jr-apres-la-victoire-du-real-madrid-25-11-2026-S2RZXWC5WFES7ERZ36UY2MBZOM.php",
-      "type": "news",
-      "title": "« Aujourd’hui, on a deux MVP » : le geste fort de Kylian Mbappé envers Vinicius Jr après la victoire du Real Madrid",
-      "message": "🚨 « Aujourd’hui, on a deux MVP » : le geste fort de Kylian Mbappé envers Vinicius Jr après la victoire du Real Madrid\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/aujourdhui-on-a-deux-mvp-le-geste-fort-de-kylian-mbappe-envers-vinicius-jr-apres-la-victoire-du-real-madrid-25-11-2026-S2RZXWC5WFES7ERZ36UY2MBZOM.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_aujourdhui-on.png",
-      "date": "2026-11-27T13:20:46.076595+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/football-nouveau-duel-maroc-senegal-pour-le-titre-de-joueur-africain-de-lannee-25-11-2026-BL2QL76TGJCVJMWMYV4GOCMRXI.php",
       "type": "news",
@@ -1911,6 +1903,14 @@
       "message": "⚽ BUUUT ! Marseille marque.\n\n📊 Auxerre 0 - 2 Marseille\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
       "image": "cards/fdgoal-559619-0-2.png",
       "date": "2026-11-29T14:58:40.933144+00:00"
+    },
+    {
+      "id": "fdgoal-565873-2-0",
+      "type": "event",
+      "title": "Freiburg 2 - 0 RB Leipzig",
+      "message": "⚽ BUUUT ! Freiburg marque.\n\n📊 Freiburg 2 - 0 RB Leipzig\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565873-2-0.png",
+      "date": "2026-11-29T15:18:30.858174+00:00"
     }
   ],
   "feed_health": {
@@ -2206,14 +2206,14 @@
       1
     ],
     "565873": [
-      1,
+      2,
       0
     ]
   },
   "live_calls": {
     "date": "2026-11-29",
-    "n": 50,
-    "last": "2026-11-29T14:58:11.154060+00:00"
+    "n": 57,
+    "last": "2026-11-29T15:18:25.271914+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3001,8 +3001,13 @@
       "h": "Auxerre",
       "a": "Marseille",
       "n": 2
+    },
+    {
+      "h": "Freiburg",
+      "a": "RB Leipzig",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-11-29T15:08:36.345613+00:00",
+  "apif_urgent": "2026-11-29T15:28:25.271877+00:00",
   "_cap_logged": "2026-11-28"
 }
