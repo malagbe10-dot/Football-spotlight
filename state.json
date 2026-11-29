@@ -280,25 +280,11 @@
     "fdgoal-559618-3-1",
     "fdgoal-560654-2-2",
     "fdgoal-559618-3-2",
-    "fdgoal-565872-1-0"
+    "fdgoal-565872-1-0",
+    "fdgoal-564758-1-2",
+    "fdgoal-558512-4-0"
   ],
   "history": [
-    {
-      "id": "result-565869",
-      "type": "score",
-      "title": "Bremen 3 - 3 M'gladbach",
-      "message": "⏱️ TERMINÉ\n\n⚽ BREMEN 3 - 3 M'GLADBACH\n\n🤝 Match nul\n🏆 Bundesliga · Journée 11\n\n#Football #Bundesliga",
-      "image": "cards/result-565869.png",
-      "date": "2026-11-28T00:11:20.999993+00:00"
-    },
-    {
-      "id": "result-559616",
-      "type": "score",
-      "title": "Brest 1 - 0 Paris FC",
-      "message": "⏱️ TERMINÉ\n\n⚽ BREST 1 - 0 PARIS FC\n\n✅ Victoire de Brest\n🏆 Ligue 1 · Journée 12\n\n#Football #Ligue1",
-      "image": "cards/result-559616.png",
-      "date": "2026-11-28T00:11:26.215023+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/direct-lille-bayern-munich-les-dogues-en-quete-dun-exploit-en-ligue-des-champions-25-11-2026-HHBYSVSGPBBYROXUTHONMTIBHM.php",
       "type": "news",
@@ -1930,6 +1916,22 @@
       "message": "⚽ BUUUT ! Dortmund marque.\n\n📊 Dortmund 1 - 0 Leverkusen\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
       "image": "cards/fdgoal-565872-1-0.png",
       "date": "2026-11-29T18:44:47.573697+00:00"
+    },
+    {
+      "id": "fdgoal-564758-1-2",
+      "type": "event",
+      "title": "Celta 1 - 2 Villarreal",
+      "message": "⚽ BUUUT ! Villarreal marque.\n\n📊 Celta 1 - 2 Villarreal\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564758-1-2.png",
+      "date": "2026-11-29T18:51:12.925023+00:00"
+    },
+    {
+      "id": "fdgoal-558512-4-0",
+      "type": "event",
+      "title": "Roma 4 - 0 Monza",
+      "message": "⚽ BUUUT ! Roma marque.\n\n📊 Roma 4 - 0 Monza\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558512-4-0.png",
+      "date": "2026-11-29T18:59:13.048099+00:00"
     }
   ],
   "feed_health": {
@@ -2242,12 +2244,12 @@
       4
     ],
     "558512": [
-      3,
+      4,
       0
     ],
     "564758": [
       1,
-      1
+      2
     ],
     "565872": [
       1,
@@ -3215,8 +3217,18 @@
       "h": "Dortmund",
       "a": "Leverkusen",
       "n": 1
+    },
+    {
+      "h": "Celta",
+      "a": "Villarreal",
+      "n": 3
+    },
+    {
+      "h": "Roma",
+      "a": "Monza",
+      "n": 4
     }
   ],
-  "apif_urgent": "2026-11-29T18:54:42.185211+00:00",
+  "apif_urgent": "2026-11-29T19:09:07.921879+00:00",
   "_cap_logged": "2026-11-29"
 }
