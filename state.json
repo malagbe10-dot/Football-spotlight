@@ -282,43 +282,13 @@
     "fdgoal-559618-3-2",
     "fdgoal-565872-1-0",
     "fdgoal-564758-1-2",
-    "fdgoal-558512-4-0"
+    "fdgoal-558512-4-0",
+    "fdgoal-565872-1-1",
+    "fdgoal-559615-1-0",
+    "fdgoal-564764-0-1",
+    "fdgoal-559615-1-1"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/direct-lille-bayern-munich-les-dogues-en-quete-dun-exploit-en-ligue-des-champions-25-11-2026-HHBYSVSGPBBYROXUTHONMTIBHM.php",
-      "type": "news",
-      "title": "Lille-Bayern Munich (2-1) : le résumé de l'exploit des Dogues qui se relancent dans la course aux barrages",
-      "message": "🚨 Lille-Bayern Munich (2-1) : le résumé de l'exploit des Dogues qui se relancent dans la course aux barrages\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/direct-lille-bayern-munich-les-dogues-en-quete-dun-exploit-en-ligue-des-champions-25-11-2026-HHBYSVSGPBBYROXUTHONMTIBHM.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_direct-lille-.png",
-      "date": "2026-11-28T00:11:29.758373+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-la-composition-officielle-des-parisiens-avec-akliouche-mayulu-et-torres-alignes-en-attaque-25-11-2026-L7WCSYKX2JHMDMHWLENXCO2UAU.php",
-      "type": "news",
-      "title": "PSG-AS Rome : la composition officielle des Parisiens avec Mayulu en attaque et Dembélé sur le banc",
-      "message": "🚨 PSG-AS Rome : la composition officielle des Parisiens avec Mayulu en attaque et Dembélé sur le banc\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-la-composition-officielle-des-parisiens-avec-akliouche-mayulu-et-torres-alignes-en-attaque-25-11-2026-L7WCSYKX2JHMDMHWLENXCO2UAU.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-des-champions_psg-as-rome-l.png",
-      "date": "2026-11-28T00:11:33.569838+00:00"
-    },
-    {
-      "id": "result-558515",
-      "type": "score",
-      "title": "Venezia FC 0 - 0 Bologna",
-      "message": "⏱️ TERMINÉ\n\n⚽ VENEZIA FC 0 - 0 BOLOGNA\n\n🤝 Match nul\n🏆 Serie A · Journée 13\n\n#Football #SerieA",
-      "image": "cards/result-558515.png",
-      "date": "2026-11-28T00:41:00.843783+00:00"
-    },
-    {
-      "id": "result-560658",
-      "type": "score",
-      "title": "Nottingham 3 - 2 Chelsea",
-      "message": "⏱️ TERMINÉ\n\n⚽ NOTTINGHAM 3 - 2 CHELSEA\n\n✅ Victoire de Nottingham\n🏆 Premier League · Journée 12\n\n#Football #PremierLeague",
-      "image": "cards/result-560658.png",
-      "date": "2026-11-28T00:41:05.045643+00:00"
-    },
     {
       "id": "result-564765",
       "type": "score",
@@ -1932,6 +1902,38 @@
       "message": "⚽ BUUUT ! Roma marque.\n\n📊 Roma 4 - 0 Monza\n🏆 Serie A\n\n#Football #SerieA #Direct",
       "image": "cards/fdgoal-558512-4-0.png",
       "date": "2026-11-29T18:59:13.048099+00:00"
+    },
+    {
+      "id": "fdgoal-565872-1-1",
+      "type": "event",
+      "title": "Dortmund 1 - 1 Leverkusen",
+      "message": "⚽ BUUUT ! Leverkusen marque.\n\n📊 Dortmund 1 - 1 Leverkusen\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565872-1-1.png",
+      "date": "2026-11-29T20:07:21.715808+00:00"
+    },
+    {
+      "id": "fdgoal-559615-1-0",
+      "type": "event",
+      "title": "Olympique Lyon 1 - 0 Monaco",
+      "message": "⚽ BUUUT ! Olympique Lyon marque.\n\n📊 Olympique Lyon 1 - 0 Monaco\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559615-1-0.png",
+      "date": "2026-11-29T20:07:25.991509+00:00"
+    },
+    {
+      "id": "fdgoal-564764-0-1",
+      "type": "event",
+      "title": "Real Sociedad 0 - 1 Sevilla FC",
+      "message": "⚽ BUUUT ! Sevilla FC marque.\n\n📊 Real Sociedad 0 - 1 Sevilla FC\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564764-0-1.png",
+      "date": "2026-11-29T20:12:24.670905+00:00"
+    },
+    {
+      "id": "fdgoal-559615-1-1",
+      "type": "event",
+      "title": "Olympique Lyon 1 - 1 Monaco",
+      "message": "⚽ BUUUT ! Monaco marque.\n\n📊 Olympique Lyon 1 - 1 Monaco\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559615-1-1.png",
+      "date": "2026-11-29T20:14:48.816276+00:00"
     }
   ],
   "feed_health": {
@@ -2255,15 +2257,19 @@
     ],
     "565872": [
       1,
-      0
+      1
     ],
     "559615": [
-      0,
-      0
+      1,
+      1
     ],
     "558511": [
       0,
       0
+    ],
+    "564764": [
+      0,
+      1
     ]
   },
   "live_calls": {
@@ -3237,8 +3243,28 @@
       "h": "Roma",
       "a": "Monza",
       "n": 4
+    },
+    {
+      "h": "Dortmund",
+      "a": "Leverkusen",
+      "n": 2
+    },
+    {
+      "h": "Olympique Lyon",
+      "a": "Monaco",
+      "n": 1
+    },
+    {
+      "h": "Real Sociedad",
+      "a": "Sevilla FC",
+      "n": 1
+    },
+    {
+      "h": "Olympique Lyon",
+      "a": "Monaco",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-11-29T19:09:07.921879+00:00",
+  "apif_urgent": "2026-11-29T20:24:44.145683+00:00",
   "_cap_logged": "2026-11-29"
 }
