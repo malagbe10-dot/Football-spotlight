@@ -327,57 +327,15 @@
     "result-559618",
     "result-560654",
     "news-https://www.leparisien.fr/sports/football/bagarres-en-tribunes-au-velodrome-le-recit-minute-par-minutes-des-violences-en-infographies-27-11-2026-ZTARLIE5KFFIRJJZKDSHBRT6SQ.php",
-    "news-https://www.leparisien.fr/sports/football/securite-defaillante-supporters-armes-et-quinze-minutes-de-violence-extreme-au-velodrome-comment-en-est-on-arrives-la-27-11-2026-7N77IJAH2NGWLCX7A7ZKHJNIMY.php"
+    "news-https://www.leparisien.fr/sports/football/securite-defaillante-supporters-armes-et-quinze-minutes-de-violence-extreme-au-velodrome-comment-en-est-on-arrives-la-27-11-2026-7N77IJAH2NGWLCX7A7ZKHJNIMY.php",
+    "result-565871",
+    "result-558512",
+    "result-564758",
+    "result-567363",
+    "news-https://www.leparisien.fr/sports/football/ligue-1/direct-brest-paris-fc-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live-27-11-2026-Y5VCWP7C4BE5PBTP7Y6OWYYRDI.php",
+    "news-https://www.leparisien.fr/sports/football/psg/il-va-battre-tous-les-records-warren-zaire-emery-200-matchs-au-psg-a-20-ans-lhistoire-dun-phenomene-de-precocite-27-11-2026-DVSANCIYBZHSBOGEWPZKLSLCEU.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-558513-2-0",
-      "type": "event",
-      "title": "Frosinone 2 - 0 Parma",
-      "message": "⚽ BUUUT ! Frosinone marque.\n\n📊 Frosinone 2 - 0 Parma\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558513-2-0.png",
-      "date": "2026-11-28T15:26:38.078499+00:00"
-    },
-    {
-      "id": "fdgoal-560655-0-2",
-      "type": "event",
-      "title": "Man United 0 - 2 Brentford",
-      "message": "⚽ BUUUT ! Brentford marque.\n\n📊 Man United 0 - 2 Brentford\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560655-0-2.png",
-      "date": "2026-11-28T15:38:40.911512+00:00"
-    },
-    {
-      "id": "fdgoal-558513-3-0",
-      "type": "event",
-      "title": "Frosinone 3 - 0 Parma",
-      "message": "⚽ BUUUT ! Frosinone marque.\n\n📊 Frosinone 3 - 0 Parma\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558513-3-0.png",
-      "date": "2026-11-28T15:45:13.119142+00:00"
-    },
-    {
-      "id": "fdgoal-560652-1-0",
-      "type": "event",
-      "title": "Leeds United 1 - 0 Coventry City",
-      "message": "⚽ BUUUT ! Leeds United marque.\n\n📊 Leeds United 1 - 0 Coventry City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560652-1-0.png",
-      "date": "2026-11-28T15:47:37.184436+00:00"
-    },
-    {
-      "id": "fdgoal-564767-0-1",
-      "type": "event",
-      "title": "Málaga 0 - 1 Athletic",
-      "message": "⚽ BUUUT ! Athletic marque.\n\n📊 Málaga 0 - 1 Athletic\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564767-0-1.png",
-      "date": "2026-11-28T15:48:49.116322+00:00"
-    },
-    {
-      "id": "fdgoal-565868-5-0",
-      "type": "event",
-      "title": "SC Paderborn 5 - 0 Schalke",
-      "message": "⚽ BUUUT ! SC Paderborn marque.\n\n📊 SC Paderborn 5 - 0 Schalke\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565868-5-0.png",
-      "date": "2026-11-28T15:53:50.035769+00:00"
-    },
     {
       "id": "fdgoal-560652-2-0",
       "type": "event",
@@ -1957,6 +1915,56 @@
       "link": "https://www.leparisien.fr/sports/football/securite-defaillante-supporters-armes-et-quinze-minutes-de-violence-extreme-au-velodrome-comment-en-est-on-arrives-la-27-11-2026-7N77IJAH2NGWLCX7A7ZKHJNIMY.php",
       "image": "cards/news-https___www_leparisien_fr_sports_football_securite-defaillante-supporters-a.png",
       "date": "2026-11-30T01:44:17.440222+00:00"
+    },
+    {
+      "id": "result-565871",
+      "type": "score",
+      "title": "Hoffenheim 0 - 4 Augsburg",
+      "message": "⏱️ TERMINÉ\n\n⚽ HOFFENHEIM 0 - 4 AUGSBURG\n\n✅ Victoire de Augsburg\n🏆 Bundesliga · Journée 11\n\n#Football #Bundesliga",
+      "image": "cards/result-565871.png",
+      "date": "2026-11-30T02:14:00.146353+00:00"
+    },
+    {
+      "id": "result-558512",
+      "type": "score",
+      "title": "Roma 4 - 0 Monza",
+      "message": "⏱️ TERMINÉ\n\n⚽ ROMA 4 - 0 MONZA\n\n✅ Victoire de Roma\n🏆 Serie A · Journée 13\n\n#Football #SerieA",
+      "image": "cards/result-558512.png",
+      "date": "2026-11-30T02:14:04.657205+00:00"
+    },
+    {
+      "id": "result-564758",
+      "type": "score",
+      "title": "Celta 1 - 2 Villarreal",
+      "message": "⏱️ TERMINÉ\n\n⚽ CELTA 1 - 2 VILLARREAL\n\n✅ Victoire de Villarreal\n🏆 Primera Division · Journée 14\n\n#Football #PrimeraDivision",
+      "image": "cards/result-564758.png",
+      "date": "2026-11-30T02:14:08.981190+00:00"
+    },
+    {
+      "id": "result-567363",
+      "type": "score",
+      "title": "Gil Vicente 4 - 1 Estoril Praia",
+      "message": "⏱️ TERMINÉ\n\n⚽ GIL VICENTE 4 - 1 ESTORIL PRAIA\n\n✅ Victoire de Gil Vicente\n🏆 Primeira Liga · Journée 12\n\n#Football #PrimeiraLiga",
+      "image": "cards/result-567363.png",
+      "date": "2026-11-30T02:14:13.273437+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/direct-brest-paris-fc-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live-27-11-2026-Y5VCWP7C4BE5PBTP7Y6OWYYRDI.php",
+      "type": "news",
+      "title": "Brest-Paris FC (1-0) : revivez la défaite des Parisiens, qui manquent l'occasion de s'emparer de la première place du PSG",
+      "message": "🚨 Brest-Paris FC (1-0) : revivez la défaite des Parisiens, qui manquent l'occasion de s'emparer de la première place du PSG\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/ligue-1/direct-brest-paris-fc-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live-27-11-2026-Y5VCWP7C4BE5PBTP7Y6OWYYRDI.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_direct-brest-paris-fc-sui.png",
+      "date": "2026-11-30T02:14:17.407459+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/psg/il-va-battre-tous-les-records-warren-zaire-emery-200-matchs-au-psg-a-20-ans-lhistoire-dun-phenomene-de-precocite-27-11-2026-DVSANCIYBZHSBOGEWPZKLSLCEU.php",
+      "type": "news",
+      "title": "« Il va battre tous les records » : Warren Zaïre-Emery, 200 matchs au PSG à 20 ans, l’histoire d’un phénomène de précocité",
+      "message": "🚨 « Il va battre tous les records » : Warren Zaïre-Emery, 200 matchs au PSG à 20 ans, l’histoire d’un phénomène de précocité\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/psg/il-va-battre-tous-les-records-warren-zaire-emery-200-matchs-au-psg-a-20-ans-lhistoire-dun-phenomene-de-precocite-27-11-2026-DVSANCIYBZHSBOGEWPZKLSLCEU.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_psg_il-va-battre-tous-les-records.png",
+      "date": "2026-11-30T02:14:21.494014+00:00"
     }
   ],
   "feed_health": {
