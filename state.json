@@ -315,60 +315,15 @@
     "result-558509",
     "result-560661",
     "news-https://www.leparisien.fr/sports/football/ligue-1/ligue-1-franck-haise-mis-a-pied-a-rennes-apres-la-defaite-face-a-nimegue-en-ligue-europa-27-11-2026-YM4NYD6NTJDYLJWDK26ABXK3BU.php",
-    "news-https://www.leparisien.fr/sports/football/psg/psg-lorient-la-composition-probable-eds-parisiens-avec-le-retour-de-marquinhos-derriere-et-de-dembele-en-pointe-27-11-2026-BXZCQWDLBJFOBFBL6PKPOZ745U.php"
+    "news-https://www.leparisien.fr/sports/football/psg/psg-lorient-la-composition-probable-eds-parisiens-avec-le-retour-de-marquinhos-derriere-et-de-dembele-en-pointe-27-11-2026-BXZCQWDLBJFOBFBL6PKPOZ745U.php",
+    "result-560659",
+    "result-560660",
+    "result-560657",
+    "result-565873",
+    "news-https://www.leparisien.fr/sports/je-commence-a-ressentir-la-peur-marc-marquez-revele-lune-des-raisons-inquietantes-pour-lesquelles-il-a-pris-sa-retraite-surprise-en-motogp-27-11-2026-OHDXM3YPP5AOJPC6LHFQOCXEXQ.php",
+    "news-https://www.leparisien.fr/sports/running/cross-du-figaro-2026-participation-parcours-programme-tous-savoir-sur-la-54e-edition-27-11-2026-J5F5G7BOKJA5RDP5ZYX2H5H3GY.php"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/le-timing-est-particulierement-malvenu-manuel-neuer-critique-pour-avoir-quitte-sa-femme-qui-venait-daccoucher-et-etre-parti-au-bresil-avec-sa-kine-26-11-2026-VCMET25IKRBVXELRH55PDIKNEI.php",
-      "type": "news",
-      "title": "« Le timing est particulièrement malvenu » : Manuel Neuer critiqué pour avoir quitté sa femme qui venait d’accoucher et être parti au Brésil avec sa kiné",
-      "message": "🚨 « Le timing est particulièrement malvenu » : Manuel Neuer critiqué pour avoir quitté sa femme qui venait d’accoucher et être parti au Brésil avec sa kiné\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/le-timing-est-particulierement-malvenu-manuel-neuer-critique-pour-avoir-quitte-sa-femme-qui-venait-daccoucher-et-etre-parti-au-bresil-avec-sa-kine-26-11-2026-VCMET25IKRBVXELRH55PDIKNEI.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_le-timing-est-particulierement-ma.png",
-      "date": "2026-11-28T03:11:44.775257+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/il-sest-mis-a-ronfler-legende-de-nfl-aaron-rodgers-vire-par-sa-franchise-apres-avoir-critique-son-entraineur-en-interview-26-11-2026-NA4RA2TYEVH3LLUO4OS2I6WBAI.php",
-      "type": "news",
-      "title": "« Il s’est mis à ronfler » : légende de NFL, Aaron Rodgers viré par sa franchise après avoir critiqué son entraîneur en interview",
-      "message": "🚨 « Il s’est mis à ronfler » : légende de NFL, Aaron Rodgers viré par sa franchise après avoir critiqué son entraîneur en interview\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/il-sest-mis-a-ronfler-legende-de-nfl-aaron-rodgers-vire-par-sa-franchise-apres-avoir-critique-son-entraineur-en-interview-26-11-2026-NA4RA2TYEVH3LLUO4OS2I6WBAI.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_il-sest-mis-a-ronfler-legende-de-nfl-aaron.png",
-      "date": "2026-11-28T03:11:48.229152+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/une-petite-frayeur-pierre-emerick-aubameyang-victime-dun-accident-de-voiture-au-volant-dune-ferrari-en-espagne-26-11-2026-HBBFKTA6HNH6BA2MKCNWTSEUMQ.php",
-      "type": "news",
-      "title": "« Une petite frayeur » : Pierre-Emerick Aubameyang victime d’un accident de voiture au volant d’une Ferrari en Espagne",
-      "message": "🚨 « Une petite frayeur » : Pierre-Emerick Aubameyang victime d’un accident de voiture au volant d’une Ferrari en Espagne\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/une-petite-frayeur-pierre-emerick-aubameyang-victime-dun-accident-de-voiture-au-volant-dune-ferrari-en-espagne-26-11-2026-HBBFKTA6HNH6BA2MKCNWTSEUMQ.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_une-petite-frayeur-pierre-emerick.png",
-      "date": "2026-11-28T03:11:51.610801+00:00"
-    },
-    {
-      "id": "fdgoal-564760-0-1",
-      "type": "event",
-      "title": "Real Betis 0 - 1 Rayo Vallecano",
-      "message": "⚽ BUUUT ! Rayo Vallecano marque.\n\n📊 Real Betis 0 - 1 Rayo Vallecano\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564760-0-1.png",
-      "date": "2026-11-28T14:41:58.487961+00:00"
-    },
-    {
-      "id": "fdgoal-565866-1-0",
-      "type": "event",
-      "title": "1. FC Köln 1 - 0 Elversberg",
-      "message": "⚽ BUUUT ! 1. FC Köln marque.\n\n📊 1. FC Köln 1 - 0 Elversberg\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565866-1-0.png",
-      "date": "2026-11-28T14:44:37.112110+00:00"
-    },
-    {
-      "id": "fdgoal-565866-2-0",
-      "type": "event",
-      "title": "1. FC Köln 2 - 0 Elversberg",
-      "message": "⚽ BUUUT ! 1. FC Köln marque.\n\n📊 1. FC Köln 2 - 0 Elversberg\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565866-2-0.png",
-      "date": "2026-11-28T14:55:38.019342+00:00"
-    },
     {
       "id": "fdgoal-565868-1-0",
       "type": "event",
@@ -1944,6 +1899,56 @@
       "link": "https://www.leparisien.fr/sports/football/psg/psg-lorient-la-composition-probable-eds-parisiens-avec-le-retour-de-marquinhos-derriere-et-de-dembele-en-pointe-27-11-2026-BXZCQWDLBJFOBFBL6PKPOZ745U.php",
       "image": "cards/news-https___www_leparisien_fr_sports_football_psg_psg-lorient-la-composition-pr.png",
       "date": "2026-11-30T01:04:13.678499+00:00"
+    },
+    {
+      "id": "result-560659",
+      "type": "score",
+      "title": "Brighton Hove 0 - 1 Newcastle",
+      "message": "⏱️ TERMINÉ\n\n⚽ BRIGHTON HOVE 0 - 1 NEWCASTLE\n\n✅ Victoire de Newcastle\n🏆 Premier League · Journée 12\n\n#Football #PremierLeague",
+      "image": "cards/result-560659.png",
+      "date": "2026-11-30T01:34:05.193518+00:00"
+    },
+    {
+      "id": "result-560660",
+      "type": "score",
+      "title": "Sunderland 0 - 2 Tottenham",
+      "message": "⏱️ TERMINÉ\n\n⚽ SUNDERLAND 0 - 2 TOTTENHAM\n\n✅ Victoire de Tottenham\n🏆 Premier League · Journée 12\n\n#Football #PremierLeague",
+      "image": "cards/result-560660.png",
+      "date": "2026-11-30T01:34:08.810004+00:00"
+    },
+    {
+      "id": "result-560657",
+      "type": "score",
+      "title": "Fulham 1 - 2 Bournemouth",
+      "message": "⏱️ TERMINÉ\n\n⚽ FULHAM 1 - 2 BOURNEMOUTH\n\n✅ Victoire de Bournemouth\n🏆 Premier League · Journée 12\n\n#Football #PremierLeague",
+      "image": "cards/result-560657.png",
+      "date": "2026-11-30T01:34:12.780931+00:00"
+    },
+    {
+      "id": "result-565873",
+      "type": "score",
+      "title": "Freiburg 2 - 2 RB Leipzig",
+      "message": "⏱️ TERMINÉ\n\n⚽ FREIBURG 2 - 2 RB LEIPZIG\n\n🤝 Match nul\n🏆 Bundesliga · Journée 11\n\n#Football #Bundesliga",
+      "image": "cards/result-565873.png",
+      "date": "2026-11-30T01:34:16.328585+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/je-commence-a-ressentir-la-peur-marc-marquez-revele-lune-des-raisons-inquietantes-pour-lesquelles-il-a-pris-sa-retraite-surprise-en-motogp-27-11-2026-OHDXM3YPP5AOJPC6LHFQOCXEXQ.php",
+      "type": "news",
+      "title": "« Je commence à ressentir la peur » : Marc Marquez révèle l’une des raisons inquiétantes pour lesquelles il a pris sa retraite surprise en MotoGP",
+      "message": "🚨 « Je commence à ressentir la peur » : Marc Marquez révèle l’une des raisons inquiétantes pour lesquelles il a pris sa retraite surprise en MotoGP\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/je-commence-a-ressentir-la-peur-marc-marquez-revele-lune-des-raisons-inquietantes-pour-lesquelles-il-a-pris-sa-retraite-surprise-en-motogp-27-11-2026-OHDXM3YPP5AOJPC6LHFQOCXEXQ.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_je-commence-a-ressentir-la-peur-marc-marqu.png",
+      "date": "2026-11-30T01:34:19.093910+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/running/cross-du-figaro-2026-participation-parcours-programme-tous-savoir-sur-la-54e-edition-27-11-2026-J5F5G7BOKJA5RDP5ZYX2H5H3GY.php",
+      "type": "news",
+      "title": "Cross du Figaro 2026 : Participation, parcours, programme… Tout savoir sur la 54e édition",
+      "message": "🚨 Cross du Figaro 2026 : Participation, parcours, programme… Tout savoir sur la 54e édition\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/running/cross-du-figaro-2026-participation-parcours-programme-tous-savoir-sur-la-54e-edition-27-11-2026-J5F5G7BOKJA5RDP5ZYX2H5H3GY.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_running_cross-du-figaro-2026-participation.png",
+      "date": "2026-11-30T01:34:23.081359+00:00"
     }
   ],
   "feed_health": {
