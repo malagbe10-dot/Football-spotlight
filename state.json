@@ -333,41 +333,13 @@
     "result-564758",
     "result-567363",
     "news-https://www.leparisien.fr/sports/football/ligue-1/direct-brest-paris-fc-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live-27-11-2026-Y5VCWP7C4BE5PBTP7Y6OWYYRDI.php",
-    "news-https://www.leparisien.fr/sports/football/psg/il-va-battre-tous-les-records-warren-zaire-emery-200-matchs-au-psg-a-20-ans-lhistoire-dun-phenomene-de-precocite-27-11-2026-DVSANCIYBZHSBOGEWPZKLSLCEU.php"
+    "news-https://www.leparisien.fr/sports/football/psg/il-va-battre-tous-les-records-warren-zaire-emery-200-matchs-au-psg-a-20-ans-lhistoire-dun-phenomene-de-precocite-27-11-2026-DVSANCIYBZHSBOGEWPZKLSLCEU.php",
+    "result-565872",
+    "result-558822",
+    "news-https://www.leparisien.fr/sports/basket/basket-sans-wembanyama-lequipe-de-france-se-qualifie-pour-la-coupe-du-monde-2027-27-11-2026-4FWBBBDQEVGNVGXZDUPEHMIQUM.php",
+    "news-https://www.leparisien.fr/sports/football/un-derby-du-93-comme-affiche-pour-une-super-fete-le-programme-du-8e-tour-de-la-coupe-de-la-france-en-ile-de-france-27-11-2026-THTO5VOAIZGHDDQZ5MLFNJHQQQ.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-560652-2-0",
-      "type": "event",
-      "title": "Leeds United 2 - 0 Coventry City",
-      "message": "⚽ BUUUT ! Leeds United marque.\n\n📊 Leeds United 2 - 0 Coventry City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560652-2-0.png",
-      "date": "2026-11-28T15:53:55.598989+00:00"
-    },
-    {
-      "id": "fdgoal-565868-5-1",
-      "type": "event",
-      "title": "SC Paderborn 5 - 1 Schalke",
-      "message": "⚽ BUUUT ! Schalke marque.\n\n📊 SC Paderborn 5 - 1 Schalke\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565868-5-1.png",
-      "date": "2026-11-28T15:56:34.065425+00:00"
-    },
-    {
-      "id": "fdgoal-564767-0-2",
-      "type": "event",
-      "title": "Málaga 0 - 2 Athletic",
-      "message": "⚽ BUUUT ! Athletic marque.\n\n📊 Málaga 0 - 2 Athletic\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564767-0-2.png",
-      "date": "2026-11-28T15:56:39.248720+00:00"
-    },
-    {
-      "id": "fdgoal-565866-4-0",
-      "type": "event",
-      "title": "1. FC Köln 4 - 0 Elversberg",
-      "message": "⚽ BUUUT ! 1. FC Köln marque.\n\n📊 1. FC Köln 4 - 0 Elversberg\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565866-4-0.png",
-      "date": "2026-11-28T15:57:50.890348+00:00"
-    },
     {
       "id": "fdgoal-564767-1-3",
       "type": "event",
@@ -1965,6 +1937,40 @@
       "link": "https://www.leparisien.fr/sports/football/psg/il-va-battre-tous-les-records-warren-zaire-emery-200-matchs-au-psg-a-20-ans-lhistoire-dun-phenomene-de-precocite-27-11-2026-DVSANCIYBZHSBOGEWPZKLSLCEU.php",
       "image": "cards/news-https___www_leparisien_fr_sports_football_psg_il-va-battre-tous-les-records.png",
       "date": "2026-11-30T02:14:21.494014+00:00"
+    },
+    {
+      "id": "result-565872",
+      "type": "score",
+      "title": "Dortmund 1 - 2 Leverkusen",
+      "message": "⏱️ TERMINÉ\n\n⚽ DORTMUND 1 - 2 LEVERKUSEN\n\n✅ Victoire de Leverkusen\n🏆 Bundesliga · Journée 11\n\n#Football #Bundesliga",
+      "image": "cards/result-565872.png",
+      "date": "2026-11-30T02:44:09.888106+00:00"
+    },
+    {
+      "id": "result-558822",
+      "type": "score",
+      "title": "NEC 0 - 1 Twente",
+      "message": "⏱️ TERMINÉ\n\n⚽ NEC 0 - 1 TWENTE\n\n✅ Victoire de Twente\n🏆 Eredivisie · Journée 14\n\n#Football #Eredivisie",
+      "image": "cards/result-558822.png",
+      "date": "2026-11-30T02:44:14.218343+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/basket/basket-sans-wembanyama-lequipe-de-france-se-qualifie-pour-la-coupe-du-monde-2027-27-11-2026-4FWBBBDQEVGNVGXZDUPEHMIQUM.php",
+      "type": "news",
+      "title": "Basket : sans Wembanyama, l’équipe de France se qualifie pour la Coupe du monde 2027",
+      "message": "🚨 Basket : sans Wembanyama, l’équipe de France se qualifie pour la Coupe du monde 2027\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/basket/basket-sans-wembanyama-lequipe-de-france-se-qualifie-pour-la-coupe-du-monde-2027-27-11-2026-4FWBBBDQEVGNVGXZDUPEHMIQUM.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_basket_basket-sans-wembanyama-lequipe-de-f.png",
+      "date": "2026-11-30T02:44:18.360257+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/un-derby-du-93-comme-affiche-pour-une-super-fete-le-programme-du-8e-tour-de-la-coupe-de-la-france-en-ile-de-france-27-11-2026-THTO5VOAIZGHDDQZ5MLFNJHQQQ.php",
+      "type": "news",
+      "title": "Un derby du 93 comme affiche pour « une super fête » : le programme du 8e tour de la Coupe de la France en Île-de-France",
+      "message": "🚨 Un derby du 93 comme affiche pour « une super fête » : le programme du 8e tour de la Coupe de la France en Île-de-France\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/un-derby-du-93-comme-affiche-pour-une-super-fete-le-programme-du-8e-tour-de-la-coupe-de-la-france-en-ile-de-france-27-11-2026-THTO5VOAIZGHDDQZ5MLFNJHQQQ.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_un-derby-du-93-comme-affiche-pour.png",
+      "date": "2026-11-30T02:44:22.077153+00:00"
     }
   ],
   "feed_health": {
