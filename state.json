@@ -340,17 +340,10 @@
     "news-https://www.leparisien.fr/sports/football/un-derby-du-93-comme-affiche-pour-une-super-fete-le-programme-du-8e-tour-de-la-coupe-de-la-france-en-ile-de-france-27-11-2026-THTO5VOAIZGHDDQZ5MLFNJHQQQ.php",
     "fdgoal-558516-0-1",
     "fdgoal-558516-0-2",
-    "fdgoal-558516-1-2"
+    "fdgoal-558516-1-2",
+    "fdgoal-558510-0-1"
   ],
   "history": [
-    {
-      "id": "fdgoal-565868-6-1",
-      "type": "event",
-      "title": "SC Paderborn 6 - 1 Schalke",
-      "message": "⚽ BUUUT ! SC Paderborn marque.\n\n📊 SC Paderborn 6 - 1 Schalke\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565868-6-1.png",
-      "date": "2026-11-28T16:11:07.062643+00:00"
-    },
     {
       "id": "fdgoal-565867-1-1",
       "type": "event",
@@ -1974,6 +1967,14 @@
       "message": "⚽ BUUUT ! Lecce marque.\n\n📊 Lecce 1 - 2 Atalanta\n🏆 Serie A\n\n#Football #SerieA #Direct",
       "image": "cards/fdgoal-558516-1-2.png",
       "date": "2026-11-30T17:47:00.759633+00:00"
+    },
+    {
+      "id": "fdgoal-558510-0-1",
+      "type": "event",
+      "title": "Cagliari 0 - 1 Milan",
+      "message": "⚽ BUUUT ! Milan marque.\n\n📊 Cagliari 0 - 1 Milan\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558510-0-1.png",
+      "date": "2026-11-30T20:01:35.016938+00:00"
     }
   ],
   "feed_health": {
@@ -2315,13 +2316,17 @@
     ],
     "558510": [
       0,
+      1
+    ],
+    "564763": [
+      0,
       0
     ]
   },
   "live_calls": {
     "date": "2026-11-30",
-    "n": 41,
-    "last": "2026-11-30T19:58:10.242916+00:00"
+    "n": 49,
+    "last": "2026-11-30T20:25:40.399513+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3379,8 +3384,13 @@
       "h": "Lecce",
       "a": "Atalanta",
       "n": 3
+    },
+    {
+      "h": "Cagliari",
+      "a": "Milan",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-11-30T17:56:55.531342+00:00",
+  "apif_urgent": "2026-11-30T20:11:28.103073+00:00",
   "_cap_logged": "2026-11-29"
 }
