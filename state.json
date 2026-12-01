@@ -365,57 +365,15 @@
     "news-https://www.leparisien.fr/sports/football/le-red-star-se-sort-du-piege-a-tremblay-versailles-passe-les-resultats-des-clubs-franciliens-au-8e-tour-de-la-coupe-de-france-28-11-2026-KFCRDLBQUVGXNGHQHNVSL7JKIU.php",
     "news-https://www.leparisien.fr/sports/la-moto-du-champion-du-monde-marc-marquez-prend-feu-sur-la-ligne-de-depart-du-sprint-du-grand-prix-de-valence-de-motogp-28-11-2026-EC7467QU7BCMBCD7NGZFMTZR4I.php",
     "news-https://www.leparisien.fr/sports/football/moins-de-sept-joueurs-sur-le-terrain-un-match-de-football-interrompu-en-irak-a-cause-de-salaires-impayes-28-11-2026-BWAGP3I6NVFKJGHIY2PYL46C6A.php",
-    "news-https://www.leparisien.fr/sports/football/ligue-1/luis-enrique-seul-entraineur-de-la-saison-passee-encore-en-poste-comprendre-la-valse-des-coach-en-ligue-1-en-quatre-infographies-28-11-2026-QF2QVE2CCFFQ7OTQ4O6BTQRMDM.php"
+    "news-https://www.leparisien.fr/sports/football/ligue-1/luis-enrique-seul-entraineur-de-la-saison-passee-encore-en-poste-comprendre-la-valse-des-coach-en-ligue-1-en-quatre-infographies-28-11-2026-QF2QVE2CCFFQ7OTQ4O6BTQRMDM.php",
+    "news-https://www.leparisien.fr/sports/cyclisme/velo-dor-2026-a-quelle-heure-et-sur-quelle-chaine-voir-la-ceremonie-avec-seixas-et-pogacar-28-11-2026-WXIRB6YC3RAQPJROLIE4V7VWSU.php",
+    "news-https://www.leparisien.fr/sports/football/soupconnes-de-participer-a-un-trafic-de-drogue-et-darmes-deux-footballeurs-incarceres-au-bresil-lun-deux-arretes-au-centre-dentrainement-28-11-2026-VZE6WUGO7RBJ5DFS5MVRSC6QKI.php",
+    "news-https://www.leparisien.fr/sports/ski/ski-a-quel-heure-et-sur-quelle-chaine-tv-voir-cyprien-sarrazin-lors-du-super-g-de-copper-moutain-28-11-2026-CV3IFWCLDBFGVHWMC4PGP4MUUU.php",
+    "news-https://www.leparisien.fr/sports/tennis/coupe-davis-une-nouvelle-finale-pour-carlos-alcaraz-et-un-beau-defi-pour-lespagne-en-finale-28-11-2026-PFOL6OAHZ5AAZCLBRTGHLTCTEM.php",
+    "news-https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-on-peut-etre-fier-de-ce-systeme-francais-pourquoi-un-tel-reservoir-de-joueurs-chez-les-bleus-28-11-2026-FJ46KWCRIFEC7PDY7RUTSTT4NE.php",
+    "news-https://www.leparisien.fr/sports/football/palmeiras-estudiantes-a-quelle-heure-sur-quelle-chaine-tv-voir-la-finale-de-copa-libertadores-avec-un-potentiel-adversaire-du-psg-28-11-2026-ROIBJPP2XNHL7HNB44ZMKOPMAQ.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-564759-1-3",
-      "type": "event",
-      "title": "Elche 1 - 3 Atleti",
-      "message": "⚽ BUUUT ! Atleti marque.\n\n📊 Elche 1 - 3 Atleti\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564759-1-3.png",
-      "date": "2026-11-28T18:20:10.032687+00:00"
-    },
-    {
-      "id": "fdgoal-565870-1-1",
-      "type": "event",
-      "title": "Stuttgart 1 - 1 Frankfurt",
-      "message": "⚽ BUUUT ! Frankfurt marque.\n\n📊 Stuttgart 1 - 1 Frankfurt\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565870-1-1.png",
-      "date": "2026-11-28T18:23:46.198480+00:00"
-    },
-    {
-      "id": "fdgoal-558514-1-2",
-      "type": "event",
-      "title": "Torino 1 - 2 Lazio",
-      "message": "⚽ BUUUT ! Torino marque.\n\n📊 Torino 1 - 2 Lazio\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558514-1-2.png",
-      "date": "2026-11-28T18:29:10.875820+00:00"
-    },
-    {
-      "id": "fdgoal-564759-2-3",
-      "type": "event",
-      "title": "Elche 2 - 3 Atleti",
-      "message": "⚽ BUUUT ! Elche marque.\n\n📊 Elche 2 - 3 Atleti\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564759-2-3.png",
-      "date": "2026-11-28T18:46:48.881192+00:00"
-    },
-    {
-      "id": "fdgoal-565870-2-1",
-      "type": "event",
-      "title": "Stuttgart 2 - 1 Frankfurt",
-      "message": "⚽ BUUUT ! Stuttgart marque.\n\n📊 Stuttgart 2 - 1 Frankfurt\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565870-2-1.png",
-      "date": "2026-11-28T18:50:38.585724+00:00"
-    },
-    {
-      "id": "fdgoal-560653-2-2",
-      "type": "event",
-      "title": "Ipswich Town 2 - 2 Aston Villa",
-      "message": "⚽ BUUUT ! Ipswich Town marque.\n\n📊 Ipswich Town 2 - 2 Aston Villa\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560653-2-2.png",
-      "date": "2026-11-28T18:50:43.822053+00:00"
-    },
     {
       "id": "fdgoal-565870-2-2",
       "type": "event",
@@ -2011,6 +1969,60 @@
       "link": "https://www.leparisien.fr/sports/football/ligue-1/luis-enrique-seul-entraineur-de-la-saison-passee-encore-en-poste-comprendre-la-valse-des-coach-en-ligue-1-en-quatre-infographies-28-11-2026-QF2QVE2CCFFQ7OTQ4O6BTQRMDM.php",
       "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_luis-enrique-seul-entrain.png",
       "date": "2026-12-01T01:57:35.514363+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/cyclisme/velo-dor-2026-a-quelle-heure-et-sur-quelle-chaine-voir-la-ceremonie-avec-seixas-et-pogacar-28-11-2026-WXIRB6YC3RAQPJROLIE4V7VWSU.php",
+      "type": "news",
+      "title": "Vélo d’Or 2026 : à quelle heure et sur quelle chaîne voir la cérémonie avec Seixas et Pogacar ?",
+      "message": "🚨 Vélo d’Or 2026 : à quelle heure et sur quelle chaîne voir la cérémonie avec Seixas et Pogacar ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/cyclisme/velo-dor-2026-a-quelle-heure-et-sur-quelle-chaine-voir-la-ceremonie-avec-seixas-et-pogacar-28-11-2026-WXIRB6YC3RAQPJROLIE4V7VWSU.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_cyclisme_velo-dor-2026-a-quelle-heure-et-s.png",
+      "date": "2026-12-01T02:27:13.358176+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/soupconnes-de-participer-a-un-trafic-de-drogue-et-darmes-deux-footballeurs-incarceres-au-bresil-lun-deux-arretes-au-centre-dentrainement-28-11-2026-VZE6WUGO7RBJ5DFS5MVRSC6QKI.php",
+      "type": "news",
+      "title": "Soupçonnés de participer à un trafic de drogue et d’armes, deux footballeurs incarcérés au Brésil, l’un d’eux arrêtés au centre d’entraînement",
+      "message": "🚨 Soupçonnés de participer à un trafic de drogue et d’armes, deux footballeurs incarcérés au Brésil, l’un d’eux arrêtés au centre d’entraînement\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/soupconnes-de-participer-a-un-trafic-de-drogue-et-darmes-deux-footballeurs-incarceres-au-bresil-lun-deux-arretes-au-centre-dentrainement-28-11-2026-VZE6WUGO7RBJ5DFS5MVRSC6QKI.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_soupconnes-de-participer-a-un-tra.png",
+      "date": "2026-12-01T02:27:16.696450+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/ski/ski-a-quel-heure-et-sur-quelle-chaine-tv-voir-cyprien-sarrazin-lors-du-super-g-de-copper-moutain-28-11-2026-CV3IFWCLDBFGVHWMC4PGP4MUUU.php",
+      "type": "news",
+      "title": "Ski : à quel heure et sur quelle chaîne TV voir Cyprien Sarrazin lors du super-G de Copper Moutain ?",
+      "message": "🚨 Ski : à quel heure et sur quelle chaîne TV voir Cyprien Sarrazin lors du super-G de Copper Moutain ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/ski/ski-a-quel-heure-et-sur-quelle-chaine-tv-voir-cyprien-sarrazin-lors-du-super-g-de-copper-moutain-28-11-2026-CV3IFWCLDBFGVHWMC4PGP4MUUU.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_ski_ski-a-quel-heure-et-sur-quelle-chaine-.png",
+      "date": "2026-12-01T02:27:20.642518+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/tennis/coupe-davis-une-nouvelle-finale-pour-carlos-alcaraz-et-un-beau-defi-pour-lespagne-en-finale-28-11-2026-PFOL6OAHZ5AAZCLBRTGHLTCTEM.php",
+      "type": "news",
+      "title": "Coupe Davis : une nouvelle finale pour Carlos Alcaraz et un beau défi pour l’Espagne en finale",
+      "message": "🚨 Coupe Davis : une nouvelle finale pour Carlos Alcaraz et un beau défi pour l’Espagne en finale\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/tennis/coupe-davis-une-nouvelle-finale-pour-carlos-alcaraz-et-un-beau-defi-pour-lespagne-en-finale-28-11-2026-PFOL6OAHZ5AAZCLBRTGHLTCTEM.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_tennis_coupe-davis-une-nouvelle-finale-pou.png",
+      "date": "2026-12-01T02:27:24.320823+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-on-peut-etre-fier-de-ce-systeme-francais-pourquoi-un-tel-reservoir-de-joueurs-chez-les-bleus-28-11-2026-FJ46KWCRIFEC7PDY7RUTSTT4NE.php",
+      "type": "news",
+      "title": "France-Afrique du Sud : « On peut être fier de ce système français », pourquoi un tel réservoir de joueurs chez les Bleus",
+      "message": "🚨 France-Afrique du Sud : « On peut être fier de ce système français », pourquoi un tel réservoir de joueurs chez les Bleus\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-on-peut-etre-fier-de-ce-systeme-francais-pourquoi-un-tel-reservoir-de-joueurs-chez-les-bleus-28-11-2026-FJ46KWCRIFEC7PDY7RUTSTT4NE.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_france-afrique-du-sud-o.png",
+      "date": "2026-12-01T02:27:27.949435+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/palmeiras-estudiantes-a-quelle-heure-sur-quelle-chaine-tv-voir-la-finale-de-copa-libertadores-avec-un-potentiel-adversaire-du-psg-28-11-2026-ROIBJPP2XNHL7HNB44ZMKOPMAQ.php",
+      "type": "news",
+      "title": "Palmeiras-Estudiantes : à quelle heure, sur quelle chaîne TV voir la finale de Copa Libertadores avec un potentiel adversaire du PSG ?",
+      "message": "🚨 Palmeiras-Estudiantes : à quelle heure, sur quelle chaîne TV voir la finale de Copa Libertadores avec un potentiel adversaire du PSG ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/palmeiras-estudiantes-a-quelle-heure-sur-quelle-chaine-tv-voir-la-finale-de-copa-libertadores-avec-un-potentiel-adversaire-du-psg-28-11-2026-ROIBJPP2XNHL7HNB44ZMKOPMAQ.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_palmeiras-estudiantes-a-quelle-he.png",
+      "date": "2026-12-01T02:27:32.301752+00:00"
     }
   ],
   "feed_health": {
