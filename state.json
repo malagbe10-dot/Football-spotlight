@@ -2049,7 +2049,9 @@
     "https://rmcsport.bfmtv.com/rss/football/": {},
     "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/portada/": {},
     "https://feeds.bbci.co.uk/sport/football/rss.xml": {},
-    "https://www.footmercato.net/flux-rss": {},
+    "https://www.footmercato.net/flux-rss": {
+      "fails": 1
+    },
     "https://www.skysports.com/rss/12040": {},
     "https://www.theguardian.com/football/rss": {},
     "https://www.mundodeportivo.com/rss/futbol.xml": {},
@@ -2393,8 +2395,8 @@
   },
   "live_calls": {
     "date": "2026-12-01",
-    "n": 32,
-    "last": "2026-12-01T19:32:49.598387+00:00"
+    "n": 33,
+    "last": "2026-12-01T19:53:11.226372+00:00"
   },
   "live_fixtures": [
     1635641,
