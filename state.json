@@ -382,17 +382,10 @@
     "news-https://www.leparisien.fr/sports/rugby/top-14-le-racing-92-heroique-a-domicile-face-a-pau-le-stade-francais-rejoint-a-la-derniere-minute-28-11-2026-7LSIT6HAWJCUPDHHWZNMIYJCBE.php",
     "news-https://www.leparisien.fr/sports/football/cest-ca-le-jeu-dont-tout-le-monde-parle-jules-kounde-sattaque-frontalement-au-phenomene-gta-6-28-11-2026-4DCPPK7OUFHODBNO7Y33LWKHJ4.php",
     "news-https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-2-2-le-club-parisien-continue-denqueter-apres-les-accusations-de-racisme-visant-les-supporters-romains-28-11-2026-YADAGDF3VVDMJF2LTIW7BPP7OI.php",
-    "fdgoal-560668-1-0"
+    "fdgoal-560668-1-0",
+    "fdgoal-560668-2-0"
   ],
   "history": [
-    {
-      "id": "fdgoal-558518-4-0",
-      "type": "event",
-      "title": "Inter 4 - 0 Genoa",
-      "message": "⚽ BUUUT ! Inter marque.\n\n📊 Inter 4 - 0 Genoa\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558518-4-0.png",
-      "date": "2026-11-28T21:08:14.346738+00:00"
-    },
     {
       "id": "fdgoal-559617-1-1",
       "type": "event",
@@ -2044,6 +2037,14 @@
       "message": "⚽ BUUUT ! Coventry City marque.\n\n📊 Coventry City 1 - 0 Ipswich Town\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560668-1-0.png",
       "date": "2026-12-01T20:49:04.626372+00:00"
+    },
+    {
+      "id": "fdgoal-560668-2-0",
+      "type": "event",
+      "title": "Coventry City 2 - 0 Ipswich Town",
+      "message": "⚽ BUUUT ! Coventry City marque.\n\n📊 Coventry City 2 - 0 Ipswich Town\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560668-2-0.png",
+      "date": "2026-12-01T21:54:08.751920+00:00"
     }
   ],
   "feed_health": {
@@ -2392,14 +2393,14 @@
       0
     ],
     "560668": [
-      1,
+      2,
       0
     ]
   },
   "live_calls": {
     "date": "2026-12-01",
-    "n": 48,
-    "last": "2026-12-01T21:42:24.081514+00:00"
+    "n": 56,
+    "last": "2026-12-01T22:18:16.523904+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3467,8 +3468,13 @@
       "h": "Coventry City",
       "a": "Ipswich Town",
       "n": 1
+    },
+    {
+      "h": "Coventry City",
+      "a": "Ipswich Town",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-12-01T20:58:58.386587+00:00",
+  "apif_urgent": "2026-12-01T22:04:03.950986+00:00",
   "_cap_logged": "2026-11-29"
 }
