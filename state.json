@@ -341,57 +341,15 @@
     "fdgoal-558516-0-1",
     "fdgoal-558516-0-2",
     "fdgoal-558516-1-2",
-    "fdgoal-558510-0-1"
+    "fdgoal-558510-0-1",
+    "fixtures-2026-12-01",
+    "standings-FL1-2026-W49",
+    "standings-PL-2026-W49",
+    "standings-PD-2026-W49",
+    "news-https://www.leparisien.fr/faits-divers/reglement-de-comptes-durant-la-nuit-du-sacre-du-psg-a-paris-cinq-suspects-ecroues-pour-avoir-battu-imran-b-a-mort-28-11-2026-HDVZMDF53VFHBCCCVKRBGJTOKE.php",
+    "news-https://www.leparisien.fr/sports/football/ligue-1/il-a-realise-de-belles-choses-quand-il-est-entre-pourquoi-le-paris-fc-peut-difficilement-se-passer-de-son-joyau-ilan-kebbal-28-11-2026-VVCMJQ4YIZAILOIHCXOCCVECXA.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-565867-1-1",
-      "type": "event",
-      "title": "Mainz 1 - 1 Union Berlin",
-      "message": "⚽ BUUUT ! Mainz marque.\n\n📊 Mainz 1 - 1 Union Berlin\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565867-1-1.png",
-      "date": "2026-11-28T16:20:55.229376+00:00"
-    },
-    {
-      "id": "fdgoal-565868-7-1",
-      "type": "event",
-      "title": "SC Paderborn 7 - 1 Schalke",
-      "message": "⚽ BUUUT ! SC Paderborn marque.\n\n📊 SC Paderborn 7 - 1 Schalke\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565868-7-1.png",
-      "date": "2026-11-28T16:23:33.202887+00:00"
-    },
-    {
-      "id": "fdgoal-565867-2-1",
-      "type": "event",
-      "title": "Mainz 2 - 1 Union Berlin",
-      "message": "⚽ BUUUT ! Mainz marque.\n\n📊 Mainz 2 - 1 Union Berlin\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565867-2-1.png",
-      "date": "2026-11-28T16:27:34.494763+00:00"
-    },
-    {
-      "id": "fdgoal-560652-3-0",
-      "type": "event",
-      "title": "Leeds United 3 - 0 Coventry City",
-      "message": "⚽ BUUUT ! Leeds United marque.\n\n📊 Leeds United 3 - 0 Coventry City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560652-3-0.png",
-      "date": "2026-11-28T16:31:34.945202+00:00"
-    },
-    {
-      "id": "fdgoal-564767-2-4",
-      "type": "event",
-      "title": "Málaga 2 - 4 Athletic",
-      "message": "⚽ BUUUT ! Málaga marque.\n\n📊 Málaga 2 - 4 Athletic\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564767-2-4.png",
-      "date": "2026-11-28T16:31:39.963678+00:00"
-    },
-    {
-      "id": "fdgoal-559612-1-0",
-      "type": "event",
-      "title": "Angers SCO 1 - 0 RC Lens",
-      "message": "⚽ BUUUT ! Angers SCO marque.\n\n📊 Angers SCO 1 - 0 RC Lens\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559612-1-0.png",
-      "date": "2026-11-28T16:41:41.839880+00:00"
-    },
     {
       "id": "fdgoal-560655-0-3",
       "type": "event",
@@ -1975,6 +1933,56 @@
       "message": "⚽ BUUUT ! Milan marque.\n\n📊 Cagliari 0 - 1 Milan\n🏆 Serie A\n\n#Football #SerieA #Direct",
       "image": "cards/fdgoal-558510-0-1.png",
       "date": "2026-11-30T20:01:35.016938+00:00"
+    },
+    {
+      "id": "fixtures-2026-12-01",
+      "type": "fixtures",
+      "title": "Matchs du mardi 1 décembre 2026",
+      "message": "📅 MATCHS DU JOUR – mardi 1 décembre 2026\n\n🕒 20:00 – Coventry City vs Ipswich Town (Premier League)\n\n🔥 Bon match à tous !\n\n#Football",
+      "image": "cards/fixtures-2026-12-01.png",
+      "date": "2026-12-01T00:00:40.402985+00:00"
+    },
+    {
+      "id": "standings-FL1-2026-W49",
+      "type": "standings",
+      "title": "Classement Ligue 1",
+      "message": "📊 Classement Ligue 1 (top 10)\n\n🥇 PSG – 29 pts\n🥈 Paris FC – 23 pts\n🥉 Marseille – 21 pts\n4. Brest – 21 pts\n5. Lille – 21 pts\n6. Nice – 20 pts\n7. Olympique Lyon – 20 pts\n8. Monaco – 20 pts\n9. RC Lens – 17 pts\n10. Toulouse – 17 pts\n\n📌 PSG est en tête avec 29 points en 12 matchs, 6 point(s) d'avance sur Paris FC.\n\n#Football",
+      "image": "cards/standings-FL1-2026-W49.png",
+      "date": "2026-12-01T00:00:49.400159+00:00"
+    },
+    {
+      "id": "standings-PL-2026-W49",
+      "type": "standings",
+      "title": "Classement Premier League",
+      "message": "📊 Classement Premier League (top 10)\n\n🥇 Arsenal – 29 pts\n🥈 Man City – 23 pts\n🥉 Brighton Hove – 22 pts\n4. Liverpool – 22 pts\n5. Bournemouth – 21 pts\n6. Brentford – 20 pts\n7. Leeds United – 20 pts\n8. Tottenham – 18 pts\n9. Hull City – 17 pts\n10. Everton – 17 pts\n\n📌 Arsenal est en tête avec 29 points en 12 matchs, 6 point(s) d'avance sur Man City.\n\n#Football",
+      "image": "cards/standings-PL-2026-W49.png",
+      "date": "2026-12-01T00:00:57.911645+00:00"
+    },
+    {
+      "id": "standings-PD-2026-W49",
+      "type": "standings",
+      "title": "Classement Primera Division",
+      "message": "📊 Classement Primera Division (top 10)\n\n🥇 Barça – 39 pts\n🥈 Atleti – 34 pts\n🥉 Real Madrid – 33 pts\n4. Real Betis – 27 pts\n5. Sevilla FC – 22 pts\n6. Real Sociedad – 22 pts\n7. Santander – 20 pts\n8. Athletic – 19 pts\n9. Alavés – 19 pts\n10. Villarreal – 18 pts\n\n📌 Barça est en tête avec 39 points en 14 matchs, 5 point(s) d'avance sur Atleti.\n\n#Football",
+      "image": "cards/standings-PD-2026-W49.png",
+      "date": "2026-12-01T00:01:06.143203+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/faits-divers/reglement-de-comptes-durant-la-nuit-du-sacre-du-psg-a-paris-cinq-suspects-ecroues-pour-avoir-battu-imran-b-a-mort-28-11-2026-HDVZMDF53VFHBCCCVKRBGJTOKE.php",
+      "type": "news",
+      "title": "Règlement de comptes durant la nuit du sacre du PSG à Paris : cinq suspects écroués pour avoir battu Imran B. à mort",
+      "message": "🚨 Règlement de comptes durant la nuit du sacre du PSG à Paris : cinq suspects écroués pour avoir battu Imran B. à mort\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/faits-divers/reglement-de-comptes-durant-la-nuit-du-sacre-du-psg-a-paris-cinq-suspects-ecroues-pour-avoir-battu-imran-b-a-mort-28-11-2026-HDVZMDF53VFHBCCCVKRBGJTOKE.php",
+      "image": "cards/news-https___www_leparisien_fr_faits-divers_reglement-de-comptes-durant-la-nuit-.png",
+      "date": "2026-12-01T00:01:09.724954+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/il-a-realise-de-belles-choses-quand-il-est-entre-pourquoi-le-paris-fc-peut-difficilement-se-passer-de-son-joyau-ilan-kebbal-28-11-2026-VVCMJQ4YIZAILOIHCXOCCVECXA.php",
+      "type": "news",
+      "title": "« Il a réalisé de belles choses quand il est entré » : pourquoi le Paris FC peut difficilement se passer de son joyau Ilan Kebbal",
+      "message": "🚨 « Il a réalisé de belles choses quand il est entré » : pourquoi le Paris FC peut difficilement se passer de son joyau Ilan Kebbal\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/ligue-1/il-a-realise-de-belles-choses-quand-il-est-entre-pourquoi-le-paris-fc-peut-difficilement-se-passer-de-son-joyau-ilan-kebbal-28-11-2026-VVCMJQ4YIZAILOIHCXOCCVECXA.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_il-a-realise-de-belles-ch.png",
+      "date": "2026-12-01T00:01:13.186775+00:00"
     }
   ],
   "feed_health": {
@@ -2325,8 +2333,8 @@
   },
   "live_calls": {
     "date": "2026-11-30",
-    "n": 61,
-    "last": "2026-11-30T23:21:00.171858+00:00"
+    "n": 63,
+    "last": "2026-11-30T23:50:16.098056+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3392,5 +3400,6 @@
     }
   ],
   "apif_urgent": "2026-11-30T20:11:28.103073+00:00",
-  "_cap_logged": "2026-11-29"
+  "_cap_logged": "2026-11-29",
+  "_out_logged": true
 }
