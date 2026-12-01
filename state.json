@@ -347,57 +347,15 @@
     "standings-PL-2026-W49",
     "standings-PD-2026-W49",
     "news-https://www.leparisien.fr/faits-divers/reglement-de-comptes-durant-la-nuit-du-sacre-du-psg-a-paris-cinq-suspects-ecroues-pour-avoir-battu-imran-b-a-mort-28-11-2026-HDVZMDF53VFHBCCCVKRBGJTOKE.php",
-    "news-https://www.leparisien.fr/sports/football/ligue-1/il-a-realise-de-belles-choses-quand-il-est-entre-pourquoi-le-paris-fc-peut-difficilement-se-passer-de-son-joyau-ilan-kebbal-28-11-2026-VVCMJQ4YIZAILOIHCXOCCVECXA.php"
+    "news-https://www.leparisien.fr/sports/football/ligue-1/il-a-realise-de-belles-choses-quand-il-est-entre-pourquoi-le-paris-fc-peut-difficilement-se-passer-de-son-joyau-ilan-kebbal-28-11-2026-VVCMJQ4YIZAILOIHCXOCCVECXA.php",
+    "result-558516",
+    "result-558510",
+    "result-564763",
+    "result-567359",
+    "news-https://www.leparisien.fr/sports/football/ligue-1/audit-de-fonctionnement-et-lourdes-tensions-en-interne-apres-le-depart-de-franck-haise-rennes-en-pleine-introspection-28-11-2026-X3YDWNPDUJDKLGKDXKAETTYDDY.php",
+    "news-https://www.leparisien.fr/sports/basket/aucune-connotation-raciste-le-selectionneur-de-la-turquie-se-defend-apres-ses-propos-sur-les-joueurs-noirs-venus-de-colonies-28-11-2026-DG3YRY44JNG5HCBZ5357MEIOFU.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-560655-0-3",
-      "type": "event",
-      "title": "Man United 0 - 3 Brentford",
-      "message": "⚽ BUUUT ! Brentford marque.\n\n📊 Man United 0 - 3 Brentford\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560655-0-3.png",
-      "date": "2026-11-28T16:46:42.554754+00:00"
-    },
-    {
-      "id": "fdgoal-560655-0-4",
-      "type": "event",
-      "title": "Man United 0 - 4 Brentford",
-      "message": "⚽ BUUUT ! Brentford marque.\n\n📊 Man United 0 - 4 Brentford\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560655-0-4.png",
-      "date": "2026-11-28T16:57:30.493732+00:00"
-    },
-    {
-      "id": "fdgoal-564767-3-4",
-      "type": "event",
-      "title": "Málaga 3 - 4 Athletic",
-      "message": "⚽ BUUUT ! Málaga marque.\n\n📊 Málaga 3 - 4 Athletic\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564767-3-4.png",
-      "date": "2026-11-28T17:04:39.650353+00:00"
-    },
-    {
-      "id": "fdgoal-559612-1-1",
-      "type": "event",
-      "title": "Angers SCO 1 - 1 RC Lens",
-      "message": "⚽ BUUUT ! RC Lens marque.\n\n📊 Angers SCO 1 - 1 RC Lens\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559612-1-1.png",
-      "date": "2026-11-28T17:04:45.237618+00:00"
-    },
-    {
-      "id": "fdgoal-559612-2-1",
-      "type": "event",
-      "title": "Angers SCO 2 - 1 RC Lens",
-      "message": "⚽ BUUUT ! Angers SCO marque.\n\n📊 Angers SCO 2 - 1 RC Lens\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559612-2-1.png",
-      "date": "2026-11-28T17:30:37.698309+00:00"
-    },
-    {
-      "id": "fdgoal-564759-0-1",
-      "type": "event",
-      "title": "Elche 0 - 1 Atleti",
-      "message": "⚽ BUUUT ! Atleti marque.\n\n📊 Elche 0 - 1 Atleti\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564759-0-1.png",
-      "date": "2026-11-28T17:42:22.698022+00:00"
-    },
     {
       "id": "fdgoal-559612-2-2",
       "type": "event",
@@ -1983,6 +1941,56 @@
       "link": "https://www.leparisien.fr/sports/football/ligue-1/il-a-realise-de-belles-choses-quand-il-est-entre-pourquoi-le-paris-fc-peut-difficilement-se-passer-de-son-joyau-ilan-kebbal-28-11-2026-VVCMJQ4YIZAILOIHCXOCCVECXA.php",
       "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_il-a-realise-de-belles-ch.png",
       "date": "2026-12-01T00:01:13.186775+00:00"
+    },
+    {
+      "id": "result-558516",
+      "type": "score",
+      "title": "Lecce 1 - 2 Atalanta",
+      "message": "⏱️ TERMINÉ\n\n⚽ LECCE 1 - 2 ATALANTA\n\n✅ Victoire de Atalanta\n🏆 Serie A · Journée 13\n\n#Football #SerieA",
+      "image": "cards/result-558516.png",
+      "date": "2026-12-01T00:30:42.596042+00:00"
+    },
+    {
+      "id": "result-558510",
+      "type": "score",
+      "title": "Cagliari 0 - 1 Milan",
+      "message": "⏱️ TERMINÉ\n\n⚽ CAGLIARI 0 - 1 MILAN\n\n✅ Victoire de Milan\n🏆 Serie A · Journée 13\n\n#Football #SerieA",
+      "image": "cards/result-558510.png",
+      "date": "2026-12-01T00:30:47.332515+00:00"
+    },
+    {
+      "id": "result-564763",
+      "type": "score",
+      "title": "Espanyol 0 - 0 Getafe",
+      "message": "⏱️ TERMINÉ\n\n⚽ ESPANYOL 0 - 0 GETAFE\n\n🤝 Match nul\n🏆 Primera Division · Journée 14\n\n#Football #PrimeraDivision",
+      "image": "cards/result-564763.png",
+      "date": "2026-12-01T00:30:52.420971+00:00"
+    },
+    {
+      "id": "result-567359",
+      "type": "score",
+      "title": "Casa Pia 1 - 1 Braga",
+      "message": "⏱️ TERMINÉ\n\n⚽ CASA PIA 1 - 1 BRAGA\n\n🤝 Match nul\n🏆 Primeira Liga · Journée 12\n\n#Football #PrimeiraLiga",
+      "image": "cards/result-567359.png",
+      "date": "2026-12-01T00:30:57.431021+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/audit-de-fonctionnement-et-lourdes-tensions-en-interne-apres-le-depart-de-franck-haise-rennes-en-pleine-introspection-28-11-2026-X3YDWNPDUJDKLGKDXKAETTYDDY.php",
+      "type": "news",
+      "title": "« Audit de fonctionnement » et lourdes tensions en interne  : après le départ de Franck Haise, Rennes en pleine introspection",
+      "message": "🚨 « Audit de fonctionnement » et lourdes tensions en interne  : après le départ de Franck Haise, Rennes en pleine introspection\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/ligue-1/audit-de-fonctionnement-et-lourdes-tensions-en-interne-apres-le-depart-de-franck-haise-rennes-en-pleine-introspection-28-11-2026-X3YDWNPDUJDKLGKDXKAETTYDDY.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_audit-de-fonctionnement-e.png",
+      "date": "2026-12-01T00:31:00.927097+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/basket/aucune-connotation-raciste-le-selectionneur-de-la-turquie-se-defend-apres-ses-propos-sur-les-joueurs-noirs-venus-de-colonies-28-11-2026-DG3YRY44JNG5HCBZ5357MEIOFU.php",
+      "type": "news",
+      "title": "« Aucune connotation raciste » : le sélectionneur de la Turquie se défend après ses propos sur les « joueurs noirs » venus « de colonies »",
+      "message": "🚨 « Aucune connotation raciste » : le sélectionneur de la Turquie se défend après ses propos sur les « joueurs noirs » venus « de colonies »\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/basket/aucune-connotation-raciste-le-selectionneur-de-la-turquie-se-defend-apres-ses-propos-sur-les-joueurs-noirs-venus-de-colonies-28-11-2026-DG3YRY44JNG5HCBZ5357MEIOFU.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_basket_aucune-connotation-raciste-le-selec.png",
+      "date": "2026-12-01T00:31:04.258860+00:00"
     }
   ],
   "feed_health": {
