@@ -359,57 +359,15 @@
     "standings-BL1-2026-W49",
     "standings-PPL-2026-W49",
     "news-https://www.leparisien.fr/sports/football/affrontements-au-velodrome-bruno-genesio-condamne-les-violences-commises-mais-aussi-les-saluts-nazis-des-supporters-bulgares-28-11-2026-ENEAYY7L4RGSFKWWV7BJYTMOSI.php",
-    "news-https://www.leparisien.fr/sports/basket/nba-cup-quand-un-supporter-bouscule-luka-doncic-apres-la-defaite-des-lakers-face-aux-spurs-28-11-2026-XPGOBB3YLBFLXJLLMJDUKDSDL4.php"
+    "news-https://www.leparisien.fr/sports/basket/nba-cup-quand-un-supporter-bouscule-luka-doncic-apres-la-defaite-des-lakers-face-aux-spurs-28-11-2026-XPGOBB3YLBFLXJLLMJDUKDSDL4.php",
+    "news-https://www.leparisien.fr/sports/football/ligue-1/ligue-1-vers-une-premiere-titularisation-pour-le-jeune-gardien-rennais-kilian-belazzoug-a-toulouse-28-11-2026-UVK372LCRNECTHDKPNIF5D2DXI.php",
+    "news-https://www.leparisien.fr/sports/football/psg/coupe-intercontinentale-2026-lheure-et-les-chaines-tv-du-match-du-psg-annoncees-28-11-2026-IU2UNNZAMND5LIFWX76M3A7CA4.php",
+    "news-https://www.leparisien.fr/sports/football/le-red-star-se-sort-du-piege-a-tremblay-versailles-passe-les-resultats-des-clubs-franciliens-au-8e-tour-de-la-coupe-de-france-28-11-2026-KFCRDLBQUVGXNGHQHNVSL7JKIU.php",
+    "news-https://www.leparisien.fr/sports/la-moto-du-champion-du-monde-marc-marquez-prend-feu-sur-la-ligne-de-depart-du-sprint-du-grand-prix-de-valence-de-motogp-28-11-2026-EC7467QU7BCMBCD7NGZFMTZR4I.php",
+    "news-https://www.leparisien.fr/sports/football/moins-de-sept-joueurs-sur-le-terrain-un-match-de-football-interrompu-en-irak-a-cause-de-salaires-impayes-28-11-2026-BWAGP3I6NVFKJGHIY2PYL46C6A.php",
+    "news-https://www.leparisien.fr/sports/football/ligue-1/luis-enrique-seul-entraineur-de-la-saison-passee-encore-en-poste-comprendre-la-valse-des-coach-en-ligue-1-en-quatre-infographies-28-11-2026-QF2QVE2CCFFQ7OTQ4O6BTQRMDM.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-560653-1-1",
-      "type": "event",
-      "title": "Ipswich Town 1 - 1 Aston Villa",
-      "message": "⚽ BUUUT ! Ipswich Town marque.\n\n📊 Ipswich Town 1 - 1 Aston Villa\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560653-1-1.png",
-      "date": "2026-11-28T17:56:21.799613+00:00"
-    },
-    {
-      "id": "fdgoal-559612-2-4",
-      "type": "event",
-      "title": "Angers SCO 2 - 4 RC Lens",
-      "message": "⚽ BUUUT ! RC Lens marque.\n\n📊 Angers SCO 2 - 4 RC Lens\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559612-2-4.png",
-      "date": "2026-11-28T17:58:45.858722+00:00"
-    },
-    {
-      "id": "fdgoal-559612-2-5",
-      "type": "event",
-      "title": "Angers SCO 2 - 5 RC Lens",
-      "message": "⚽ BUUUT ! RC Lens marque.\n\n📊 Angers SCO 2 - 5 RC Lens\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559612-2-5.png",
-      "date": "2026-11-28T18:02:33.130416+00:00"
-    },
-    {
-      "id": "fdgoal-564759-1-2",
-      "type": "event",
-      "title": "Elche 1 - 2 Atleti",
-      "message": "⚽ BUUUT ! Elche marque.\n\n📊 Elche 1 - 2 Atleti\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564759-1-2.png",
-      "date": "2026-11-28T18:03:46.054508+00:00"
-    },
-    {
-      "id": "fdgoal-560653-1-2",
-      "type": "event",
-      "title": "Ipswich Town 1 - 2 Aston Villa",
-      "message": "⚽ BUUUT ! Aston Villa marque.\n\n📊 Ipswich Town 1 - 2 Aston Villa\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560653-1-2.png",
-      "date": "2026-11-28T18:03:50.967762+00:00"
-    },
-    {
-      "id": "fdgoal-565870-1-0",
-      "type": "event",
-      "title": "Stuttgart 1 - 0 Frankfurt",
-      "message": "⚽ BUUUT ! Stuttgart marque.\n\n📊 Stuttgart 1 - 0 Frankfurt\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565870-1-0.png",
-      "date": "2026-11-28T18:17:40.459322+00:00"
-    },
     {
       "id": "fdgoal-564759-1-3",
       "type": "event",
@@ -1999,6 +1957,60 @@
       "link": "https://www.leparisien.fr/sports/basket/nba-cup-quand-un-supporter-bouscule-luka-doncic-apres-la-defaite-des-lakers-face-aux-spurs-28-11-2026-XPGOBB3YLBFLXJLLMJDUKDSDL4.php",
       "image": "cards/news-https___www_leparisien_fr_sports_basket_nba-cup-quand-un-supporter-bouscule.png",
       "date": "2026-12-01T01:27:46.775263+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/ligue-1-vers-une-premiere-titularisation-pour-le-jeune-gardien-rennais-kilian-belazzoug-a-toulouse-28-11-2026-UVK372LCRNECTHDKPNIF5D2DXI.php",
+      "type": "news",
+      "title": "Ligue 1 : vers une première titularisation pour le jeune gardien rennais Kilian Belazzoug à Toulouse",
+      "message": "🚨 Ligue 1 : vers une première titularisation pour le jeune gardien rennais Kilian Belazzoug à Toulouse\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/ligue-1/ligue-1-vers-une-premiere-titularisation-pour-le-jeune-gardien-rennais-kilian-belazzoug-a-toulouse-28-11-2026-UVK372LCRNECTHDKPNIF5D2DXI.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_ligue-1-vers-une-premiere.png",
+      "date": "2026-12-01T01:57:13.708259+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/psg/coupe-intercontinentale-2026-lheure-et-les-chaines-tv-du-match-du-psg-annoncees-28-11-2026-IU2UNNZAMND5LIFWX76M3A7CA4.php",
+      "type": "news",
+      "title": "Coupe intercontinentale 2026 : l’heure et les chaînes TV du match du PSG annoncées",
+      "message": "🚨 Coupe intercontinentale 2026 : l’heure et les chaînes TV du match du PSG annoncées\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/psg/coupe-intercontinentale-2026-lheure-et-les-chaines-tv-du-match-du-psg-annoncees-28-11-2026-IU2UNNZAMND5LIFWX76M3A7CA4.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_psg_coupe-intercontinentale-2026-.png",
+      "date": "2026-12-01T01:57:17.109810+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/le-red-star-se-sort-du-piege-a-tremblay-versailles-passe-les-resultats-des-clubs-franciliens-au-8e-tour-de-la-coupe-de-france-28-11-2026-KFCRDLBQUVGXNGHQHNVSL7JKIU.php",
+      "type": "news",
+      "title": "Le Red Star se sort du piège à Tremblay, Versailles passe… Les résultats des clubs franciliens au 8e tour de la Coupe de France",
+      "message": "🚨 Le Red Star se sort du piège à Tremblay, Versailles passe… Les résultats des clubs franciliens au 8e tour de la Coupe de France\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/le-red-star-se-sort-du-piege-a-tremblay-versailles-passe-les-resultats-des-clubs-franciliens-au-8e-tour-de-la-coupe-de-france-28-11-2026-KFCRDLBQUVGXNGHQHNVSL7JKIU.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_le-red-star-se-sort-du-piege-a-tr.png",
+      "date": "2026-12-01T01:57:22.002474+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/la-moto-du-champion-du-monde-marc-marquez-prend-feu-sur-la-ligne-de-depart-du-sprint-du-grand-prix-de-valence-de-motogp-28-11-2026-EC7467QU7BCMBCD7NGZFMTZR4I.php",
+      "type": "news",
+      "title": "La moto du champion du monde Marc Marquez prend feu sur la ligne de départ du sprint du Grand Prix de Valence de MotoGP",
+      "message": "🚨 La moto du champion du monde Marc Marquez prend feu sur la ligne de départ du sprint du Grand Prix de Valence de MotoGP\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/la-moto-du-champion-du-monde-marc-marquez-prend-feu-sur-la-ligne-de-depart-du-sprint-du-grand-prix-de-valence-de-motogp-28-11-2026-EC7467QU7BCMBCD7NGZFMTZR4I.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_la-moto-du-champion-du-monde-marc-marquez-.png",
+      "date": "2026-12-01T01:57:26.040800+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/moins-de-sept-joueurs-sur-le-terrain-un-match-de-football-interrompu-en-irak-a-cause-de-salaires-impayes-28-11-2026-BWAGP3I6NVFKJGHIY2PYL46C6A.php",
+      "type": "news",
+      "title": "Moins de sept joueurs sur le terrain : un match de football interrompu en Irak à cause de salaires impayés",
+      "message": "🚨 Moins de sept joueurs sur le terrain : un match de football interrompu en Irak à cause de salaires impayés\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/moins-de-sept-joueurs-sur-le-terrain-un-match-de-football-interrompu-en-irak-a-cause-de-salaires-impayes-28-11-2026-BWAGP3I6NVFKJGHIY2PYL46C6A.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_moins-de-sept-joueurs-sur-le-terr.png",
+      "date": "2026-12-01T01:57:30.649871+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/luis-enrique-seul-entraineur-de-la-saison-passee-encore-en-poste-comprendre-la-valse-des-coach-en-ligue-1-en-quatre-infographies-28-11-2026-QF2QVE2CCFFQ7OTQ4O6BTQRMDM.php",
+      "type": "news",
+      "title": "Luis Enrique seul entraîneur de la saison passée encore en poste : comprendre la valse des coach en Ligue 1 en quatre infographies",
+      "message": "🚨 Luis Enrique seul entraîneur de la saison passée encore en poste : comprendre la valse des coach en Ligue 1 en quatre infographies\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/ligue-1/luis-enrique-seul-entraineur-de-la-saison-passee-encore-en-poste-comprendre-la-valse-des-coach-en-ligue-1-en-quatre-infographies-28-11-2026-QF2QVE2CCFFQ7OTQ4O6BTQRMDM.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_luis-enrique-seul-entrain.png",
+      "date": "2026-12-01T01:57:35.514363+00:00"
     }
   ],
   "feed_health": {
