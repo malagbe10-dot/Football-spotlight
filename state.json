@@ -371,57 +371,15 @@
     "news-https://www.leparisien.fr/sports/ski/ski-a-quel-heure-et-sur-quelle-chaine-tv-voir-cyprien-sarrazin-lors-du-super-g-de-copper-moutain-28-11-2026-CV3IFWCLDBFGVHWMC4PGP4MUUU.php",
     "news-https://www.leparisien.fr/sports/tennis/coupe-davis-une-nouvelle-finale-pour-carlos-alcaraz-et-un-beau-defi-pour-lespagne-en-finale-28-11-2026-PFOL6OAHZ5AAZCLBRTGHLTCTEM.php",
     "news-https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-on-peut-etre-fier-de-ce-systeme-francais-pourquoi-un-tel-reservoir-de-joueurs-chez-les-bleus-28-11-2026-FJ46KWCRIFEC7PDY7RUTSTT4NE.php",
-    "news-https://www.leparisien.fr/sports/football/palmeiras-estudiantes-a-quelle-heure-sur-quelle-chaine-tv-voir-la-finale-de-copa-libertadores-avec-un-potentiel-adversaire-du-psg-28-11-2026-ROIBJPP2XNHL7HNB44ZMKOPMAQ.php"
+    "news-https://www.leparisien.fr/sports/football/palmeiras-estudiantes-a-quelle-heure-sur-quelle-chaine-tv-voir-la-finale-de-copa-libertadores-avec-un-potentiel-adversaire-du-psg-28-11-2026-ROIBJPP2XNHL7HNB44ZMKOPMAQ.php",
+    "news-https://www.leparisien.fr/sports/football/tirage-de-cheveux-expulsion-et-sortie-en-larmes-joshua-kimmich-et-le-bayern-munich-encore-a-la-peine-28-11-2026-25BYA5BXO5H4BAR6BNPQIM62PI.php",
+    "news-https://www.leparisien.fr/sports/football/football-jamel-sandjak-president-de-la-ligue-de-paris-ile-de-france-suspendu-cinq-mois-par-la-federation-28-11-2026-F7UN53AHHZGVVCULHBKQTTZGVE.php",
+    "news-https://www.leparisien.fr/sports/football/manchester-united-brentford-0-4-les-chiffres-historiques-apres-le-nouveau-naufrage-des-red-devils-28-11-2026-R6ZCIJ6B45ANRCV3UBFTJBRAWM.php",
+    "news-https://www.leparisien.fr/sports/football/ligue-1/ligue-1-qui-est-abdallah-sima-lattaquant-senegalais-de-lens-auteur-dun-quintuple-historique-a-angers-28-11-2026-X7IASPX475EZRHZTTNPI2ESQJY.php",
+    "news-https://www.leparisien.fr/sports/football/ligue-1/direct-psg-lorient-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live-28-11-2026-2FSJ6CLJPFHDZFJNLQTJ5DA7BQ.php",
+    "news-https://www.leparisien.fr/sports/football/ligue-1/psg-lorient-la-composition-officielle-des-parisiens-avec-marquinhos-dembele-et-godts-titulaires-28-11-2026-BV35ARBHCBABFA3GQNUYOPPZTQ.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-565870-2-2",
-      "type": "event",
-      "title": "Stuttgart 2 - 2 Frankfurt",
-      "message": "⚽ BUUUT ! Frankfurt marque.\n\n📊 Stuttgart 2 - 2 Frankfurt\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565870-2-2.png",
-      "date": "2026-11-28T18:59:31.175114+00:00"
-    },
-    {
-      "id": "fdgoal-559620-1-0",
-      "type": "event",
-      "title": "Nice 1 - 0 Troyes",
-      "message": "⚽ BUUUT ! Nice marque.\n\n📊 Nice 1 - 0 Troyes\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559620-1-0.png",
-      "date": "2026-11-28T20:00:38.270644+00:00"
-    },
-    {
-      "id": "fdgoal-559613-0-1",
-      "type": "event",
-      "title": "Le Havre 0 - 1 Strasbourg",
-      "message": "⚽ BUUUT ! Strasbourg marque.\n\n📊 Le Havre 0 - 1 Strasbourg\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559613-0-1.png",
-      "date": "2026-11-28T20:03:03.335532+00:00"
-    },
-    {
-      "id": "fdgoal-559620-1-1",
-      "type": "event",
-      "title": "Nice 1 - 1 Troyes",
-      "message": "⚽ BUUUT ! Troyes marque.\n\n📊 Nice 1 - 1 Troyes\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559620-1-1.png",
-      "date": "2026-11-28T20:15:19.810513+00:00"
-    },
-    {
-      "id": "fdgoal-558518-1-0",
-      "type": "event",
-      "title": "Inter 1 - 0 Genoa",
-      "message": "⚽ BUUUT ! Inter marque.\n\n📊 Inter 1 - 0 Genoa\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558518-1-0.png",
-      "date": "2026-11-28T20:22:55.937729+00:00"
-    },
-    {
-      "id": "fdgoal-559614-1-0",
-      "type": "event",
-      "title": "PSG 1 - 0 Lorient",
-      "message": "⚽ BUUUT ! PSG marque.\n\n📊 PSG 1 - 0 Lorient\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559614-1-0.png",
-      "date": "2026-11-28T20:24:10.525179+00:00"
-    },
     {
       "id": "fdgoal-559620-2-1",
       "type": "event",
@@ -2023,6 +1981,60 @@
       "link": "https://www.leparisien.fr/sports/football/palmeiras-estudiantes-a-quelle-heure-sur-quelle-chaine-tv-voir-la-finale-de-copa-libertadores-avec-un-potentiel-adversaire-du-psg-28-11-2026-ROIBJPP2XNHL7HNB44ZMKOPMAQ.php",
       "image": "cards/news-https___www_leparisien_fr_sports_football_palmeiras-estudiantes-a-quelle-he.png",
       "date": "2026-12-01T02:27:32.301752+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/tirage-de-cheveux-expulsion-et-sortie-en-larmes-joshua-kimmich-et-le-bayern-munich-encore-a-la-peine-28-11-2026-25BYA5BXO5H4BAR6BNPQIM62PI.php",
+      "type": "news",
+      "title": "Tirage de cheveux, expulsion et sortie en larmes… Joshua Kimmich et le Bayern Munich encore à la peine",
+      "message": "🚨 Tirage de cheveux, expulsion et sortie en larmes… Joshua Kimmich et le Bayern Munich encore à la peine\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/tirage-de-cheveux-expulsion-et-sortie-en-larmes-joshua-kimmich-et-le-bayern-munich-encore-a-la-peine-28-11-2026-25BYA5BXO5H4BAR6BNPQIM62PI.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_tirage-de-cheveux-expulsion-et-so.png",
+      "date": "2026-12-01T02:57:21.858469+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/football-jamel-sandjak-president-de-la-ligue-de-paris-ile-de-france-suspendu-cinq-mois-par-la-federation-28-11-2026-F7UN53AHHZGVVCULHBKQTTZGVE.php",
+      "type": "news",
+      "title": "Football : Jamel Sandjak, président de la Ligue de Paris-Île-de-France, suspendu cinq mois par la Fédération",
+      "message": "🚨 Football : Jamel Sandjak, président de la Ligue de Paris-Île-de-France, suspendu cinq mois par la Fédération\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/football-jamel-sandjak-president-de-la-ligue-de-paris-ile-de-france-suspendu-cinq-mois-par-la-federation-28-11-2026-F7UN53AHHZGVVCULHBKQTTZGVE.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_football-jamel-sandjak-president-.png",
+      "date": "2026-12-01T02:57:25.675816+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/manchester-united-brentford-0-4-les-chiffres-historiques-apres-le-nouveau-naufrage-des-red-devils-28-11-2026-R6ZCIJ6B45ANRCV3UBFTJBRAWM.php",
+      "type": "news",
+      "title": "Manchester United - Brentford (0-4) : les chiffres historiques après le nouveau naufrage des Red Devils",
+      "message": "🚨 Manchester United - Brentford (0-4) : les chiffres historiques après le nouveau naufrage des Red Devils\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/manchester-united-brentford-0-4-les-chiffres-historiques-apres-le-nouveau-naufrage-des-red-devils-28-11-2026-R6ZCIJ6B45ANRCV3UBFTJBRAWM.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_manchester-united-brentford-0-4-l.png",
+      "date": "2026-12-01T02:57:29.424656+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/ligue-1-qui-est-abdallah-sima-lattaquant-senegalais-de-lens-auteur-dun-quintuple-historique-a-angers-28-11-2026-X7IASPX475EZRHZTTNPI2ESQJY.php",
+      "type": "news",
+      "title": "Ligue 1 : qui est Abdallah Sima, l’attaquant sénégalais de Lens auteur d’un quintuplé historique à Angers ?",
+      "message": "🚨 Ligue 1 : qui est Abdallah Sima, l’attaquant sénégalais de Lens auteur d’un quintuplé historique à Angers ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/ligue-1/ligue-1-qui-est-abdallah-sima-lattaquant-senegalais-de-lens-auteur-dun-quintuple-historique-a-angers-28-11-2026-X7IASPX475EZRHZTTNPI2ESQJY.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_ligue-1-qui-est-abdallah-.png",
+      "date": "2026-12-01T02:57:32.972333+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/direct-psg-lorient-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live-28-11-2026-2FSJ6CLJPFHDZFJNLQTJ5DA7BQ.php",
+      "type": "news",
+      "title": "PSG-Lorient (2-0) : revivez la 9e victoire d'affilée des Parisiens, qui caracolent en tête de la Ligue 1",
+      "message": "🚨 PSG-Lorient (2-0) : revivez la 9e victoire d'affilée des Parisiens, qui caracolent en tête de la Ligue 1\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/ligue-1/direct-psg-lorient-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live-28-11-2026-2FSJ6CLJPFHDZFJNLQTJ5DA7BQ.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_direct-psg-lorient-suivez.png",
+      "date": "2026-12-01T02:57:36.589646+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/psg-lorient-la-composition-officielle-des-parisiens-avec-marquinhos-dembele-et-godts-titulaires-28-11-2026-BV35ARBHCBABFA3GQNUYOPPZTQ.php",
+      "type": "news",
+      "title": "PSG-Lorient : la composition officielle des Parisiens avec Marquinhos, Dembélé et Godts titulaires",
+      "message": "🚨 PSG-Lorient : la composition officielle des Parisiens avec Marquinhos, Dembélé et Godts titulaires\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/ligue-1/psg-lorient-la-composition-officielle-des-parisiens-avec-marquinhos-dembele-et-godts-titulaires-28-11-2026-BV35ARBHCBABFA3GQNUYOPPZTQ.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_psg-lorient-la-compositio.png",
+      "date": "2026-12-01T02:57:40.216132+00:00"
     }
   ],
   "feed_health": {
