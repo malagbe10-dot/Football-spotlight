@@ -435,33 +435,12 @@
     "fdgoal-560669-2-0",
     "fdgoal-560666-0-1",
     "fdgoal-560664-1-1",
-    "fdgoal-560665-0-1"
+    "fdgoal-560665-0-1",
+    "fdgoal-560667-0-1",
+    "fdgoal-560670-1-0",
+    "fdgoal-564857-1-0"
   ],
   "history": [
-    {
-      "id": "fdgoal-559619-0-1",
-      "type": "event",
-      "title": "Auxerre 0 - 1 Marseille",
-      "message": "⚽ BUUUT ! Marseille marque.\n\n📊 Auxerre 0 - 1 Marseille\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559619-0-1.png",
-      "date": "2026-11-29T14:13:38.220316+00:00"
-    },
-    {
-      "id": "fdgoal-560659-0-1",
-      "type": "event",
-      "title": "Brighton Hove 0 - 1 Newcastle",
-      "message": "⚽ BUUUT ! Newcastle marque.\n\n📊 Brighton Hove 0 - 1 Newcastle\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560659-0-1.png",
-      "date": "2026-11-29T14:18:26.685456+00:00"
-    },
-    {
-      "id": "fdgoal-564761-0-1",
-      "type": "event",
-      "title": "Valencia 0 - 1 Osasuna",
-      "message": "⚽ BUUUT ! Osasuna marque.\n\n📊 Valencia 0 - 1 Osasuna\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564761-0-1.png",
-      "date": "2026-11-29T14:28:11.589031+00:00"
-    },
     {
       "id": "fdgoal-560657-0-1",
       "type": "event",
@@ -2117,6 +2096,30 @@
       "message": "⚽ BUUUT ! Crystal Palace marque.\n\n📊 Chelsea 0 - 1 Crystal Palace\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560665-0-1.png",
       "date": "2026-12-02T20:42:51.797871+00:00"
+    },
+    {
+      "id": "fdgoal-560667-0-1",
+      "type": "event",
+      "title": "Brentford 0 - 1 Arsenal",
+      "message": "⚽ BUUUT ! Arsenal marque.\n\n📊 Brentford 0 - 1 Arsenal\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560667-0-1.png",
+      "date": "2026-12-02T20:50:05.767988+00:00"
+    },
+    {
+      "id": "fdgoal-560670-1-0",
+      "type": "event",
+      "title": "Newcastle 1 - 0 Man United",
+      "message": "⚽ BUUUT ! Newcastle marque.\n\n📊 Newcastle 1 - 0 Man United\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560670-1-0.png",
+      "date": "2026-12-02T20:52:42.035951+00:00"
+    },
+    {
+      "id": "fdgoal-564857-1-0",
+      "type": "event",
+      "title": "Barça 1 - 0 Atleti",
+      "message": "⚽ BUUUT ! Barça marque.\n\n📊 Barça 1 - 0 Atleti\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564857-1-0.png",
+      "date": "2026-12-02T21:06:30.773934+00:00"
     }
   ],
   "feed_health": {
@@ -2498,14 +2501,14 @@
     ],
     "560667": [
       0,
-      0
+      1
     ],
     "560670": [
-      0,
+      1,
       0
     ],
     "564857": [
-      0,
+      1,
       0
     ]
   },
@@ -3645,8 +3648,23 @@
       "h": "Chelsea",
       "a": "Crystal Palace",
       "n": 1
+    },
+    {
+      "h": "Brentford",
+      "a": "Arsenal",
+      "n": 1
+    },
+    {
+      "h": "Newcastle",
+      "a": "Man United",
+      "n": 1
+    },
+    {
+      "h": "Barça",
+      "a": "Atleti",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-12-02T20:52:46.052887+00:00",
+  "apif_urgent": "2026-12-02T21:16:24.957733+00:00",
   "_cap_logged": "2026-12-02"
 }
