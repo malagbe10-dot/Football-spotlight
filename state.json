@@ -423,17 +423,10 @@
     "news-https://www.leparisien.fr/sports/rugby/xv-de-france/hakuna-matata-match-de-fou-et-selfies-de-dupont-dans-les-coulisses-du-sacre-du-xv-de-france-contre-les-springboks-30-11-2026-OYLN3DH2Y5D7RNZSARUK7FZ6UA.php",
     "news-https://www.leparisien.fr/sports/football/ligue-1/un-vol-le-directeur-sportif-de-lolympique-lyonnais-sen-prend-a-larbitrage-apres-la-defaite-contre-monaco-30-11-2026-FW4GLJ2BFVHHRGWKQ2RGYKKRDQ.php",
     "news-https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-40-34-la-video-de-la-belle-explosion-de-joie-disabelle-ithurburu-apres-lessai-de-la-victoire-tricolore-30-11-2026-QPXQS5TYORBKZJ6GOOWWYGBONI.php",
-    "news-https://www.leparisien.fr/sports/natation/moins-de-pression-plus-de-vitesse-et-de-plaisir-a-quoi-ca-sert-les-mondiaux-de-natation-en-petit-bassin-30-11-2026-ILISSY6AFJGO3BYXMPYXHU6KWI.php"
+    "news-https://www.leparisien.fr/sports/natation/moins-de-pression-plus-de-vitesse-et-de-plaisir-a-quoi-ca-sert-les-mondiaux-de-natation-en-petit-bassin-30-11-2026-ILISSY6AFJGO3BYXMPYXHU6KWI.php",
+    "fdgoal-564855-0-1"
   ],
   "history": [
-    {
-      "id": "result-561975",
-      "type": "score",
-      "title": "West Brom 1 - 0 Bristol City",
-      "message": "⏱️ TERMINÉ\n\n⚽ WEST BROM 1 - 0 BRISTOL CITY\n\n✅ Victoire de West Brom\n🏆 Championship · Journée 18\n\n#Football #Championship",
-      "image": "cards/result-561975.png",
-      "date": "2026-11-29T02:52:51.954999+00:00"
-    },
     {
       "id": "result-560652",
       "type": "score",
@@ -2109,6 +2102,14 @@
       "link": "https://www.leparisien.fr/sports/natation/moins-de-pression-plus-de-vitesse-et-de-plaisir-a-quoi-ca-sert-les-mondiaux-de-natation-en-petit-bassin-30-11-2026-ILISSY6AFJGO3BYXMPYXHU6KWI.php",
       "image": "cards/news-https___www_leparisien_fr_sports_natation_moins-de-pression-plus-de-vitesse.png",
       "date": "2026-12-02T03:19:26.300436+00:00"
+    },
+    {
+      "id": "fdgoal-564855-0-1",
+      "type": "event",
+      "title": "Real Sociedad 0 - 1 Real Madrid",
+      "message": "⚽ BUUUT ! Real Madrid marque.\n\n📊 Real Sociedad 0 - 1 Real Madrid\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564855-0-1.png",
+      "date": "2026-12-02T19:16:35.040929+00:00"
     }
   ],
   "feed_health": {
@@ -2462,13 +2463,13 @@
     ],
     "564855": [
       0,
-      0
+      1
     ]
   },
   "live_calls": {
     "date": "2026-12-02",
-    "n": 29,
-    "last": "2026-12-02T18:51:50.429222+00:00"
+    "n": 31,
+    "last": "2026-12-02T19:16:27.485388+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3541,8 +3542,13 @@
       "h": "Coventry City",
       "a": "Ipswich Town",
       "n": 2
+    },
+    {
+      "h": "Real Sociedad",
+      "a": "Real Madrid",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-12-01T22:04:03.950986+00:00",
+  "apif_urgent": "2026-12-02T19:26:27.485341+00:00",
   "_cap_logged": "2026-11-29"
 }
