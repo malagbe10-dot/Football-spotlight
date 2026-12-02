@@ -443,25 +443,11 @@
     "fdgoal-560665-2-1",
     "fdgoal-560663-2-1",
     "fdgoal-560666-1-1",
-    "fdgoal-564857-2-0"
+    "fdgoal-564857-2-0",
+    "fdgoal-560666-2-1",
+    "fdgoal-560670-2-0"
   ],
   "history": [
-    {
-      "id": "fdgoal-560661-0-1",
-      "type": "event",
-      "title": "Crystal Palace 0 - 1 Hull City",
-      "message": "⚽ BUUUT ! Hull City marque.\n\n📊 Crystal Palace 0 - 1 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560661-0-1.png",
-      "date": "2026-11-29T14:50:17.687075+00:00"
-    },
-    {
-      "id": "fdgoal-564761-1-2",
-      "type": "event",
-      "title": "Valencia 1 - 2 Osasuna",
-      "message": "⚽ BUUUT ! Osasuna marque.\n\n📊 Valencia 1 - 2 Osasuna\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564761-1-2.png",
-      "date": "2026-11-29T14:51:29.176958+00:00"
-    },
     {
       "id": "fdgoal-559619-0-2",
       "type": "event",
@@ -2125,6 +2111,22 @@
       "message": "⚽ BUUUT ! Barça marque.\n\n📊 Barça 2 - 0 Atleti\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
       "image": "cards/fdgoal-564857-2-0.png",
       "date": "2026-12-02T21:48:00.589788+00:00"
+    },
+    {
+      "id": "fdgoal-560666-2-1",
+      "type": "event",
+      "title": "Aston Villa 2 - 1 Everton",
+      "message": "⚽ BUUUT ! Aston Villa marque.\n\n📊 Aston Villa 2 - 1 Everton\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560666-2-1.png",
+      "date": "2026-12-02T21:56:39.259858+00:00"
+    },
+    {
+      "id": "fdgoal-560670-2-0",
+      "type": "event",
+      "title": "Newcastle 2 - 0 Man United",
+      "message": "⚽ BUUUT ! Newcastle marque.\n\n📊 Newcastle 2 - 0 Man United\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560670-2-0.png",
+      "date": "2026-12-02T22:03:05.599292+00:00"
     }
   ],
   "feed_health": {
@@ -2501,7 +2503,7 @@
       0
     ],
     "560666": [
-      1,
+      2,
       1
     ],
     "560667": [
@@ -2509,7 +2511,7 @@
       1
     ],
     "560670": [
-      1,
+      2,
       0
     ],
     "564857": [
@@ -3693,8 +3695,18 @@
       "h": "Barça",
       "a": "Atleti",
       "n": 2
+    },
+    {
+      "h": "Aston Villa",
+      "a": "Everton",
+      "n": 3
+    },
+    {
+      "h": "Newcastle",
+      "a": "Man United",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-12-02T21:57:55.454078+00:00",
+  "apif_urgent": "2026-12-02T22:12:59.709008+00:00",
   "_cap_logged": "2026-12-02"
 }
