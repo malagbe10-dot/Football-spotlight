@@ -447,17 +447,10 @@
     "fdgoal-560666-2-1",
     "fdgoal-560670-2-0",
     "fdgoal-560670-2-1",
-    "fdgoal-560667-1-1"
+    "fdgoal-560667-1-1",
+    "fdgoal-564857-2-1"
   ],
   "history": [
-    {
-      "id": "fdgoal-560661-0-2",
-      "type": "event",
-      "title": "Crystal Palace 0 - 2 Hull City",
-      "message": "⚽ BUUUT ! Hull City marque.\n\n📊 Crystal Palace 0 - 2 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560661-0-2.png",
-      "date": "2026-11-29T15:19:44.240002+00:00"
-    },
     {
       "id": "fdgoal-560657-1-2",
       "type": "event",
@@ -2129,6 +2122,14 @@
       "message": "⚽ BUUUT ! Brentford marque.\n\n📊 Brentford 1 - 1 Arsenal\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560667-1-1.png",
       "date": "2026-12-02T22:08:09.439424+00:00"
+    },
+    {
+      "id": "fdgoal-564857-2-1",
+      "type": "event",
+      "title": "Barça 2 - 1 Atleti",
+      "message": "⚽ BUUUT ! Atleti marque.\n\n📊 Barça 2 - 1 Atleti\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564857-2-1.png",
+      "date": "2026-12-02T22:25:34.382500+00:00"
     }
   ],
   "feed_health": {
@@ -2518,7 +2519,7 @@
     ],
     "564857": [
       2,
-      0
+      1
     ]
   },
   "live_calls": {
@@ -3717,8 +3718,13 @@
       "h": "Brentford",
       "a": "Arsenal",
       "n": 2
+    },
+    {
+      "h": "Barça",
+      "a": "Atleti",
+      "n": 3
     }
   ],
-  "apif_urgent": "2026-12-02T22:18:04.500975+00:00",
+  "apif_urgent": "2026-12-02T22:35:28.327896+00:00",
   "_cap_logged": "2026-12-02"
 }
