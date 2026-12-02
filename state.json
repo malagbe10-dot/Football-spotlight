@@ -383,57 +383,15 @@
     "news-https://www.leparisien.fr/sports/football/cest-ca-le-jeu-dont-tout-le-monde-parle-jules-kounde-sattaque-frontalement-au-phenomene-gta-6-28-11-2026-4DCPPK7OUFHODBNO7Y33LWKHJ4.php",
     "news-https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-2-2-le-club-parisien-continue-denqueter-apres-les-accusations-de-racisme-visant-les-supporters-romains-28-11-2026-YADAGDF3VVDMJF2LTIW7BPP7OI.php",
     "fdgoal-560668-1-0",
-    "fdgoal-560668-2-0"
+    "fdgoal-560668-2-0",
+    "fixtures-2026-12-02",
+    "result-560668",
+    "news-https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-on-est-la-ou-on-souhaitait-etre-les-bleus-en-quete-dun-sacre-international-29-11-2026-EXQDSDMZPRC5HI3H2IPYZOJAJU.php",
+    "news-https://www.leparisien.fr/sports/football/psg/je-vis-des-moments-particuliers-luis-campos-annonce-etre-victime-dun-important-probleme-de-sante-29-11-2026-7K7XK4ADIZBRPHX5E24IVZQYD4.php",
+    "news-https://www.leparisien.fr/sports/rugby/roi-de-la-provoc-et-genie-tactique-qui-est-rassie-erasmus-lintrigant-coach-de-lafrique-du-sud-suspendu-contre-la-france-29-11-2026-IVIKNATMPNFZHK6FPTAOPQQABY.php",
+    "news-https://www.leparisien.fr/sports/football/psg/ce-nest-pas-normal-face-a-lorient-warren-zaire-emery-a-pulverise-un-incroyable-record-de-precocite-datant-de-38-ans-29-11-2026-73DPVD6VOBFXTE6JMOONDA2B2Q.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-559617-1-1",
-      "type": "event",
-      "title": "Le Mans 1 - 1 Lille",
-      "message": "⚽ BUUUT ! Lille marque.\n\n📊 Le Mans 1 - 1 Lille\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559617-1-1.png",
-      "date": "2026-11-28T21:10:39.640948+00:00"
-    },
-    {
-      "id": "fdgoal-559620-3-1",
-      "type": "event",
-      "title": "Nice 3 - 1 Troyes",
-      "message": "⚽ BUUUT ! Nice marque.\n\n📊 Nice 3 - 1 Troyes\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559620-3-1.png",
-      "date": "2026-11-28T21:14:18.948438+00:00"
-    },
-    {
-      "id": "fdgoal-559614-2-0",
-      "type": "event",
-      "title": "PSG 2 - 0 Lorient",
-      "message": "⚽ BUUUT ! PSG marque.\n\n📊 PSG 2 - 0 Lorient\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559614-2-0.png",
-      "date": "2026-11-28T21:16:43.251798+00:00"
-    },
-    {
-      "id": "fdgoal-559613-0-2",
-      "type": "event",
-      "title": "Le Havre 0 - 2 Strasbourg",
-      "message": "⚽ BUUUT ! Strasbourg marque.\n\n📊 Le Havre 0 - 2 Strasbourg\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559613-0-2.png",
-      "date": "2026-11-28T21:16:48.423926+00:00"
-    },
-    {
-      "id": "fdgoal-559620-4-1",
-      "type": "event",
-      "title": "Nice 4 - 1 Troyes",
-      "message": "⚽ BUUUT ! Nice marque.\n\n📊 Nice 4 - 1 Troyes\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559620-4-1.png",
-      "date": "2026-11-28T21:18:01.530369+00:00"
-    },
-    {
-      "id": "fdgoal-564762-0-2",
-      "type": "event",
-      "title": "Real Madrid 0 - 2 Alavés",
-      "message": "⚽ BUUUT ! Alavés marque.\n\n📊 Real Madrid 0 - 2 Alavés\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564762-0-2.png",
-      "date": "2026-11-28T21:25:52.637527+00:00"
-    },
     {
       "id": "fdgoal-564762-1-2",
       "type": "event",
@@ -2045,6 +2003,58 @@
       "message": "⚽ BUUUT ! Coventry City marque.\n\n📊 Coventry City 2 - 0 Ipswich Town\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560668-2-0.png",
       "date": "2026-12-01T21:54:08.751920+00:00"
+    },
+    {
+      "id": "fixtures-2026-12-02",
+      "type": "fixtures",
+      "title": "Matchs du mercredi 2 décembre 2026",
+      "message": "📅 MATCHS DU JOUR – mercredi 2 décembre 2026\n\n🕒 18:00 – Real Sociedad vs Real Madrid (Primera Division)\n🕒 19:30 – Liverpool vs Sunderland (Premier League)\n🕒 19:30 – Man City vs Leeds United (Premier League)\n🕒 19:30 – Chelsea vs Crystal Palace (Premier League)\n🕒 19:30 – Hull City vs Nottingham (Premier League)\n🕒 20:15 – Bournemouth vs Brighton Hove (Premier League)\n🕒 20:15 – Brentford vs Arsenal (Premier League)\n🕒 20:15 – Aston Villa vs Everton (Premier League)\n🕒 20:15 – Newcastle vs Man United (Premier League)\n🕒 20:30 – Barça vs Atleti (Primera Division)\n\n🔥 Bon match à tous !\n\n#Football",
+      "image": "cards/fixtures-2026-12-02.png",
+      "date": "2026-12-02T00:23:39.518967+00:00"
+    },
+    {
+      "id": "result-560668",
+      "type": "score",
+      "title": "Coventry City 2 - 0 Ipswich Town",
+      "message": "⏱️ TERMINÉ\n\n⚽ COVENTRY CITY 2 - 0 IPSWICH TOWN\n\n✅ Victoire de Coventry City\n🏆 Premier League · Journée 13\n\n#Football #PremierLeague",
+      "image": "cards/result-560668.png",
+      "date": "2026-12-02T00:23:43.471648+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-on-est-la-ou-on-souhaitait-etre-les-bleus-en-quete-dun-sacre-international-29-11-2026-EXQDSDMZPRC5HI3H2IPYZOJAJU.php",
+      "type": "news",
+      "title": "France-Afrique du Sud : « On est là où on souhaitait être », les Bleus en quête d’un sacre international",
+      "message": "🚨 France-Afrique du Sud : « On est là où on souhaitait être », les Bleus en quête d’un sacre international\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-on-est-la-ou-on-souhaitait-etre-les-bleus-en-quete-dun-sacre-international-29-11-2026-EXQDSDMZPRC5HI3H2IPYZOJAJU.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_france-afrique-du-sud-o.png",
+      "date": "2026-12-02T00:23:46.550381+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/psg/je-vis-des-moments-particuliers-luis-campos-annonce-etre-victime-dun-important-probleme-de-sante-29-11-2026-7K7XK4ADIZBRPHX5E24IVZQYD4.php",
+      "type": "news",
+      "title": "« Je vis des moments particuliers » : Luis Campos annonce être victime d’un important problème de santé",
+      "message": "🚨 « Je vis des moments particuliers » : Luis Campos annonce être victime d’un important problème de santé\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/psg/je-vis-des-moments-particuliers-luis-campos-annonce-etre-victime-dun-important-probleme-de-sante-29-11-2026-7K7XK4ADIZBRPHX5E24IVZQYD4.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_psg_je-vis-des-moments-particulie.png",
+      "date": "2026-12-02T00:23:50.535557+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/rugby/roi-de-la-provoc-et-genie-tactique-qui-est-rassie-erasmus-lintrigant-coach-de-lafrique-du-sud-suspendu-contre-la-france-29-11-2026-IVIKNATMPNFZHK6FPTAOPQQABY.php",
+      "type": "news",
+      "title": "Roi de la provoc et génie tactique : qui est Rassie Erasmus, l’intrigant coach de l’Afrique du Sud suspendu contre la France ?",
+      "message": "🚨 Roi de la provoc et génie tactique : qui est Rassie Erasmus, l’intrigant coach de l’Afrique du Sud suspendu contre la France ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/rugby/roi-de-la-provoc-et-genie-tactique-qui-est-rassie-erasmus-lintrigant-coach-de-lafrique-du-sud-suspendu-contre-la-france-29-11-2026-IVIKNATMPNFZHK6FPTAOPQQABY.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_rugby_roi-de-la-provoc-et-genie-tactique-q.png",
+      "date": "2026-12-02T00:23:53.487207+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/psg/ce-nest-pas-normal-face-a-lorient-warren-zaire-emery-a-pulverise-un-incroyable-record-de-precocite-datant-de-38-ans-29-11-2026-73DPVD6VOBFXTE6JMOONDA2B2Q.php",
+      "type": "news",
+      "title": "« Ce n’est pas normal » : face à Lorient, Warren Zaïre-Emery a pulvérisé un incroyable record de précocité datant de 38 ans",
+      "message": "🚨 « Ce n’est pas normal » : face à Lorient, Warren Zaïre-Emery a pulvérisé un incroyable record de précocité datant de 38 ans\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/psg/ce-nest-pas-normal-face-a-lorient-warren-zaire-emery-a-pulverise-un-incroyable-record-de-precocite-datant-de-38-ans-29-11-2026-73DPVD6VOBFXTE6JMOONDA2B2Q.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_psg_ce-nest-pas-normal-face-a-lor.png",
+      "date": "2026-12-02T00:23:56.509976+00:00"
     }
   ],
   "feed_health": {
@@ -3476,5 +3486,6 @@
     }
   ],
   "apif_urgent": "2026-12-01T22:04:03.950986+00:00",
-  "_cap_logged": "2026-11-29"
+  "_cap_logged": "2026-11-29",
+  "_out_logged": true
 }
