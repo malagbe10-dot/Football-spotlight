@@ -429,34 +429,12 @@
     "fdgoal-564855-0-3",
     "fdgoal-564855-0-4",
     "fdgoal-560663-1-0",
-    "fdgoal-560669-1-0"
+    "fdgoal-560669-1-0",
+    "fdgoal-560663-1-1",
+    "fdgoal-560664-0-1",
+    "fdgoal-560669-2-0"
   ],
   "history": [
-    {
-      "id": "result-567357",
-      "type": "score",
-      "title": "Moreirense 0 - 2 Santa Clara",
-      "message": "⏱️ TERMINÉ\n\n⚽ MOREIRENSE 0 - 2 SANTA CLARA\n\n✅ Victoire de Santa Clara\n🏆 Primeira Liga · Journée 12\n\n#Football #PrimeiraLiga",
-      "image": "cards/result-567357.png",
-      "date": "2026-11-29T03:02:17.793795+00:00"
-    },
-    {
-      "id": "result-558825",
-      "type": "score",
-      "title": "Excelsior 1 - 0 Telstar",
-      "message": "⏱️ TERMINÉ\n\n⚽ EXCELSIOR 1 - 0 TELSTAR\n\n✅ Victoire de Excelsior\n🏆 Eredivisie · Journée 14\n\n#Football #Eredivisie",
-      "image": "cards/result-558825.png",
-      "date": "2026-11-29T03:02:23.150805+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/affrontements-au-velodrome-jespere-que-plus-aucun-match-europeen-ne-sera-dispute-dans-ce-stade-reagit-un-dirigeant-du-levski-sofia-27-11-2026-QRDTGV2VV5BFHBKIFJYY2YBRDY.php",
-      "type": "news",
-      "title": "Affrontements au Vélodrome : « J’espère que plus aucun match européen ne sera disputé dans ce stade », réagit un dirigeant du Levski Sofia",
-      "message": "🚨 Affrontements au Vélodrome : « J’espère que plus aucun match européen ne sera disputé dans ce stade », réagit un dirigeant du Levski Sofia\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/affrontements-au-velodrome-jespere-que-plus-aucun-match-europeen-ne-sera-dispute-dans-ce-stade-reagit-un-dirigeant-du-levski-sofia-27-11-2026-QRDTGV2VV5BFHBKIFJYY2YBRDY.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_affrontements-au-velodrome-jesper.png",
-      "date": "2026-11-29T03:02:27.273732+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/a-jamais-dans-nos-pensees-apres-le-deces-de-deux-coequipieres-elles-se-lancent-dans-la-quete-dun-record-de-parachutisme-27-11-2026-5MF2CMZAFRE7TE3HXNFI2SPQLY.php",
       "type": "news",
@@ -2113,6 +2091,30 @@
       "message": "⚽ BUUUT ! Man City marque.\n\n📊 Man City 1 - 0 Leeds United\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560669-1-0.png",
       "date": "2026-12-02T20:05:25.936004+00:00"
+    },
+    {
+      "id": "fdgoal-560663-1-1",
+      "type": "event",
+      "title": "Liverpool 1 - 1 Sunderland",
+      "message": "⚽ BUUUT ! Sunderland marque.\n\n📊 Liverpool 1 - 1 Sunderland\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560663-1-1.png",
+      "date": "2026-12-02T20:10:17.498647+00:00"
+    },
+    {
+      "id": "fdgoal-560664-0-1",
+      "type": "event",
+      "title": "Hull City 0 - 1 Nottingham",
+      "message": "⚽ BUUUT ! Nottingham marque.\n\n📊 Hull City 0 - 1 Nottingham\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560664-0-1.png",
+      "date": "2026-12-02T20:18:29.406581+00:00"
+    },
+    {
+      "id": "fdgoal-560669-2-0",
+      "type": "event",
+      "title": "Man City 2 - 0 Leeds United",
+      "message": "⚽ BUUUT ! Man City marque.\n\n📊 Man City 2 - 0 Leeds United\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560669-2-0.png",
+      "date": "2026-12-02T20:18:34.782250+00:00"
     }
   ],
   "feed_health": {
@@ -2470,25 +2472,25 @@
     ],
     "560663": [
       1,
-      0
+      1
     ],
     "560665": [
       0,
       0
     ],
     "560669": [
-      1,
+      2,
       0
     ],
     "560664": [
       0,
-      0
+      1
     ]
   },
   "live_calls": {
     "date": "2026-12-02",
-    "n": 51,
-    "last": "2026-12-02T20:05:19.938230+00:00"
+    "n": 59,
+    "last": "2026-12-02T20:18:10.986481+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3591,8 +3593,23 @@
       "h": "Man City",
       "a": "Leeds United",
       "n": 1
+    },
+    {
+      "h": "Liverpool",
+      "a": "Sunderland",
+      "n": 2
+    },
+    {
+      "h": "Hull City",
+      "a": "Nottingham",
+      "n": 1
+    },
+    {
+      "h": "Man City",
+      "a": "Leeds United",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-12-02T20:15:19.938193+00:00",
+  "apif_urgent": "2026-12-02T20:28:24.064318+00:00",
   "_cap_logged": "2026-11-29"
 }
