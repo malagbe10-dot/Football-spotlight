@@ -433,25 +433,11 @@
     "fdgoal-560663-1-1",
     "fdgoal-560664-0-1",
     "fdgoal-560669-2-0",
-    "fdgoal-560666-0-1"
+    "fdgoal-560666-0-1",
+    "fdgoal-560664-1-1",
+    "fdgoal-560665-0-1"
   ],
   "history": [
-    {
-      "id": "fdgoal-560656-0-1",
-      "type": "event",
-      "title": "Everton 0 - 1 Liverpool",
-      "message": "⚽ BUUUT ! Liverpool marque.\n\n📊 Everton 0 - 1 Liverpool\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560656-0-1.png",
-      "date": "2026-11-29T12:13:38.430712+00:00"
-    },
-    {
-      "id": "fdgoal-560656-1-1",
-      "type": "event",
-      "title": "Everton 1 - 1 Liverpool",
-      "message": "⚽ BUUUT ! Everton marque.\n\n📊 Everton 1 - 1 Liverpool\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560656-1-1.png",
-      "date": "2026-11-29T12:33:01.491244+00:00"
-    },
     {
       "id": "fdgoal-559619-0-1",
       "type": "event",
@@ -2115,6 +2101,22 @@
       "message": "⚽ BUUUT ! Everton marque.\n\n📊 Aston Villa 0 - 1 Everton\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560666-0-1.png",
       "date": "2026-12-02T20:28:37.362283+00:00"
+    },
+    {
+      "id": "fdgoal-560664-1-1",
+      "type": "event",
+      "title": "Hull City 1 - 1 Nottingham",
+      "message": "⚽ BUUUT ! Hull City marque.\n\n📊 Hull City 1 - 1 Nottingham\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560664-1-1.png",
+      "date": "2026-12-02T20:31:15.090835+00:00"
+    },
+    {
+      "id": "fdgoal-560665-0-1",
+      "type": "event",
+      "title": "Chelsea 0 - 1 Crystal Palace",
+      "message": "⚽ BUUUT ! Crystal Palace marque.\n\n📊 Chelsea 0 - 1 Crystal Palace\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560665-0-1.png",
+      "date": "2026-12-02T20:42:51.797871+00:00"
     }
   ],
   "feed_health": {
@@ -2476,14 +2478,14 @@
     ],
     "560665": [
       0,
-      0
+      1
     ],
     "560669": [
       2,
       0
     ],
     "560664": [
-      0,
+      1,
       1
     ],
     "560671": [
@@ -2501,12 +2503,16 @@
     "560670": [
       0,
       0
+    ],
+    "564857": [
+      0,
+      0
     ]
   },
   "live_calls": {
     "date": "2026-12-02",
-    "n": 65,
-    "last": "2026-12-02T20:27:42.961956+00:00"
+    "n": 70,
+    "last": "2026-12-02T20:35:44.838485+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3629,8 +3635,18 @@
       "h": "Aston Villa",
       "a": "Everton",
       "n": 1
+    },
+    {
+      "h": "Hull City",
+      "a": "Nottingham",
+      "n": 2
+    },
+    {
+      "h": "Chelsea",
+      "a": "Crystal Palace",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-12-02T20:38:31.635965+00:00",
-  "_cap_logged": "2026-11-29"
+  "apif_urgent": "2026-12-02T20:52:46.052887+00:00",
+  "_cap_logged": "2026-12-02"
 }
