@@ -445,25 +445,11 @@
     "fdgoal-560666-1-1",
     "fdgoal-564857-2-0",
     "fdgoal-560666-2-1",
-    "fdgoal-560670-2-0"
+    "fdgoal-560670-2-0",
+    "fdgoal-560670-2-1",
+    "fdgoal-560667-1-1"
   ],
   "history": [
-    {
-      "id": "fdgoal-559619-0-2",
-      "type": "event",
-      "title": "Auxerre 0 - 2 Marseille",
-      "message": "⚽ BUUUT ! Marseille marque.\n\n📊 Auxerre 0 - 2 Marseille\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559619-0-2.png",
-      "date": "2026-11-29T14:58:40.933144+00:00"
-    },
-    {
-      "id": "fdgoal-565873-2-0",
-      "type": "event",
-      "title": "Freiburg 2 - 0 RB Leipzig",
-      "message": "⚽ BUUUT ! Freiburg marque.\n\n📊 Freiburg 2 - 0 RB Leipzig\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565873-2-0.png",
-      "date": "2026-11-29T15:18:30.858174+00:00"
-    },
     {
       "id": "fdgoal-560661-0-2",
       "type": "event",
@@ -2127,6 +2113,22 @@
       "message": "⚽ BUUUT ! Newcastle marque.\n\n📊 Newcastle 2 - 0 Man United\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560670-2-0.png",
       "date": "2026-12-02T22:03:05.599292+00:00"
+    },
+    {
+      "id": "fdgoal-560670-2-1",
+      "type": "event",
+      "title": "Newcastle 2 - 1 Man United",
+      "message": "⚽ BUUUT ! Man United marque.\n\n📊 Newcastle 2 - 1 Man United\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560670-2-1.png",
+      "date": "2026-12-02T22:06:56.325572+00:00"
+    },
+    {
+      "id": "fdgoal-560667-1-1",
+      "type": "event",
+      "title": "Brentford 1 - 1 Arsenal",
+      "message": "⚽ BUUUT ! Brentford marque.\n\n📊 Brentford 1 - 1 Arsenal\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560667-1-1.png",
+      "date": "2026-12-02T22:08:09.439424+00:00"
     }
   ],
   "feed_health": {
@@ -2507,12 +2509,12 @@
       1
     ],
     "560667": [
-      0,
+      1,
       1
     ],
     "560670": [
       2,
-      0
+      1
     ],
     "564857": [
       2,
@@ -3705,8 +3707,18 @@
       "h": "Newcastle",
       "a": "Man United",
       "n": 2
+    },
+    {
+      "h": "Newcastle",
+      "a": "Man United",
+      "n": 3
+    },
+    {
+      "h": "Brentford",
+      "a": "Arsenal",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-12-02T22:12:59.709008+00:00",
+  "apif_urgent": "2026-12-02T22:18:04.500975+00:00",
   "_cap_logged": "2026-12-02"
 }
