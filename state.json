@@ -472,57 +472,15 @@
     "news-https://www.leparisien.fr/sports/rugby/xv-de-france/xv-de-france-grave-blessure-confirmee-pour-louis-bielle-biarrey-qui-va-manquer-plusieurs-mois-de-competition-30-11-2026-EVL3Y76PTBFW7ITVLPEQQAH36I.php",
     "news-https://www.leparisien.fr/sports/football/affrontements-au-velodrome-avant-marseille-levski-le-parquet-bulgare-ouvre-une-enquete-pour-tentatives-de-meurtre-30-11-2026-DOK2YDZJM5HMHN2SJUGJUUYC5Q.php",
     "news-https://www.leparisien.fr/seine-maritime-76/hockey-sur-glace-a-rouen-le-club-des-dragons-a-un-monopoly-collector-a-ses-couleurs-30-11-2026-GEEH5QC46VFZRJ6KCTC377GB7E.php",
-    "news-https://www.leparisien.fr/sports/football/coupe-de-france-le-but-extraordinaire-de-plus-de-50m-du-club-reunionnais-de-la-tamponnaise-qui-se-qualifie-pour-les-32es-30-11-2026-YEVXZ5AEKZDFLAX75SBTCTGE7Q.php"
+    "news-https://www.leparisien.fr/sports/football/coupe-de-france-le-but-extraordinaire-de-plus-de-50m-du-club-reunionnais-de-la-tamponnaise-qui-se-qualifie-pour-les-32es-30-11-2026-YEVXZ5AEKZDFLAX75SBTCTGE7Q.php",
+    "result-555119",
+    "result-555117",
+    "result-555114",
+    "result-555118",
+    "news-https://www.leparisien.fr/sports/rugby/xv-de-france/rugby-et-amitie-je-le-connais-mon-toto-comment-bigflo-et-oli-ont-vecu-la-finale-du-xv-de-france-avant-de-monter-sur-scene-en-suisse-30-11-2026-IEJQZRB5LBHNXHTJJTYIPRKLY4.php",
+    "news-https://www.leparisien.fr/sports/rugby/coupe-du-monde/reperages-choix-des-hotels-et-materiel-a-embarquer-comment-le-xv-de-france-prepare-la-coupe-du-monde-2027-en-australie-30-11-2026-ZBJ6BAIOSJE3XOUDFYWOC2RXIY.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-558512-3-0",
-      "type": "event",
-      "title": "Roma 3 - 0 Monza",
-      "message": "⚽ BUUUT ! Roma marque.\n\n📊 Roma 3 - 0 Monza\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558512-3-0.png",
-      "date": "2026-11-29T17:42:51.594606+00:00"
-    },
-    {
-      "id": "fdgoal-560654-1-2",
-      "type": "event",
-      "title": "Arsenal 1 - 2 Man City",
-      "message": "⚽ BUUUT ! Man City marque.\n\n📊 Arsenal 1 - 2 Man City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560654-1-2.png",
-      "date": "2026-11-29T17:44:04.602321+00:00"
-    },
-    {
-      "id": "fdgoal-559618-3-0",
-      "type": "event",
-      "title": "Toulouse 3 - 0 Stade Rennais",
-      "message": "⚽ BUUUT ! Toulouse marque.\n\n📊 Toulouse 3 - 0 Stade Rennais\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559618-3-0.png",
-      "date": "2026-11-29T17:45:17.205206+00:00"
-    },
-    {
-      "id": "fdgoal-564758-1-1",
-      "type": "event",
-      "title": "Celta 1 - 1 Villarreal",
-      "message": "⚽ BUUUT ! Celta marque.\n\n📊 Celta 1 - 1 Villarreal\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564758-1-1.png",
-      "date": "2026-11-29T18:08:52.642804+00:00"
-    },
-    {
-      "id": "fdgoal-559618-3-1",
-      "type": "event",
-      "title": "Toulouse 3 - 1 Stade Rennais",
-      "message": "⚽ BUUUT ! Stade Rennais marque.\n\n📊 Toulouse 3 - 1 Stade Rennais\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559618-3-1.png",
-      "date": "2026-11-29T18:17:44.498850+00:00"
-    },
-    {
-      "id": "fdgoal-560654-2-2",
-      "type": "event",
-      "title": "Arsenal 2 - 2 Man City",
-      "message": "⚽ BUUUT ! Arsenal marque.\n\n📊 Arsenal 2 - 2 Man City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560654-2-2.png",
-      "date": "2026-11-29T18:19:09.228226+00:00"
-    },
     {
       "id": "fdgoal-559618-3-2",
       "type": "event",
@@ -2167,6 +2125,56 @@
       "link": "https://www.leparisien.fr/sports/football/coupe-de-france-le-but-extraordinaire-de-plus-de-50m-du-club-reunionnais-de-la-tamponnaise-qui-se-qualifie-pour-les-32es-30-11-2026-YEVXZ5AEKZDFLAX75SBTCTGE7Q.php",
       "image": "cards/news-https___www_leparisien_fr_sports_football_coupe-de-france-le-but-extraordin.png",
       "date": "2026-12-03T02:06:54.789625+00:00"
+    },
+    {
+      "id": "result-555119",
+      "type": "score",
+      "title": "Vasco da Gama 3 - 0 Vitória",
+      "message": "⏱️ TERMINÉ\n\n⚽ VASCO DA GAMA 3 - 0 VITÓRIA\n\n✅ Victoire de Vasco da Gama\n🏆 Campeonato Brasileiro Série A · Journée 38\n\n#Football #CampeonatoBrasileiroSérieA",
+      "image": "cards/result-555119.png",
+      "date": "2026-12-03T02:36:46.899816+00:00"
+    },
+    {
+      "id": "result-555117",
+      "type": "score",
+      "title": "Clube do Remo 0 - 3 Corinthians",
+      "message": "⏱️ TERMINÉ\n\n⚽ CLUBE DO REMO 0 - 3 CORINTHIANS\n\n✅ Victoire de Corinthians\n🏆 Campeonato Brasileiro Série A · Journée 38\n\n#Football #CampeonatoBrasileiroSérieA",
+      "image": "cards/result-555117.png",
+      "date": "2026-12-03T02:36:51.441997+00:00"
+    },
+    {
+      "id": "result-555114",
+      "type": "score",
+      "title": "Flamengo 0 - 0 Chapecoense",
+      "message": "⏱️ TERMINÉ\n\n⚽ FLAMENGO 0 - 0 CHAPECOENSE\n\n🤝 Match nul\n🏆 Campeonato Brasileiro Série A · Journée 38\n\n#Football #CampeonatoBrasileiroSérieA",
+      "image": "cards/result-555114.png",
+      "date": "2026-12-03T02:36:56.968291+00:00"
+    },
+    {
+      "id": "result-555118",
+      "type": "score",
+      "title": "Santos 4 - 0 Botafogo",
+      "message": "⏱️ TERMINÉ\n\n⚽ SANTOS 4 - 0 BOTAFOGO\n\n✅ Victoire de Santos\n🏆 Campeonato Brasileiro Série A · Journée 38\n\n#Football #CampeonatoBrasileiroSérieA",
+      "image": "cards/result-555118.png",
+      "date": "2026-12-03T02:37:01.013311+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/rugby-et-amitie-je-le-connais-mon-toto-comment-bigflo-et-oli-ont-vecu-la-finale-du-xv-de-france-avant-de-monter-sur-scene-en-suisse-30-11-2026-IEJQZRB5LBHNXHTJJTYIPRKLY4.php",
+      "type": "news",
+      "title": "Rugby et amitié : « Je le connais mon Toto ! », comment Bigflo et Oli ont vécu la finale du XV de France avant de monter sur scène en Suisse",
+      "message": "🚨 Rugby et amitié : « Je le connais mon Toto ! », comment Bigflo et Oli ont vécu la finale du XV de France avant de monter sur scène en Suisse\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/rugby-et-amitie-je-le-connais-mon-toto-comment-bigflo-et-oli-ont-vecu-la-finale-du-xv-de-france-avant-de-monter-sur-scene-en-suisse-30-11-2026-IEJQZRB5LBHNXHTJJTYIPRKLY4.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_rugby-et-amitie-je-le-c.png",
+      "date": "2026-12-03T02:37:04.405235+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/rugby/coupe-du-monde/reperages-choix-des-hotels-et-materiel-a-embarquer-comment-le-xv-de-france-prepare-la-coupe-du-monde-2027-en-australie-30-11-2026-ZBJ6BAIOSJE3XOUDFYWOC2RXIY.php",
+      "type": "news",
+      "title": "Repérages, choix des hôtels et matériel à embarquer : comment le XV de France prépare la Coupe du monde 2027 en Australie",
+      "message": "🚨 Repérages, choix des hôtels et matériel à embarquer : comment le XV de France prépare la Coupe du monde 2027 en Australie\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/rugby/coupe-du-monde/reperages-choix-des-hotels-et-materiel-a-embarquer-comment-le-xv-de-france-prepare-la-coupe-du-monde-2027-en-australie-30-11-2026-ZBJ6BAIOSJE3XOUDFYWOC2RXIY.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_rugby_coupe-du-monde_reperages-choix-des-h.png",
+      "date": "2026-12-03T02:37:07.842675+00:00"
     }
   ],
   "feed_health": {
@@ -2223,7 +2231,7 @@
     "https://www.telegraph.co.uk/football/rss.xml": {},
     "https://www.cbssports.com/rss/headlines/soccer/": {},
     "https://talksport.com/football/feed/": {
-      "fails": 1
+      "fails": 2
     },
     "https://www.90min.com/posts.rss": {},
     "https://www.sport.es/es/rss/futbol/rss.xml": {
