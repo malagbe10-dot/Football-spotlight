@@ -489,17 +489,10 @@
     "result-555112",
     "news-https://www.leparisien.fr/sports/football/psg/psg-opere-avec-succes-du-genou-droit-a-doha-desire-doue-va-debuter-sa-reeducation-30-11-2026-PE2V5QIFLVE3ZNGAXSRAXHB6QU.php",
     "news-https://www.leparisien.fr/sports/rugby/xv-de-france/on-est-tres-triste-pour-lui-louis-bielle-biarrey-une-premiere-blessure-grave-et-un-vrai-coup-darret-30-11-2026-NVR64HUOZREMRODXRZNQPGAUZU.php",
-    "fdgoal-560662-0-1"
+    "fdgoal-560662-0-1",
+    "fdgoal-560662-1-1"
   ],
   "history": [
-    {
-      "id": "fdgoal-558511-2-0",
-      "type": "event",
-      "title": "Como 1907 2 - 0 Juventus",
-      "message": "⚽ BUUUT ! Como 1907 marque.\n\n📊 Como 1907 2 - 0 Juventus\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558511-2-0.png",
-      "date": "2026-11-29T21:15:37.453529+00:00"
-    },
     {
       "id": "fdgoal-564764-1-2",
       "type": "event",
@@ -2190,6 +2183,14 @@
       "message": "⚽ BUUUT ! Fulham marque.\n\n📊 Tottenham 0 - 1 Fulham\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560662-0-1.png",
       "date": "2026-12-03T20:29:35.286251+00:00"
+    },
+    {
+      "id": "fdgoal-560662-1-1",
+      "type": "event",
+      "title": "Tottenham 1 - 1 Fulham",
+      "message": "⚽ BUUUT ! Tottenham marque.\n\n📊 Tottenham 1 - 1 Fulham\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560662-1-1.png",
+      "date": "2026-12-03T21:25:15.843185+00:00"
     }
   ],
   "feed_health": {
@@ -2582,14 +2583,14 @@
       1
     ],
     "560662": [
-      0,
+      1,
       1
     ]
   },
   "live_calls": {
     "date": "2026-12-03",
-    "n": 44,
-    "last": "2026-12-03T21:08:22.023797+00:00"
+    "n": 53,
+    "last": "2026-12-03T21:49:24.219799+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3792,8 +3793,13 @@
       "h": "Tottenham",
       "a": "Fulham",
       "n": 1
+    },
+    {
+      "h": "Tottenham",
+      "a": "Fulham",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-12-03T20:39:28.495947+00:00",
+  "apif_urgent": "2026-12-03T21:35:10.557873+00:00",
   "_cap_logged": "2026-12-02"
 }
