@@ -488,17 +488,10 @@
     "result-555116",
     "result-555112",
     "news-https://www.leparisien.fr/sports/football/psg/psg-opere-avec-succes-du-genou-droit-a-doha-desire-doue-va-debuter-sa-reeducation-30-11-2026-PE2V5QIFLVE3ZNGAXSRAXHB6QU.php",
-    "news-https://www.leparisien.fr/sports/rugby/xv-de-france/on-est-tres-triste-pour-lui-louis-bielle-biarrey-une-premiere-blessure-grave-et-un-vrai-coup-darret-30-11-2026-NVR64HUOZREMRODXRZNQPGAUZU.php"
+    "news-https://www.leparisien.fr/sports/rugby/xv-de-france/on-est-tres-triste-pour-lui-louis-bielle-biarrey-une-premiere-blessure-grave-et-un-vrai-coup-darret-30-11-2026-NVR64HUOZREMRODXRZNQPGAUZU.php",
+    "fdgoal-560662-0-1"
   ],
   "history": [
-    {
-      "id": "fdgoal-564764-0-2",
-      "type": "event",
-      "title": "Real Sociedad 0 - 2 Sevilla FC",
-      "message": "⚽ BUUUT ! Sevilla FC marque.\n\n📊 Real Sociedad 0 - 2 Sevilla FC\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564764-0-2.png",
-      "date": "2026-11-29T20:47:13.855369+00:00"
-    },
     {
       "id": "fdgoal-558511-2-0",
       "type": "event",
@@ -2189,6 +2182,14 @@
       "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/on-est-tres-triste-pour-lui-louis-bielle-biarrey-une-premiere-blessure-grave-et-un-vrai-coup-darret-30-11-2026-NVR64HUOZREMRODXRZNQPGAUZU.php",
       "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_on-est-tres-triste-pour.png",
       "date": "2026-12-03T03:37:09.817181+00:00"
+    },
+    {
+      "id": "fdgoal-560662-0-1",
+      "type": "event",
+      "title": "Tottenham 0 - 1 Fulham",
+      "message": "⚽ BUUUT ! Fulham marque.\n\n📊 Tottenham 0 - 1 Fulham\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560662-0-1.png",
+      "date": "2026-12-03T20:29:35.286251+00:00"
     }
   ],
   "feed_health": {
@@ -2582,13 +2583,13 @@
     ],
     "560662": [
       0,
-      0
+      1
     ]
   },
   "live_calls": {
     "date": "2026-12-03",
-    "n": 35,
-    "last": "2026-12-03T20:18:27.906610+00:00"
+    "n": 36,
+    "last": "2026-12-03T20:29:28.495976+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3786,8 +3787,13 @@
       "h": "Barça",
       "a": "Atleti",
       "n": 3
+    },
+    {
+      "h": "Tottenham",
+      "a": "Fulham",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-12-02T22:35:28.327896+00:00",
+  "apif_urgent": "2026-12-03T20:39:28.495947+00:00",
   "_cap_logged": "2026-12-02"
 }
