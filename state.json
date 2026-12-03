@@ -448,57 +448,15 @@
     "fdgoal-560670-2-0",
     "fdgoal-560670-2-1",
     "fdgoal-560667-1-1",
-    "fdgoal-564857-2-1"
+    "fdgoal-564857-2-1",
+    "fixtures-2026-12-03",
+    "result-564855",
+    "result-560664",
+    "result-560669",
+    "news-https://www.leparisien.fr/sports/natation/un-endroit-ou-je-peux-mamuser-leon-marchand-a-la-conquete-du-monde-en-petit-bassin-30-11-2026-SDVDSL4PRJCIJID4PQTBXTAP2U.php",
+    "news-https://www.leparisien.fr/sports/natation/leon-marchand-pour-une-premiere-une-delegation-tricolore-de-18-athletes-le-programme-des-francais-aux-mondiaux-de-natation-de-pekin-30-11-2026-S4FYTEVLTRGQBIEI5J7PIU4JZQ.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-560657-1-2",
-      "type": "event",
-      "title": "Fulham 1 - 2 Bournemouth",
-      "message": "⚽ BUUUT ! Bournemouth marque.\n\n📊 Fulham 1 - 2 Bournemouth\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560657-1-2.png",
-      "date": "2026-11-29T15:23:32.817118+00:00"
-    },
-    {
-      "id": "fdgoal-564766-0-1",
-      "type": "event",
-      "title": "Deportivo 0 - 1 Barça",
-      "message": "⚽ BUUUT ! Barça marque.\n\n📊 Deportivo 0 - 1 Barça\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564766-0-1.png",
-      "date": "2026-11-29T15:25:56.720473+00:00"
-    },
-    {
-      "id": "fdgoal-564766-1-1",
-      "type": "event",
-      "title": "Deportivo 1 - 1 Barça",
-      "message": "⚽ BUUUT ! Deportivo marque.\n\n📊 Deportivo 1 - 1 Barça\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564766-1-1.png",
-      "date": "2026-11-29T15:34:32.726935+00:00"
-    },
-    {
-      "id": "fdgoal-560660-0-2",
-      "type": "event",
-      "title": "Sunderland 0 - 2 Tottenham",
-      "message": "⚽ BUUUT ! Tottenham marque.\n\n📊 Sunderland 0 - 2 Tottenham\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560660-0-2.png",
-      "date": "2026-11-29T15:40:46.206824+00:00"
-    },
-    {
-      "id": "fdgoal-564766-1-2",
-      "type": "event",
-      "title": "Deportivo 1 - 2 Barça",
-      "message": "⚽ BUUUT ! Barça marque.\n\n📊 Deportivo 1 - 2 Barça\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564766-1-2.png",
-      "date": "2026-11-29T15:45:34.437542+00:00"
-    },
-    {
-      "id": "fdgoal-565873-2-1",
-      "type": "event",
-      "title": "Freiburg 2 - 1 RB Leipzig",
-      "message": "⚽ BUUUT ! RB Leipzig marque.\n\n📊 Freiburg 2 - 1 RB Leipzig\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565873-2-1.png",
-      "date": "2026-11-29T15:49:12.249075+00:00"
-    },
     {
       "id": "fdgoal-560661-0-3",
       "type": "event",
@@ -2130,6 +2088,56 @@
       "message": "⚽ BUUUT ! Atleti marque.\n\n📊 Barça 2 - 1 Atleti\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
       "image": "cards/fdgoal-564857-2-1.png",
       "date": "2026-12-02T22:25:34.382500+00:00"
+    },
+    {
+      "id": "fixtures-2026-12-03",
+      "type": "fixtures",
+      "title": "Matchs du jeudi 3 décembre 2026",
+      "message": "📅 MATCHS DU JOUR – jeudi 3 décembre 2026\n\n🕒 00:30 – Paranaense vs São Paulo (Campeonato Brasileiro Série A)\n🕒 00:30 – Palmeiras vs Coritiba (Campeonato Brasileiro Série A)\n🕒 00:30 – Bragantino vs Fluminense (Campeonato Brasileiro Série A)\n🕒 00:30 – Santos vs Botafogo (Campeonato Brasileiro Série A)\n🕒 00:30 – Flamengo vs Chapecoense (Campeonato Brasileiro Série A)\n🕒 00:30 – Grêmio vs Mirassol (Campeonato Brasileiro Série A)\n🕒 00:30 – Bahia vs Mineiro (Campeonato Brasileiro Série A)\n🕒 00:30 – Clube do Remo vs Corinthians (Campeonato Brasileiro Série A)\n🕒 00:30 – Cruzeiro vs Internacional (Campeonato Brasileiro Série A)\n🕒 00:30 – Vasco da Gama vs Vitória (Campeonato Brasileiro Série A)\n🕒 20:00 – Tottenham vs Fulham (Premier League)\n\n🔥 Bon match à tous !\n\n#Football",
+      "image": "cards/fixtures-2026-12-03.png",
+      "date": "2026-12-03T00:21:48.952081+00:00"
+    },
+    {
+      "id": "result-564855",
+      "type": "score",
+      "title": "Real Sociedad 0 - 4 Real Madrid",
+      "message": "⏱️ TERMINÉ\n\n⚽ REAL SOCIEDAD 0 - 4 REAL MADRID\n\n✅ Victoire de Real Madrid\n🏆 Primera Division · Journée 23\n\n#Football #PrimeraDivision",
+      "image": "cards/result-564855.png",
+      "date": "2026-12-03T00:21:53.221473+00:00"
+    },
+    {
+      "id": "result-560664",
+      "type": "score",
+      "title": "Hull City 1 - 1 Nottingham",
+      "message": "⏱️ TERMINÉ\n\n⚽ HULL CITY 1 - 1 NOTTINGHAM\n\n🤝 Match nul\n🏆 Premier League · Journée 13\n\n#Football #PremierLeague",
+      "image": "cards/result-560664.png",
+      "date": "2026-12-03T00:21:57.071125+00:00"
+    },
+    {
+      "id": "result-560669",
+      "type": "score",
+      "title": "Man City 2 - 0 Leeds United",
+      "message": "⏱️ TERMINÉ\n\n⚽ MAN CITY 2 - 0 LEEDS UNITED\n\n✅ Victoire de Man City\n🏆 Premier League · Journée 13\n\n#Football #PremierLeague",
+      "image": "cards/result-560669.png",
+      "date": "2026-12-03T00:22:01.629629+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/natation/un-endroit-ou-je-peux-mamuser-leon-marchand-a-la-conquete-du-monde-en-petit-bassin-30-11-2026-SDVDSL4PRJCIJID4PQTBXTAP2U.php",
+      "type": "news",
+      "title": "« Un endroit où je peux m’amuser » : Léon Marchand à la conquête du monde en petit bassin",
+      "message": "🚨 « Un endroit où je peux m’amuser » : Léon Marchand à la conquête du monde en petit bassin\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/natation/un-endroit-ou-je-peux-mamuser-leon-marchand-a-la-conquete-du-monde-en-petit-bassin-30-11-2026-SDVDSL4PRJCIJID4PQTBXTAP2U.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_natation_un-endroit-ou-je-peux-mamuser-leo.png",
+      "date": "2026-12-03T00:22:04.557132+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/natation/leon-marchand-pour-une-premiere-une-delegation-tricolore-de-18-athletes-le-programme-des-francais-aux-mondiaux-de-natation-de-pekin-30-11-2026-S4FYTEVLTRGQBIEI5J7PIU4JZQ.php",
+      "type": "news",
+      "title": "Léon Marchand pour une première, une délégation tricolore de 18 athlètes : le programme des Français aux Mondiaux de natation de Pékin",
+      "message": "🚨 Léon Marchand pour une première, une délégation tricolore de 18 athlètes : le programme des Français aux Mondiaux de natation de Pékin\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/natation/leon-marchand-pour-une-premiere-une-delegation-tricolore-de-18-athletes-le-programme-des-francais-aux-mondiaux-de-natation-de-pekin-30-11-2026-S4FYTEVLTRGQBIEI5J7PIU4JZQ.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_natation_leon-marchand-pour-une-premiere-u.png",
+      "date": "2026-12-03T00:22:07.974938+00:00"
     }
   ],
   "feed_health": {
@@ -3726,5 +3734,6 @@
     }
   ],
   "apif_urgent": "2026-12-02T22:35:28.327896+00:00",
-  "_cap_logged": "2026-12-02"
+  "_cap_logged": "2026-12-02",
+  "_out_logged": true
 }
