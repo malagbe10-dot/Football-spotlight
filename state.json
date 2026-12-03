@@ -454,57 +454,15 @@
     "result-560664",
     "result-560669",
     "news-https://www.leparisien.fr/sports/natation/un-endroit-ou-je-peux-mamuser-leon-marchand-a-la-conquete-du-monde-en-petit-bassin-30-11-2026-SDVDSL4PRJCIJID4PQTBXTAP2U.php",
-    "news-https://www.leparisien.fr/sports/natation/leon-marchand-pour-une-premiere-une-delegation-tricolore-de-18-athletes-le-programme-des-francais-aux-mondiaux-de-natation-de-pekin-30-11-2026-S4FYTEVLTRGQBIEI5J7PIU4JZQ.php"
+    "news-https://www.leparisien.fr/sports/natation/leon-marchand-pour-une-premiere-une-delegation-tricolore-de-18-athletes-le-programme-des-francais-aux-mondiaux-de-natation-de-pekin-30-11-2026-S4FYTEVLTRGQBIEI5J7PIU4JZQ.php",
+    "result-560665",
+    "result-560663",
+    "result-560671",
+    "result-560666",
+    "news-https://www.leparisien.fr/culture-loisirs/tv/audiences-tv-carton-pour-france-afrique-du-sud-sur-tf-1-le-gagnant-entre-oppenheimer-et-lamour-ouf-est-30-11-2026-6VAAET343ZG4XAJDDGVFW2XY3E.php",
+    "news-https://www.leparisien.fr/sports/basket/il-ira-tres-loin-et-tres-haut-hugo-yimga-moukouri-la-nouvelle-pepite-du-basket-francais-qui-marche-sur-les-traces-de-wemby-30-11-2026-KXK563UHQVEAHA6RMLK6NQFPAI.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-560661-0-3",
-      "type": "event",
-      "title": "Crystal Palace 0 - 3 Hull City",
-      "message": "⚽ BUUUT ! Hull City marque.\n\n📊 Crystal Palace 0 - 3 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560661-0-3.png",
-      "date": "2026-11-29T15:51:59.474978+00:00"
-    },
-    {
-      "id": "fdgoal-560661-1-3",
-      "type": "event",
-      "title": "Crystal Palace 1 - 3 Hull City",
-      "message": "⚽ BUUUT ! Crystal Palace marque.\n\n📊 Crystal Palace 1 - 3 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560661-1-3.png",
-      "date": "2026-11-29T16:00:51.000727+00:00"
-    },
-    {
-      "id": "fdgoal-560661-2-3",
-      "type": "event",
-      "title": "Crystal Palace 2 - 3 Hull City",
-      "message": "⚽ BUUUT ! Crystal Palace marque.\n\n📊 Crystal Palace 2 - 3 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560661-2-3.png",
-      "date": "2026-11-29T16:06:53.053931+00:00"
-    },
-    {
-      "id": "fdgoal-559618-1-0",
-      "type": "event",
-      "title": "Toulouse 1 - 0 Stade Rennais",
-      "message": "⚽ BUUUT ! Toulouse marque.\n\n📊 Toulouse 1 - 0 Stade Rennais\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559618-1-0.png",
-      "date": "2026-11-29T16:24:08.061433+00:00"
-    },
-    {
-      "id": "fdgoal-565873-2-2",
-      "type": "event",
-      "title": "Freiburg 2 - 2 RB Leipzig",
-      "message": "⚽ BUUUT ! RB Leipzig marque.\n\n📊 Freiburg 2 - 2 RB Leipzig\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565873-2-2.png",
-      "date": "2026-11-29T16:29:09.229476+00:00"
-    },
-    {
-      "id": "fdgoal-564766-1-3",
-      "type": "event",
-      "title": "Deportivo 1 - 3 Barça",
-      "message": "⚽ BUUUT ! Barça marque.\n\n📊 Deportivo 1 - 3 Barça\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564766-1-3.png",
-      "date": "2026-11-29T16:34:44.770404+00:00"
-    },
     {
       "id": "fdgoal-559618-2-0",
       "type": "event",
@@ -2138,6 +2096,56 @@
       "link": "https://www.leparisien.fr/sports/natation/leon-marchand-pour-une-premiere-une-delegation-tricolore-de-18-athletes-le-programme-des-francais-aux-mondiaux-de-natation-de-pekin-30-11-2026-S4FYTEVLTRGQBIEI5J7PIU4JZQ.php",
       "image": "cards/news-https___www_leparisien_fr_sports_natation_leon-marchand-pour-une-premiere-u.png",
       "date": "2026-12-03T00:22:07.974938+00:00"
+    },
+    {
+      "id": "result-560665",
+      "type": "score",
+      "title": "Chelsea 2 - 1 Crystal Palace",
+      "message": "⏱️ TERMINÉ\n\n⚽ CHELSEA 2 - 1 CRYSTAL PALACE\n\n✅ Victoire de Chelsea\n🏆 Premier League · Journée 13\n\n#Football #PremierLeague",
+      "image": "cards/result-560665.png",
+      "date": "2026-12-03T00:51:49.812572+00:00"
+    },
+    {
+      "id": "result-560663",
+      "type": "score",
+      "title": "Liverpool 2 - 1 Sunderland",
+      "message": "⏱️ TERMINÉ\n\n⚽ LIVERPOOL 2 - 1 SUNDERLAND\n\n✅ Victoire de Liverpool\n🏆 Premier League · Journée 13\n\n#Football #PremierLeague",
+      "image": "cards/result-560663.png",
+      "date": "2026-12-03T00:51:55.120925+00:00"
+    },
+    {
+      "id": "result-560671",
+      "type": "score",
+      "title": "Bournemouth 0 - 0 Brighton Hove",
+      "message": "⏱️ TERMINÉ\n\n⚽ BOURNEMOUTH 0 - 0 BRIGHTON HOVE\n\n🤝 Match nul\n🏆 Premier League · Journée 13\n\n#Football #PremierLeague",
+      "image": "cards/result-560671.png",
+      "date": "2026-12-03T00:52:00.377773+00:00"
+    },
+    {
+      "id": "result-560666",
+      "type": "score",
+      "title": "Aston Villa 2 - 1 Everton",
+      "message": "⏱️ TERMINÉ\n\n⚽ ASTON VILLA 2 - 1 EVERTON\n\n✅ Victoire de Aston Villa\n🏆 Premier League · Journée 13\n\n#Football #PremierLeague",
+      "image": "cards/result-560666.png",
+      "date": "2026-12-03T00:52:05.825558+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/culture-loisirs/tv/audiences-tv-carton-pour-france-afrique-du-sud-sur-tf-1-le-gagnant-entre-oppenheimer-et-lamour-ouf-est-30-11-2026-6VAAET343ZG4XAJDDGVFW2XY3E.php",
+      "type": "news",
+      "title": "Audiences TV : carton pour France-Afrique du Sud sur TF1, le gagnant entre « Oppenheimer » et « L’Amour ouf » est..",
+      "message": "🚨 Audiences TV : carton pour France-Afrique du Sud sur TF1, le gagnant entre « Oppenheimer » et « L’Amour ouf » est..\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/culture-loisirs/tv/audiences-tv-carton-pour-france-afrique-du-sud-sur-tf-1-le-gagnant-entre-oppenheimer-et-lamour-ouf-est-30-11-2026-6VAAET343ZG4XAJDDGVFW2XY3E.php",
+      "image": "cards/news-https___www_leparisien_fr_culture-loisirs_tv_audiences-tv-carton-pour-franc.png",
+      "date": "2026-12-03T00:52:09.878917+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/basket/il-ira-tres-loin-et-tres-haut-hugo-yimga-moukouri-la-nouvelle-pepite-du-basket-francais-qui-marche-sur-les-traces-de-wemby-30-11-2026-KXK563UHQVEAHA6RMLK6NQFPAI.php",
+      "type": "news",
+      "title": "« Il ira très loin et très haut » : Hugo Yimga-Moukouri, la nouvelle pépite du basket français qui marche sur les traces de Wemby",
+      "message": "🚨 « Il ira très loin et très haut » : Hugo Yimga-Moukouri, la nouvelle pépite du basket français qui marche sur les traces de Wemby\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/basket/il-ira-tres-loin-et-tres-haut-hugo-yimga-moukouri-la-nouvelle-pepite-du-basket-francais-qui-marche-sur-les-traces-de-wemby-30-11-2026-KXK563UHQVEAHA6RMLK6NQFPAI.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_basket_il-ira-tres-loin-et-tres-haut-hugo-.png",
+      "date": "2026-12-03T00:52:13.916587+00:00"
     }
   ],
   "feed_health": {
