@@ -466,57 +466,15 @@
     "result-564857",
     "news-https://www.leparisien.fr/sports/rugby/xv-de-france/lun-des-moments-les-plus-extraordinaires-que-vous-ne-verrez-jamais-meme-un-commentateur-de-la-bbc-craque-devant-lexploit-des-bleus-30-11-2026-BZTZB3CK25CXRH6S6FN25Q3XGU.php",
     "news-https://www.leparisien.fr/sports/rugby/meilleur-joueur-de-rugby-du-monde-2026-deception-pour-louis-bielle-biarrey-devance-par-le-all-blacks-jordie-barrett-30-11-2026-UTPUJKLLX5DP5PCKICEROXXNOA.php",
-    "news-https://www.leparisien.fr/sports/rugby/xv-de-france/rugby-qui-est-fabien-brau-boirie-le-deuxieme-francais-de-lhistoire-designe-revelation-de-lannee-par-world-rugby-30-11-2026-U6W7J5G4C5ANLPZWFBJLVTNHKA.php"
+    "news-https://www.leparisien.fr/sports/rugby/xv-de-france/rugby-qui-est-fabien-brau-boirie-le-deuxieme-francais-de-lhistoire-designe-revelation-de-lannee-par-world-rugby-30-11-2026-U6W7J5G4C5ANLPZWFBJLVTNHKA.php",
+    "news-https://www.leparisien.fr/sports/natation/on-nage-dans-un-lieu-mythique-les-bleus-de-la-natation-sur-les-traces-dalain-bernard-et-de-michael-phelps-30-11-2026-IHUTM562Q5CTPCOALVCWNLAOMY.php",
+    "news-https://www.leparisien.fr/sports/football/je-lui-avais-quil-naurait-pas-le-courage-un-joueur-de-football-de-valence-celebre-son-but-en-adressant-un-doigt-dhonneur-a-son-entraineur-30-11-2026-WKJJPG7SENAHBKZS2E77IDPIWY.php",
+    "news-https://www.leparisien.fr/sports/rugby/xv-de-france/xv-de-france-grave-blessure-confirmee-pour-louis-bielle-biarrey-qui-va-manquer-plusieurs-mois-de-competition-30-11-2026-EVL3Y76PTBFW7ITVLPEQQAH36I.php",
+    "news-https://www.leparisien.fr/sports/football/affrontements-au-velodrome-avant-marseille-levski-le-parquet-bulgare-ouvre-une-enquete-pour-tentatives-de-meurtre-30-11-2026-DOK2YDZJM5HMHN2SJUGJUUYC5Q.php",
+    "news-https://www.leparisien.fr/seine-maritime-76/hockey-sur-glace-a-rouen-le-club-des-dragons-a-un-monopoly-collector-a-ses-couleurs-30-11-2026-GEEH5QC46VFZRJ6KCTC377GB7E.php",
+    "news-https://www.leparisien.fr/sports/football/coupe-de-france-le-but-extraordinaire-de-plus-de-50m-du-club-reunionnais-de-la-tamponnaise-qui-se-qualifie-pour-les-32es-30-11-2026-YEVXZ5AEKZDFLAX75SBTCTGE7Q.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-564766-1-5",
-      "type": "event",
-      "title": "Deportivo 1 - 5 Barça",
-      "message": "⚽ BUUUT ! Barça marque.\n\n📊 Deportivo 1 - 5 Barça\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564766-1-5.png",
-      "date": "2026-11-29T17:15:59.306261+00:00"
-    },
-    {
-      "id": "fdgoal-560654-1-1",
-      "type": "event",
-      "title": "Arsenal 1 - 1 Man City",
-      "message": "⚽ BUUUT ! Arsenal marque.\n\n📊 Arsenal 1 - 1 Man City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560654-1-1.png",
-      "date": "2026-11-29T17:17:22.797072+00:00"
-    },
-    {
-      "id": "fdgoal-558512-1-0",
-      "type": "event",
-      "title": "Roma 1 - 0 Monza",
-      "message": "⚽ BUUUT ! Roma marque.\n\n📊 Roma 1 - 0 Monza\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558512-1-0.png",
-      "date": "2026-11-29T17:19:46.969127+00:00"
-    },
-    {
-      "id": "fdgoal-565871-0-4",
-      "type": "event",
-      "title": "Hoffenheim 0 - 4 Augsburg",
-      "message": "⚽ BUUUT ! Augsburg marque.\n\n📊 Hoffenheim 0 - 4 Augsburg\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565871-0-4.png",
-      "date": "2026-11-29T17:27:49.067732+00:00"
-    },
-    {
-      "id": "fdgoal-558512-2-0",
-      "type": "event",
-      "title": "Roma 2 - 0 Monza",
-      "message": "⚽ BUUUT ! Roma marque.\n\n📊 Roma 2 - 0 Monza\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558512-2-0.png",
-      "date": "2026-11-29T17:31:38.767134+00:00"
-    },
-    {
-      "id": "fdgoal-564758-0-1",
-      "type": "event",
-      "title": "Celta 0 - 1 Villarreal",
-      "message": "⚽ BUUUT ! Villarreal marque.\n\n📊 Celta 0 - 1 Villarreal\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564758-0-1.png",
-      "date": "2026-11-29T17:41:38.011354+00:00"
-    },
     {
       "id": "fdgoal-558512-3-0",
       "type": "event",
@@ -2155,6 +2113,60 @@
       "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/rugby-qui-est-fabien-brau-boirie-le-deuxieme-francais-de-lhistoire-designe-revelation-de-lannee-par-world-rugby-30-11-2026-U6W7J5G4C5ANLPZWFBJLVTNHKA.php",
       "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_rugby-qui-est-fabien-br.png",
       "date": "2026-12-03T01:22:16.079301+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/natation/on-nage-dans-un-lieu-mythique-les-bleus-de-la-natation-sur-les-traces-dalain-bernard-et-de-michael-phelps-30-11-2026-IHUTM562Q5CTPCOALVCWNLAOMY.php",
+      "type": "news",
+      "title": "« On nage dans un lieu mythique » : les Bleus de la natation sur les traces d’Alain Bernard et de Michael Phelps",
+      "message": "🚨 « On nage dans un lieu mythique » : les Bleus de la natation sur les traces d’Alain Bernard et de Michael Phelps\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/natation/on-nage-dans-un-lieu-mythique-les-bleus-de-la-natation-sur-les-traces-dalain-bernard-et-de-michael-phelps-30-11-2026-IHUTM562Q5CTPCOALVCWNLAOMY.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_natation_on-nage-dans-un-lieu-mythique-les.png",
+      "date": "2026-12-03T02:06:42.144642+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/je-lui-avais-quil-naurait-pas-le-courage-un-joueur-de-football-de-valence-celebre-son-but-en-adressant-un-doigt-dhonneur-a-son-entraineur-30-11-2026-WKJJPG7SENAHBKZS2E77IDPIWY.php",
+      "type": "news",
+      "title": "« Je lui avais dit qu’il n’aurait pas le courage » : un joueur de football de Valence célèbre son but en adressant un doigt d’honneur à son entraîneur",
+      "message": "🚨 « Je lui avais dit qu’il n’aurait pas le courage » : un joueur de football de Valence célèbre son but en adressant un doigt d’honneur à son entraîneur\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/je-lui-avais-quil-naurait-pas-le-courage-un-joueur-de-football-de-valence-celebre-son-but-en-adressant-un-doigt-dhonneur-a-son-entraineur-30-11-2026-WKJJPG7SENAHBKZS2E77IDPIWY.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_je-lui-avais-quil-naurait-pas-le-.png",
+      "date": "2026-12-03T02:06:44.325962+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/xv-de-france-grave-blessure-confirmee-pour-louis-bielle-biarrey-qui-va-manquer-plusieurs-mois-de-competition-30-11-2026-EVL3Y76PTBFW7ITVLPEQQAH36I.php",
+      "type": "news",
+      "title": "XV de France : grave blessure confirmée pour Louis Bielle-Biarrey, qui va manquer plusieurs mois de compétition",
+      "message": "🚨 XV de France : grave blessure confirmée pour Louis Bielle-Biarrey, qui va manquer plusieurs mois de compétition\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/xv-de-france-grave-blessure-confirmee-pour-louis-bielle-biarrey-qui-va-manquer-plusieurs-mois-de-competition-30-11-2026-EVL3Y76PTBFW7ITVLPEQQAH36I.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_xv-de-france-grave-bles.png",
+      "date": "2026-12-03T02:06:47.059738+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/affrontements-au-velodrome-avant-marseille-levski-le-parquet-bulgare-ouvre-une-enquete-pour-tentatives-de-meurtre-30-11-2026-DOK2YDZJM5HMHN2SJUGJUUYC5Q.php",
+      "type": "news",
+      "title": "Affrontements au Vélodrome avant Marseille-Levski Sofia : le parquet bulgare ouvre une enquête pour tentatives de meurtre",
+      "message": "🚨 Affrontements au Vélodrome avant Marseille-Levski Sofia : le parquet bulgare ouvre une enquête pour tentatives de meurtre\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/affrontements-au-velodrome-avant-marseille-levski-le-parquet-bulgare-ouvre-une-enquete-pour-tentatives-de-meurtre-30-11-2026-DOK2YDZJM5HMHN2SJUGJUUYC5Q.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_affrontements-au-velodrome-avant-.png",
+      "date": "2026-12-03T02:06:49.422742+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/seine-maritime-76/hockey-sur-glace-a-rouen-le-club-des-dragons-a-un-monopoly-collector-a-ses-couleurs-30-11-2026-GEEH5QC46VFZRJ6KCTC377GB7E.php",
+      "type": "news",
+      "title": "Hockey sur glace : à Rouen, le club des Dragons a un Monopoly « collector » à ses couleurs",
+      "message": "🚨 Hockey sur glace : à Rouen, le club des Dragons a un Monopoly « collector » à ses couleurs\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/seine-maritime-76/hockey-sur-glace-a-rouen-le-club-des-dragons-a-un-monopoly-collector-a-ses-couleurs-30-11-2026-GEEH5QC46VFZRJ6KCTC377GB7E.php",
+      "image": "cards/news-https___www_leparisien_fr_seine-maritime-76_hockey-sur-glace-a-rouen-le-clu.png",
+      "date": "2026-12-03T02:06:51.680078+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/coupe-de-france-le-but-extraordinaire-de-plus-de-50m-du-club-reunionnais-de-la-tamponnaise-qui-se-qualifie-pour-les-32es-30-11-2026-YEVXZ5AEKZDFLAX75SBTCTGE7Q.php",
+      "type": "news",
+      "title": "Coupe de France : le but extraordinaire de plus de 50m du club réunionnais de La Tamponnaise, qui se qualifie pour les 32es",
+      "message": "🚨 Coupe de France : le but extraordinaire de plus de 50m du club réunionnais de La Tamponnaise, qui se qualifie pour les 32es\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/coupe-de-france-le-but-extraordinaire-de-plus-de-50m-du-club-reunionnais-de-la-tamponnaise-qui-se-qualifie-pour-les-32es-30-11-2026-YEVXZ5AEKZDFLAX75SBTCTGE7Q.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_coupe-de-france-le-but-extraordin.png",
+      "date": "2026-12-03T02:06:54.789625+00:00"
     }
   ],
   "feed_health": {
@@ -2174,57 +2186,59 @@
     "https://www.20minutes.fr/feeds/rss-sport.xml": {},
     "https://www.leparisien.fr/sports/rss.xml": {},
     "https://www.goal.com/feeds/fr/news": {
-      "fails": 37,
-      "next": "2026-12-03T01:50:56.296590+00:00"
+      "fails": 38,
+      "next": "2026-12-03T08:06:29.328291+00:00"
     },
     "https://www.actufoot.com/feed": {
-      "fails": 37,
-      "next": "2026-12-03T01:50:56.296590+00:00"
+      "fails": 38,
+      "next": "2026-12-03T08:06:29.328291+00:00"
     },
     "https://www.footsur7.fr/feed/": {
-      "fails": 37,
-      "next": "2026-12-03T01:50:56.296590+00:00"
+      "fails": 38,
+      "next": "2026-12-03T08:06:29.328291+00:00"
     },
     "https://www.mercato365.com/rss": {},
     "https://www.africatopsports.com/feed/": {},
     "https://www.afrik-foot.com/feed": {},
     "https://www.footafrica365.fr/feed": {
-      "fails": 37,
-      "next": "2026-12-03T01:50:56.296590+00:00"
+      "fails": 38,
+      "next": "2026-12-03T08:06:29.328291+00:00"
     },
     "https://www.bbc.com/afrique/sport/rss.xml": {
-      "fails": 37,
-      "next": "2026-12-03T01:50:56.296590+00:00"
+      "fails": 38,
+      "next": "2026-12-03T08:06:29.328291+00:00"
     },
     "https://www.goal.com/feeds/en/news": {
-      "fails": 37,
-      "next": "2026-12-03T01:50:56.296590+00:00"
+      "fails": 38,
+      "next": "2026-12-03T08:06:29.328291+00:00"
     },
     "https://www.fourfourtwo.com/feed": {
-      "fails": 37,
-      "next": "2026-12-03T01:50:56.296590+00:00"
+      "fails": 38,
+      "next": "2026-12-03T08:06:29.328291+00:00"
     },
     "https://www.independent.co.uk/sport/football/rss": {
-      "fails": 37,
-      "next": "2026-12-03T01:50:56.296590+00:00"
+      "fails": 38,
+      "next": "2026-12-03T08:06:29.328291+00:00"
     },
     "https://www.telegraph.co.uk/football/rss.xml": {},
     "https://www.cbssports.com/rss/headlines/soccer/": {},
-    "https://talksport.com/football/feed/": {},
+    "https://talksport.com/football/feed/": {
+      "fails": 1
+    },
     "https://www.90min.com/posts.rss": {},
     "https://www.sport.es/es/rss/futbol/rss.xml": {
-      "fails": 37,
-      "next": "2026-12-03T01:50:56.296590+00:00"
+      "fails": 38,
+      "next": "2026-12-03T08:06:29.328291+00:00"
     },
     "https://www.gazzetta.it/rss/calcio.xml": {},
     "https://www.corrieredellosport.it/rss/calcio": {},
     "https://rss.kicker.de/news/aktuell": {
-      "fails": 37,
-      "next": "2026-12-03T01:50:56.296590+00:00"
+      "fails": 38,
+      "next": "2026-12-03T08:06:29.328291+00:00"
     },
     "https://www.record.pt/rss/futebol.xml": {
-      "fails": 37,
-      "next": "2026-12-03T01:50:56.296590+00:00"
+      "fails": 38,
+      "next": "2026-12-03T08:06:29.328291+00:00"
     }
   },
   "lineup_calls": {
