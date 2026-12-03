@@ -2203,7 +2203,9 @@
     "https://www.lefigaro.fr/rss/figaro_sport.xml": {},
     "https://www.lemonde.fr/sport/rss_full.xml": {},
     "https://www.francetvinfo.fr/sports.rss": {},
-    "https://www.france24.com/fr/sports/rss": {},
+    "https://www.france24.com/fr/sports/rss": {
+      "fails": 1
+    },
     "https://www.rfi.fr/fr/sport/rss": {},
     "https://www.20minutes.fr/feeds/rss-sport.xml": {},
     "https://www.leparisien.fr/sports/rss.xml": {},
@@ -2583,8 +2585,8 @@
   },
   "live_calls": {
     "date": "2026-12-03",
-    "n": 13,
-    "last": "2026-12-03T14:55:43.548654+00:00"
+    "n": 15,
+    "last": "2026-12-03T15:24:56.458452+00:00"
   },
   "live_fixtures": [
     1635641,
