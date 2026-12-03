@@ -460,57 +460,15 @@
     "result-560671",
     "result-560666",
     "news-https://www.leparisien.fr/culture-loisirs/tv/audiences-tv-carton-pour-france-afrique-du-sud-sur-tf-1-le-gagnant-entre-oppenheimer-et-lamour-ouf-est-30-11-2026-6VAAET343ZG4XAJDDGVFW2XY3E.php",
-    "news-https://www.leparisien.fr/sports/basket/il-ira-tres-loin-et-tres-haut-hugo-yimga-moukouri-la-nouvelle-pepite-du-basket-francais-qui-marche-sur-les-traces-de-wemby-30-11-2026-KXK563UHQVEAHA6RMLK6NQFPAI.php"
+    "news-https://www.leparisien.fr/sports/basket/il-ira-tres-loin-et-tres-haut-hugo-yimga-moukouri-la-nouvelle-pepite-du-basket-francais-qui-marche-sur-les-traces-de-wemby-30-11-2026-KXK563UHQVEAHA6RMLK6NQFPAI.php",
+    "result-560667",
+    "result-560670",
+    "result-564857",
+    "news-https://www.leparisien.fr/sports/rugby/xv-de-france/lun-des-moments-les-plus-extraordinaires-que-vous-ne-verrez-jamais-meme-un-commentateur-de-la-bbc-craque-devant-lexploit-des-bleus-30-11-2026-BZTZB3CK25CXRH6S6FN25Q3XGU.php",
+    "news-https://www.leparisien.fr/sports/rugby/meilleur-joueur-de-rugby-du-monde-2026-deception-pour-louis-bielle-biarrey-devance-par-le-all-blacks-jordie-barrett-30-11-2026-UTPUJKLLX5DP5PCKICEROXXNOA.php",
+    "news-https://www.leparisien.fr/sports/rugby/xv-de-france/rugby-qui-est-fabien-brau-boirie-le-deuxieme-francais-de-lhistoire-designe-revelation-de-lannee-par-world-rugby-30-11-2026-U6W7J5G4C5ANLPZWFBJLVTNHKA.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-559618-2-0",
-      "type": "event",
-      "title": "Toulouse 2 - 0 Stade Rennais",
-      "message": "⚽ BUUUT ! Toulouse marque.\n\n📊 Toulouse 2 - 0 Stade Rennais\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559618-2-0.png",
-      "date": "2026-11-29T16:43:09.941106+00:00"
-    },
-    {
-      "id": "fdgoal-565871-0-1",
-      "type": "event",
-      "title": "Hoffenheim 0 - 1 Augsburg",
-      "message": "⚽ BUUUT ! Augsburg marque.\n\n📊 Hoffenheim 0 - 1 Augsburg\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565871-0-1.png",
-      "date": "2026-11-29T16:47:58.958449+00:00"
-    },
-    {
-      "id": "fdgoal-565871-0-2",
-      "type": "event",
-      "title": "Hoffenheim 0 - 2 Augsburg",
-      "message": "⚽ BUUUT ! Augsburg marque.\n\n📊 Hoffenheim 0 - 2 Augsburg\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565871-0-2.png",
-      "date": "2026-11-29T16:59:00.385437+00:00"
-    },
-    {
-      "id": "fdgoal-564766-1-4",
-      "type": "event",
-      "title": "Deportivo 1 - 4 Barça",
-      "message": "⚽ BUUUT ! Barça marque.\n\n📊 Deportivo 1 - 4 Barça\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564766-1-4.png",
-      "date": "2026-11-29T17:07:15.885030+00:00"
-    },
-    {
-      "id": "fdgoal-565871-0-3",
-      "type": "event",
-      "title": "Hoffenheim 0 - 3 Augsburg",
-      "message": "⚽ BUUUT ! Augsburg marque.\n\n📊 Hoffenheim 0 - 3 Augsburg\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565871-0-3.png",
-      "date": "2026-11-29T17:11:03.057424+00:00"
-    },
-    {
-      "id": "fdgoal-560654-0-1",
-      "type": "event",
-      "title": "Arsenal 0 - 1 Man City",
-      "message": "⚽ BUUUT ! Man City marque.\n\n📊 Arsenal 0 - 1 Man City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560654-0-1.png",
-      "date": "2026-11-29T17:11:07.523598+00:00"
-    },
     {
       "id": "fdgoal-564766-1-5",
       "type": "event",
@@ -2146,6 +2104,57 @@
       "link": "https://www.leparisien.fr/sports/basket/il-ira-tres-loin-et-tres-haut-hugo-yimga-moukouri-la-nouvelle-pepite-du-basket-francais-qui-marche-sur-les-traces-de-wemby-30-11-2026-KXK563UHQVEAHA6RMLK6NQFPAI.php",
       "image": "cards/news-https___www_leparisien_fr_sports_basket_il-ira-tres-loin-et-tres-haut-hugo-.png",
       "date": "2026-12-03T00:52:13.916587+00:00"
+    },
+    {
+      "id": "result-560667",
+      "type": "score",
+      "title": "Brentford 1 - 1 Arsenal",
+      "message": "⏱️ TERMINÉ\n\n⚽ BRENTFORD 1 - 1 ARSENAL\n\n🤝 Match nul\n🏆 Premier League · Journée 13\n\n#Football #PremierLeague",
+      "image": "cards/result-560667.png",
+      "date": "2026-12-03T01:21:55.569332+00:00"
+    },
+    {
+      "id": "result-560670",
+      "type": "score",
+      "title": "Newcastle 2 - 1 Man United",
+      "message": "⏱️ TERMINÉ\n\n⚽ NEWCASTLE 2 - 1 MAN UNITED\n\n✅ Victoire de Newcastle\n🏆 Premier League · Journée 13\n\n#Football #PremierLeague",
+      "image": "cards/result-560670.png",
+      "date": "2026-12-03T01:22:00.805033+00:00"
+    },
+    {
+      "id": "result-564857",
+      "type": "score",
+      "title": "Barça 2 - 1 Atleti",
+      "message": "⏱️ TERMINÉ\n\n⚽ BARÇA 2 - 1 ATLETI\n\n✅ Victoire de Barça\n🏆 Primera Division · Journée 23\n\n#Football #PrimeraDivision",
+      "image": "cards/result-564857.png",
+      "date": "2026-12-03T01:22:06.150398+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/lun-des-moments-les-plus-extraordinaires-que-vous-ne-verrez-jamais-meme-un-commentateur-de-la-bbc-craque-devant-lexploit-des-bleus-30-11-2026-BZTZB3CK25CXRH6S6FN25Q3XGU.php",
+      "type": "news",
+      "title": "« L’un des moments les plus extraordinaires que vous ne verrez jamais » : même un commentateur de la BBC craque devant l’exploit des Bleus",
+      "message": "🚨 « L’un des moments les plus extraordinaires que vous ne verrez jamais » : même un commentateur de la BBC craque devant l’exploit des Bleus\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/lun-des-moments-les-plus-extraordinaires-que-vous-ne-verrez-jamais-meme-un-commentateur-de-la-bbc-craque-devant-lexploit-des-bleus-30-11-2026-BZTZB3CK25CXRH6S6FN25Q3XGU.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_lun-des-moments-les-plu.png",
+      "date": "2026-12-03T01:22:09.595297+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/rugby/meilleur-joueur-de-rugby-du-monde-2026-deception-pour-louis-bielle-biarrey-devance-par-le-all-blacks-jordie-barrett-30-11-2026-UTPUJKLLX5DP5PCKICEROXXNOA.php",
+      "type": "news",
+      "title": "Meilleur joueur de rugby du monde 2026 : déception pour Louis Bielle-Biarrey devancé par le All Blacks Jordie Barrett",
+      "message": "🚨 Meilleur joueur de rugby du monde 2026 : déception pour Louis Bielle-Biarrey devancé par le All Blacks Jordie Barrett\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/rugby/meilleur-joueur-de-rugby-du-monde-2026-deception-pour-louis-bielle-biarrey-devance-par-le-all-blacks-jordie-barrett-30-11-2026-UTPUJKLLX5DP5PCKICEROXXNOA.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_rugby_meilleur-joueur-de-rugby-du-monde-20.png",
+      "date": "2026-12-03T01:22:12.929356+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/rugby-qui-est-fabien-brau-boirie-le-deuxieme-francais-de-lhistoire-designe-revelation-de-lannee-par-world-rugby-30-11-2026-U6W7J5G4C5ANLPZWFBJLVTNHKA.php",
+      "type": "news",
+      "title": "Rugby : qui est Fabien Brau-Boirie, le deuxième Français de l’histoire désigné révélation de l’année par World Rugby ?",
+      "message": "🚨 Rugby : qui est Fabien Brau-Boirie, le deuxième Français de l’histoire désigné révélation de l’année par World Rugby ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/rugby-qui-est-fabien-brau-boirie-le-deuxieme-francais-de-lhistoire-designe-revelation-de-lannee-par-world-rugby-30-11-2026-U6W7J5G4C5ANLPZWFBJLVTNHKA.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_rugby-qui-est-fabien-br.png",
+      "date": "2026-12-03T01:22:16.079301+00:00"
     }
   ],
   "feed_health": {
