@@ -484,41 +484,13 @@
     "result-555113",
     "result-555110",
     "news-https://www.leparisien.fr/sports/football/sil-te-touche-tu-vas-a-lhopital-kylian-mbappe-sen-prend-sechement-au-gardien-dalaves-pour-defendre-ibrahima-konate-30-11-2026-US3V3QORRFB4DKUOLKP5JJPZQE.php",
-    "news-https://www.leparisien.fr/sports/rugby/un-enfant-du-club-aime-de-tous-et-adepte-des-faceties-le-rc-suresnes-pleure-la-mort-dun-membre-de-sa-grande-famille-30-11-2026-ZL2KVL3HW5AVVG4YR45I4LL2XY.php"
+    "news-https://www.leparisien.fr/sports/rugby/un-enfant-du-club-aime-de-tous-et-adepte-des-faceties-le-rc-suresnes-pleure-la-mort-dun-membre-de-sa-grande-famille-30-11-2026-ZL2KVL3HW5AVVG4YR45I4LL2XY.php",
+    "result-555116",
+    "result-555112",
+    "news-https://www.leparisien.fr/sports/football/psg/psg-opere-avec-succes-du-genou-droit-a-doha-desire-doue-va-debuter-sa-reeducation-30-11-2026-PE2V5QIFLVE3ZNGAXSRAXHB6QU.php",
+    "news-https://www.leparisien.fr/sports/rugby/xv-de-france/on-est-tres-triste-pour-lui-louis-bielle-biarrey-une-premiere-blessure-grave-et-un-vrai-coup-darret-30-11-2026-NVR64HUOZREMRODXRZNQPGAUZU.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-564764-0-1",
-      "type": "event",
-      "title": "Real Sociedad 0 - 1 Sevilla FC",
-      "message": "⚽ BUUUT ! Sevilla FC marque.\n\n📊 Real Sociedad 0 - 1 Sevilla FC\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564764-0-1.png",
-      "date": "2026-11-29T20:12:24.670905+00:00"
-    },
-    {
-      "id": "fdgoal-559615-1-1",
-      "type": "event",
-      "title": "Olympique Lyon 1 - 1 Monaco",
-      "message": "⚽ BUUUT ! Monaco marque.\n\n📊 Olympique Lyon 1 - 1 Monaco\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559615-1-1.png",
-      "date": "2026-11-29T20:14:48.816276+00:00"
-    },
-    {
-      "id": "fdgoal-565872-1-2",
-      "type": "event",
-      "title": "Dortmund 1 - 2 Leverkusen",
-      "message": "⚽ BUUUT ! Leverkusen marque.\n\n📊 Dortmund 1 - 2 Leverkusen\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
-      "image": "cards/fdgoal-565872-1-2.png",
-      "date": "2026-11-29T20:17:13.294229+00:00"
-    },
-    {
-      "id": "fdgoal-558511-1-0",
-      "type": "event",
-      "title": "Como 1907 1 - 0 Juventus",
-      "message": "⚽ BUUUT ! Como 1907 marque.\n\n📊 Como 1907 1 - 0 Juventus\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558511-1-0.png",
-      "date": "2026-11-29T20:39:38.098261+00:00"
-    },
     {
       "id": "fdgoal-564764-0-2",
       "type": "event",
@@ -2183,6 +2155,40 @@
       "link": "https://www.leparisien.fr/sports/rugby/un-enfant-du-club-aime-de-tous-et-adepte-des-faceties-le-rc-suresnes-pleure-la-mort-dun-membre-de-sa-grande-famille-30-11-2026-ZL2KVL3HW5AVVG4YR45I4LL2XY.php",
       "image": "cards/news-https___www_leparisien_fr_sports_rugby_un-enfant-du-club-aime-de-tous-et-ad.png",
       "date": "2026-12-03T03:07:07.459430+00:00"
+    },
+    {
+      "id": "result-555116",
+      "type": "score",
+      "title": "Palmeiras 1 - 1 Coritiba",
+      "message": "⏱️ TERMINÉ\n\n⚽ PALMEIRAS 1 - 1 CORITIBA\n\n🤝 Match nul\n🏆 Campeonato Brasileiro Série A · Journée 38\n\n#Football #CampeonatoBrasileiroSérieA",
+      "image": "cards/result-555116.png",
+      "date": "2026-12-03T03:36:59.156420+00:00"
+    },
+    {
+      "id": "result-555112",
+      "type": "score",
+      "title": "Bragantino 2 - 1 Fluminense",
+      "message": "⏱️ TERMINÉ\n\n⚽ BRAGANTINO 2 - 1 FLUMINENSE\n\n✅ Victoire de Bragantino\n🏆 Campeonato Brasileiro Série A · Journée 38\n\n#Football #CampeonatoBrasileiroSérieA",
+      "image": "cards/result-555112.png",
+      "date": "2026-12-03T03:37:03.711683+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/psg/psg-opere-avec-succes-du-genou-droit-a-doha-desire-doue-va-debuter-sa-reeducation-30-11-2026-PE2V5QIFLVE3ZNGAXSRAXHB6QU.php",
+      "type": "news",
+      "title": "PSG : opéré avec succès du genou droit à Doha, Désiré Doué va débuter sa rééducation",
+      "message": "🚨 PSG : opéré avec succès du genou droit à Doha, Désiré Doué va débuter sa rééducation\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/psg/psg-opere-avec-succes-du-genou-droit-a-doha-desire-doue-va-debuter-sa-reeducation-30-11-2026-PE2V5QIFLVE3ZNGAXSRAXHB6QU.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_psg_psg-opere-avec-succes-du-geno.png",
+      "date": "2026-12-03T03:37:06.897159+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/on-est-tres-triste-pour-lui-louis-bielle-biarrey-une-premiere-blessure-grave-et-un-vrai-coup-darret-30-11-2026-NVR64HUOZREMRODXRZNQPGAUZU.php",
+      "type": "news",
+      "title": "« On est très triste pour lui » : Louis Bielle-Biarrey, une première blessure grave et un vrai coup d’arrêt",
+      "message": "🚨 « On est très triste pour lui » : Louis Bielle-Biarrey, une première blessure grave et un vrai coup d’arrêt\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/on-est-tres-triste-pour-lui-louis-bielle-biarrey-une-premiere-blessure-grave-et-un-vrai-coup-darret-30-11-2026-NVR64HUOZREMRODXRZNQPGAUZU.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_on-est-tres-triste-pour.png",
+      "date": "2026-12-03T03:37:09.817181+00:00"
     }
   ],
   "feed_health": {
