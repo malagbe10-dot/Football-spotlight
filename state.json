@@ -526,42 +526,13 @@
     "news-https://www.leparisien.fr/sports/JO/me-donner-les-moyens-dy-participer-antoine-dupont-postule-pour-les-jeux-olympiques-de-los-angeles-2028-en-rugby-a-7-01-12-2026-BCB6NKA6KZAAXGFMQYR7VMUQ6U.php",
     "news-https://www.leparisien.fr/sports/football/je-ne-pourrais-pas-etre-plus-fier-delle-kylian-mbappe-au-soutien-de-sa-compagne-ester-exposito-attaquee-par-un-streameur-espagnol-01-12-2026-L4FKSGASLJFBLB7BKFFTEKFTGA.php",
     "news-https://www.leparisien.fr/sports/basket/nba-victor-wembanyama-nomme-joueur-du-mois-de-la-conference-ouest-pour-la-deuxieme-fois-de-sa-carriere-01-12-2026-5HDWNMYDFJCB3ODXONQVOC3NQI.php",
-    "news-https://www.leparisien.fr/sports/basket/chez-les-spurs-de-victor-wembanyama-la-star-est-aussi-la-mascotte-qui-fait-rire-la-nba-lors-des-decisions-arbitrales-02-12-2026-JRT3Q3OHTFHVXJELMO5KSNXH34.php"
+    "news-https://www.leparisien.fr/sports/basket/chez-les-spurs-de-victor-wembanyama-la-star-est-aussi-la-mascotte-qui-fait-rire-la-nba-lors-des-decisions-arbitrales-02-12-2026-JRT3Q3OHTFHVXJELMO5KSNXH34.php",
+    "news-https://www.leparisien.fr/sports/football/je-nen-ai-jamais-autant-bave-avant-doue-et-kvara-ils-ont-vecu-la-solitude-et-la-galere-dune-longue-blessure-02-12-2026-YIR67GWDXZFYHBUSDLRF724E74.php",
+    "news-https://www.leparisien.fr/yvelines-78/apres-ariane-cest-notre-2e-etoile-aux-mureaux-linsep-du-para-sport-sort-de-terre-03-12-2026-X7UGYN3QTJG4LAR2UK5SPG2DKM.php",
+    "news-https://www.leparisien.fr/sports/football/il-ne-peut-pas-faire-ca-neymar-prend-la-defense-de-cristiano-ronaldo-et-denonce-les-mensonges-de-jorge-jesus-02-12-2026-UUDFBSQYKJHSBPZQCNDUCZJTTI.php",
+    "news-https://www.leparisien.fr/sports/tennis/les-blessures-se-sont-enchainees-les-mots-forts-de-lois-boisson-qui-se-confie-sur-sa-saison-la-plus-compliquee-02-12-2026-CROJOTYBI5CZRO6NBA3UMBICYU.php"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/securite-defaillante-supporters-armes-et-quinze-minutes-de-violence-extreme-au-velodrome-comment-en-est-on-arrives-la-27-11-2026-7N77IJAH2NGWLCX7A7ZKHJNIMY.php",
-      "type": "news",
-      "title": "Sécurité défaillante, supporters armés et quinze minutes de violence extrême au Vélodrome : comment en est-on arrivés là ?",
-      "message": "🚨 Sécurité défaillante, supporters armés et quinze minutes de violence extrême au Vélodrome : comment en est-on arrivés là ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/securite-defaillante-supporters-armes-et-quinze-minutes-de-violence-extreme-au-velodrome-comment-en-est-on-arrives-la-27-11-2026-7N77IJAH2NGWLCX7A7ZKHJNIMY.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_securite-defaillante-supporters-a.png",
-      "date": "2026-11-30T01:44:17.440222+00:00"
-    },
-    {
-      "id": "result-565871",
-      "type": "score",
-      "title": "Hoffenheim 0 - 4 Augsburg",
-      "message": "⏱️ TERMINÉ\n\n⚽ HOFFENHEIM 0 - 4 AUGSBURG\n\n✅ Victoire de Augsburg\n🏆 Bundesliga · Journée 11\n\n#Football #Bundesliga",
-      "image": "cards/result-565871.png",
-      "date": "2026-11-30T02:14:00.146353+00:00"
-    },
-    {
-      "id": "result-558512",
-      "type": "score",
-      "title": "Roma 4 - 0 Monza",
-      "message": "⏱️ TERMINÉ\n\n⚽ ROMA 4 - 0 MONZA\n\n✅ Victoire de Roma\n🏆 Serie A · Journée 13\n\n#Football #SerieA",
-      "image": "cards/result-558512.png",
-      "date": "2026-11-30T02:14:04.657205+00:00"
-    },
-    {
-      "id": "result-564758",
-      "type": "score",
-      "title": "Celta 1 - 2 Villarreal",
-      "message": "⏱️ TERMINÉ\n\n⚽ CELTA 1 - 2 VILLARREAL\n\n✅ Victoire de Villarreal\n🏆 Primera Division · Journée 14\n\n#Football #PrimeraDivision",
-      "image": "cards/result-564758.png",
-      "date": "2026-11-30T02:14:08.981190+00:00"
-    },
     {
       "id": "result-567363",
       "type": "score",
@@ -2252,6 +2223,42 @@
       "link": "https://www.leparisien.fr/sports/basket/chez-les-spurs-de-victor-wembanyama-la-star-est-aussi-la-mascotte-qui-fait-rire-la-nba-lors-des-decisions-arbitrales-02-12-2026-JRT3Q3OHTFHVXJELMO5KSNXH34.php",
       "image": "cards/news-https___www_leparisien_fr_sports_basket_chez-les-spurs-de-victor-wembanyama.png",
       "date": "2026-12-04T03:05:17.497297+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/je-nen-ai-jamais-autant-bave-avant-doue-et-kvara-ils-ont-vecu-la-solitude-et-la-galere-dune-longue-blessure-02-12-2026-YIR67GWDXZFYHBUSDLRF724E74.php",
+      "type": "news",
+      "title": "« Tu te sens seul quand même, un peu exclu » : avant Doué et Kvara, ils ont vécu les mois de galère d’une longue blessure",
+      "message": "🚨 « Tu te sens seul quand même, un peu exclu » : avant Doué et Kvara, ils ont vécu les mois de galère d’une longue blessure\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/je-nen-ai-jamais-autant-bave-avant-doue-et-kvara-ils-ont-vecu-la-solitude-et-la-galere-dune-longue-blessure-02-12-2026-YIR67GWDXZFYHBUSDLRF724E74.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_je-nen-ai-jamais-autant-bave-avan.png",
+      "date": "2026-12-04T03:35:08.826363+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/yvelines-78/apres-ariane-cest-notre-2e-etoile-aux-mureaux-linsep-du-para-sport-sort-de-terre-03-12-2026-X7UGYN3QTJG4LAR2UK5SPG2DKM.php",
+      "type": "news",
+      "title": "« Après Ariane, c’est notre 2e étoile »… Aux Mureaux, l’Insep du para-sport sort de terre !",
+      "message": "🚨 « Après Ariane, c’est notre 2e étoile »… Aux Mureaux, l’Insep du para-sport sort de terre !\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/yvelines-78/apres-ariane-cest-notre-2e-etoile-aux-mureaux-linsep-du-para-sport-sort-de-terre-03-12-2026-X7UGYN3QTJG4LAR2UK5SPG2DKM.php",
+      "image": "cards/news-https___www_leparisien_fr_yvelines-78_apres-ariane-cest-notre-2e-etoile-aux.png",
+      "date": "2026-12-04T03:35:12.647898+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/il-ne-peut-pas-faire-ca-neymar-prend-la-defense-de-cristiano-ronaldo-et-denonce-les-mensonges-de-jorge-jesus-02-12-2026-UUDFBSQYKJHSBPZQCNDUCZJTTI.php",
+      "type": "news",
+      "title": "« Il ne peut pas faire ça » : Neymar prend la défense de Cristiano Ronaldo et dénonce les propos de Jorge Jesus",
+      "message": "🚨 « Il ne peut pas faire ça » : Neymar prend la défense de Cristiano Ronaldo et dénonce les propos de Jorge Jesus\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/il-ne-peut-pas-faire-ca-neymar-prend-la-defense-de-cristiano-ronaldo-et-denonce-les-mensonges-de-jorge-jesus-02-12-2026-UUDFBSQYKJHSBPZQCNDUCZJTTI.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_il-ne-peut-pas-faire-ca-neymar-pr.png",
+      "date": "2026-12-04T03:35:16.689306+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/tennis/les-blessures-se-sont-enchainees-les-mots-forts-de-lois-boisson-qui-se-confie-sur-sa-saison-la-plus-compliquee-02-12-2026-CROJOTYBI5CZRO6NBA3UMBICYU.php",
+      "type": "news",
+      "title": "« Les blessures se sont enchaînées » : les mots forts de Loïs Boisson qui se confie sur sa saison « la plus compliquée »",
+      "message": "🚨 « Les blessures se sont enchaînées » : les mots forts de Loïs Boisson qui se confie sur sa saison « la plus compliquée »\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/tennis/les-blessures-se-sont-enchainees-les-mots-forts-de-lois-boisson-qui-se-confie-sur-sa-saison-la-plus-compliquee-02-12-2026-CROJOTYBI5CZRO6NBA3UMBICYU.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_tennis_les-blessures-se-sont-enchainees-le.png",
+      "date": "2026-12-04T03:35:19.997562+00:00"
     }
   ],
   "feed_health": {
