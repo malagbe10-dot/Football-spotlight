@@ -2273,64 +2273,62 @@
     "https://www.lefigaro.fr/rss/figaro_sport.xml": {},
     "https://www.lemonde.fr/sport/rss_full.xml": {},
     "https://www.francetvinfo.fr/sports.rss": {},
-    "https://www.france24.com/fr/sports/rss": {
-      "fails": 1
-    },
+    "https://www.france24.com/fr/sports/rss": {},
     "https://www.rfi.fr/fr/sport/rss": {},
     "https://www.20minutes.fr/feeds/rss-sport.xml": {},
     "https://www.leparisien.fr/sports/rss.xml": {},
     "https://www.goal.com/feeds/fr/news": {
-      "fails": 43,
-      "next": "2026-12-04T15:14:59.489556+00:00"
+      "fails": 44,
+      "next": "2026-12-04T21:25:19.313751+00:00"
     },
     "https://www.actufoot.com/feed": {
-      "fails": 43,
-      "next": "2026-12-04T15:14:59.489556+00:00"
+      "fails": 44,
+      "next": "2026-12-04T21:25:19.313751+00:00"
     },
     "https://www.footsur7.fr/feed/": {
-      "fails": 43,
-      "next": "2026-12-04T15:14:59.489556+00:00"
+      "fails": 44,
+      "next": "2026-12-04T21:25:19.313751+00:00"
     },
     "https://www.mercato365.com/rss": {},
     "https://www.africatopsports.com/feed/": {},
     "https://www.afrik-foot.com/feed": {},
     "https://www.footafrica365.fr/feed": {
-      "fails": 43,
-      "next": "2026-12-04T15:14:59.489556+00:00"
+      "fails": 44,
+      "next": "2026-12-04T21:25:19.313751+00:00"
     },
     "https://www.bbc.com/afrique/sport/rss.xml": {
-      "fails": 43,
-      "next": "2026-12-04T15:14:59.489556+00:00"
+      "fails": 44,
+      "next": "2026-12-04T21:25:19.313751+00:00"
     },
     "https://www.goal.com/feeds/en/news": {
-      "fails": 43,
-      "next": "2026-12-04T15:14:59.489556+00:00"
+      "fails": 44,
+      "next": "2026-12-04T21:25:19.313751+00:00"
     },
     "https://www.fourfourtwo.com/feed": {
-      "fails": 43,
-      "next": "2026-12-04T15:14:59.489556+00:00"
+      "fails": 44,
+      "next": "2026-12-04T21:25:19.313751+00:00"
     },
     "https://www.independent.co.uk/sport/football/rss": {
-      "fails": 43,
-      "next": "2026-12-04T15:14:59.489556+00:00"
+      "fails": 44,
+      "next": "2026-12-04T21:25:19.313751+00:00"
     },
     "https://www.telegraph.co.uk/football/rss.xml": {},
     "https://www.cbssports.com/rss/headlines/soccer/": {},
     "https://talksport.com/football/feed/": {},
     "https://www.90min.com/posts.rss": {},
     "https://www.sport.es/es/rss/futbol/rss.xml": {
-      "fails": 43,
-      "next": "2026-12-04T15:14:59.489556+00:00"
+      "fails": 44,
+      "next": "2026-12-04T21:25:19.313751+00:00"
     },
     "https://www.gazzetta.it/rss/calcio.xml": {},
     "https://www.corrieredellosport.it/rss/calcio": {},
     "https://rss.kicker.de/news/aktuell": {
-      "fails": 43,
-      "next": "2026-12-04T15:14:59.489556+00:00"
+      "fails": 44,
+      "next": "2026-12-04T21:25:19.313751+00:00"
     },
     "https://www.record.pt/rss/futebol.xml": {
-      "fails": 43,
-      "next": "2026-12-04T15:14:59.489556+00:00"
+      "fails": 44,
+      "next": "2026-12-04T21:25:19.313751+00:00"
     }
   },
   "lineup_calls": {
@@ -2659,8 +2657,8 @@
   },
   "live_calls": {
     "date": "2026-12-04",
-    "n": 12,
-    "last": "2026-12-04T14:40:55.577316+00:00"
+    "n": 15,
+    "last": "2026-12-04T15:24:43.597270+00:00"
   },
   "live_fixtures": [
     1635641,
