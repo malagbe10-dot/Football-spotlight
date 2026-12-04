@@ -490,57 +490,15 @@
     "news-https://www.leparisien.fr/sports/football/psg/psg-opere-avec-succes-du-genou-droit-a-doha-desire-doue-va-debuter-sa-reeducation-30-11-2026-PE2V5QIFLVE3ZNGAXSRAXHB6QU.php",
     "news-https://www.leparisien.fr/sports/rugby/xv-de-france/on-est-tres-triste-pour-lui-louis-bielle-biarrey-une-premiere-blessure-grave-et-un-vrai-coup-darret-30-11-2026-NVR64HUOZREMRODXRZNQPGAUZU.php",
     "fdgoal-560662-0-1",
-    "fdgoal-560662-1-1"
+    "fdgoal-560662-1-1",
+    "fixtures-2026-12-04",
+    "news-https://www.leparisien.fr/sports/basket/je-ne-voulais-pas-quil-soit-banni-bouscule-par-un-fan-des-spurs-luka-doncic-demande-a-la-nba-quil-ne-soit-pas-sanctionne-01-12-2026-ZSFWLIJFUVAHRLIGWQUNMS2HDM.php",
+    "news-https://www.leparisien.fr/sports/natation/je-peux-ameliorer-pas-mal-de-choses-vers-un-marchand-record-sur-200m-4-nages-01-12-2026-DH3SCMFNMVAPBNK7YPS3ZJVEDE.php",
+    "news-https://www.leparisien.fr/yvelines-78/on-a-de-moins-en-moins-de-parents-aux-deplacements-dans-les-yvelines-la-precieuse-aide-a-la-pompe-pour-les-clubs-de-foot-01-12-2026-MQD5BTHHEJATXKZMSMQY4W6COI.php",
+    "news-https://www.leparisien.fr/sports/natation/il-a-envie-de-nager-vite-et-de-se-regaler-leon-marchand-enfin-une-premiere-couronne-en-petit-bassin-aux-mondiaux-de-pekin-01-12-2026-SKYQGHVL4BDMJPXCSQLD22TU2I.php",
+    "news-https://www.leparisien.fr/sports/football/une-polemique-qui-na-aucune-raison-detre-cesc-fabregas-oblige-de-sexpliquer-apres-ses-propos-sur-les-elections-legislatives-en-espagne-01-12-2026-3XYBHSRAKZHNZHLSIHOTYVMKL4.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-564764-1-2",
-      "type": "event",
-      "title": "Real Sociedad 1 - 2 Sevilla FC",
-      "message": "⚽ BUUUT ! Real Sociedad marque.\n\n📊 Real Sociedad 1 - 2 Sevilla FC\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564764-1-2.png",
-      "date": "2026-11-29T21:16:49.970559+00:00"
-    },
-    {
-      "id": "fdgoal-559615-1-2",
-      "type": "event",
-      "title": "Olympique Lyon 1 - 2 Monaco",
-      "message": "⚽ BUUUT ! Monaco marque.\n\n📊 Olympique Lyon 1 - 2 Monaco\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559615-1-2.png",
-      "date": "2026-11-29T21:24:13.697569+00:00"
-    },
-    {
-      "id": "fdgoal-558511-3-0",
-      "type": "event",
-      "title": "Como 1907 3 - 0 Juventus",
-      "message": "⚽ BUUUT ! Como 1907 marque.\n\n📊 Como 1907 3 - 0 Juventus\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558511-3-0.png",
-      "date": "2026-11-29T21:31:37.473682+00:00"
-    },
-    {
-      "id": "fdgoal-564764-1-3",
-      "type": "event",
-      "title": "Real Sociedad 1 - 3 Sevilla FC",
-      "message": "⚽ BUUUT ! Sevilla FC marque.\n\n📊 Real Sociedad 1 - 3 Sevilla FC\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564764-1-3.png",
-      "date": "2026-11-29T21:32:49.108064+00:00"
-    },
-    {
-      "id": "fdgoal-559615-2-2",
-      "type": "event",
-      "title": "Olympique Lyon 2 - 2 Monaco",
-      "message": "⚽ BUUUT ! Olympique Lyon marque.\n\n📊 Olympique Lyon 2 - 2 Monaco\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
-      "image": "cards/fdgoal-559615-2-2.png",
-      "date": "2026-11-29T21:44:01.432097+00:00"
-    },
-    {
-      "id": "fdgoal-564764-2-3",
-      "type": "event",
-      "title": "Real Sociedad 2 - 3 Sevilla FC",
-      "message": "⚽ BUUUT ! Real Sociedad marque.\n\n📊 Real Sociedad 2 - 3 Sevilla FC\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564764-2-3.png",
-      "date": "2026-11-29T22:00:27.792754+00:00"
-    },
     {
       "id": "fdgoal-564764-2-4",
       "type": "event",
@@ -2191,6 +2149,59 @@
       "message": "⚽ BUUUT ! Tottenham marque.\n\n📊 Tottenham 1 - 1 Fulham\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560662-1-1.png",
       "date": "2026-12-03T21:25:15.843185+00:00"
+    },
+    {
+      "id": "fixtures-2026-12-04",
+      "type": "fixtures",
+      "title": "Matchs du vendredi 4 décembre 2026",
+      "message": "📅 MATCHS DU JOUR – vendredi 4 décembre 2026\n\n🕒 19:00 – Telstar vs Groningen (Eredivisie)\n🕒 19:30 – Bayern vs SC Paderborn (Bundesliga)\n🕒 19:45 – Toulouse vs PSG (Ligue 1)\n🕒 19:45 – Bologna vs Roma (Serie A)\n🕒 20:00 – Sheffield Utd vs West Ham (Championship)\n🕒 20:00 – Alavés vs Espanyol (Primera Division)\n🕒 20:15 – Sporting CP vs Marítimo (Primeira Liga)\n\n🔥 Bon match à tous !\n\n#Football",
+      "image": "cards/fixtures-2026-12-04.png",
+      "date": "2026-12-04T00:19:41.072739+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/basket/je-ne-voulais-pas-quil-soit-banni-bouscule-par-un-fan-des-spurs-luka-doncic-demande-a-la-nba-quil-ne-soit-pas-sanctionne-01-12-2026-ZSFWLIJFUVAHRLIGWQUNMS2HDM.php",
+      "type": "news",
+      "title": "« Je ne voulais pas qu’il soit banni » : bousculé par un fan des Spurs, Luka Doncic demande à la NBA qu’il ne soit pas sanctionné",
+      "message": "🚨 « Je ne voulais pas qu’il soit banni » : bousculé par un fan des Spurs, Luka Doncic demande à la NBA qu’il ne soit pas sanctionné\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/basket/je-ne-voulais-pas-quil-soit-banni-bouscule-par-un-fan-des-spurs-luka-doncic-demande-a-la-nba-quil-ne-soit-pas-sanctionne-01-12-2026-ZSFWLIJFUVAHRLIGWQUNMS2HDM.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_basket_je-ne-voulais-pas-quil-soit-banni-b.png",
+      "date": "2026-12-04T00:19:44.652184+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/natation/je-peux-ameliorer-pas-mal-de-choses-vers-un-marchand-record-sur-200m-4-nages-01-12-2026-DH3SCMFNMVAPBNK7YPS3ZJVEDE.php",
+      "type": "news",
+      "title": "« Je peux améliorer pas mal de choses »: vers un Marchand record sur 200m 4 nages ?",
+      "message": "🚨 « Je peux améliorer pas mal de choses »: vers un Marchand record sur 200m 4 nages ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/natation/je-peux-ameliorer-pas-mal-de-choses-vers-un-marchand-record-sur-200m-4-nages-01-12-2026-DH3SCMFNMVAPBNK7YPS3ZJVEDE.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_natation_je-peux-ameliorer-pas-mal-de-chos.png",
+      "date": "2026-12-04T00:19:48.272345+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/yvelines-78/on-a-de-moins-en-moins-de-parents-aux-deplacements-dans-les-yvelines-la-precieuse-aide-a-la-pompe-pour-les-clubs-de-foot-01-12-2026-MQD5BTHHEJATXKZMSMQY4W6COI.php",
+      "type": "news",
+      "title": "« On a de moins en moins de parents aux déplacements » : dans les Yvelines, la précieuse aide à la pompe pour les clubs de foot",
+      "message": "🚨 « On a de moins en moins de parents aux déplacements » : dans les Yvelines, la précieuse aide à la pompe pour les clubs de foot\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/yvelines-78/on-a-de-moins-en-moins-de-parents-aux-deplacements-dans-les-yvelines-la-precieuse-aide-a-la-pompe-pour-les-clubs-de-foot-01-12-2026-MQD5BTHHEJATXKZMSMQY4W6COI.php",
+      "image": "cards/news-https___www_leparisien_fr_yvelines-78_on-a-de-moins-en-moins-de-parents-aux.png",
+      "date": "2026-12-04T00:19:52.027294+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/natation/il-a-envie-de-nager-vite-et-de-se-regaler-leon-marchand-enfin-une-premiere-couronne-en-petit-bassin-aux-mondiaux-de-pekin-01-12-2026-SKYQGHVL4BDMJPXCSQLD22TU2I.php",
+      "type": "news",
+      "title": "« Il a envie de nager vite et de se régaler » : Léon Marchand, enfin une première couronne en petit bassin aux Mondiaux de Pékin ?",
+      "message": "🚨 « Il a envie de nager vite et de se régaler » : Léon Marchand, enfin une première couronne en petit bassin aux Mondiaux de Pékin ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/natation/il-a-envie-de-nager-vite-et-de-se-regaler-leon-marchand-enfin-une-premiere-couronne-en-petit-bassin-aux-mondiaux-de-pekin-01-12-2026-SKYQGHVL4BDMJPXCSQLD22TU2I.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_natation_il-a-envie-de-nager-vite-et-de-se.png",
+      "date": "2026-12-04T00:19:55.549827+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/une-polemique-qui-na-aucune-raison-detre-cesc-fabregas-oblige-de-sexpliquer-apres-ses-propos-sur-les-elections-legislatives-en-espagne-01-12-2026-3XYBHSRAKZHNZHLSIHOTYVMKL4.php",
+      "type": "news",
+      "title": "« ​Une polémique qui n’a aucune raison d’être » : Cesc Fabregas obligé de s’expliquer après ses propos sur les élections législatives en Espagne",
+      "message": "🚨 « ​Une polémique qui n’a aucune raison d’être » : Cesc Fabregas obligé de s’expliquer après ses propos sur les élections législatives en Espagne\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/une-polemique-qui-na-aucune-raison-detre-cesc-fabregas-oblige-de-sexpliquer-apres-ses-propos-sur-les-elections-legislatives-en-espagne-01-12-2026-3XYBHSRAKZHNZHLSIHOTYVMKL4.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_une-polemique-qui-na-aucune-raiso.png",
+      "date": "2026-12-04T00:19:58.834459+00:00"
     }
   ],
   "feed_health": {
@@ -3801,5 +3812,6 @@
     }
   ],
   "apif_urgent": "2026-12-03T21:35:10.557873+00:00",
-  "_cap_logged": "2026-12-02"
+  "_cap_logged": "2026-12-02",
+  "_out_logged": true
 }
