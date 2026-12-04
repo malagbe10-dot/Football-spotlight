@@ -530,26 +530,11 @@
     "news-https://www.leparisien.fr/sports/football/je-nen-ai-jamais-autant-bave-avant-doue-et-kvara-ils-ont-vecu-la-solitude-et-la-galere-dune-longue-blessure-02-12-2026-YIR67GWDXZFYHBUSDLRF724E74.php",
     "news-https://www.leparisien.fr/yvelines-78/apres-ariane-cest-notre-2e-etoile-aux-mureaux-linsep-du-para-sport-sort-de-terre-03-12-2026-X7UGYN3QTJG4LAR2UK5SPG2DKM.php",
     "news-https://www.leparisien.fr/sports/football/il-ne-peut-pas-faire-ca-neymar-prend-la-defense-de-cristiano-ronaldo-et-denonce-les-mensonges-de-jorge-jesus-02-12-2026-UUDFBSQYKJHSBPZQCNDUCZJTTI.php",
-    "news-https://www.leparisien.fr/sports/tennis/les-blessures-se-sont-enchainees-les-mots-forts-de-lois-boisson-qui-se-confie-sur-sa-saison-la-plus-compliquee-02-12-2026-CROJOTYBI5CZRO6NBA3UMBICYU.php"
+    "news-https://www.leparisien.fr/sports/tennis/les-blessures-se-sont-enchainees-les-mots-forts-de-lois-boisson-qui-se-confie-sur-sa-saison-la-plus-compliquee-02-12-2026-CROJOTYBI5CZRO6NBA3UMBICYU.php",
+    "fdgoal-559609-0-1",
+    "fdgoal-564770-1-0"
   ],
   "history": [
-    {
-      "id": "result-567363",
-      "type": "score",
-      "title": "Gil Vicente 4 - 1 Estoril Praia",
-      "message": "⏱️ TERMINÉ\n\n⚽ GIL VICENTE 4 - 1 ESTORIL PRAIA\n\n✅ Victoire de Gil Vicente\n🏆 Primeira Liga · Journée 12\n\n#Football #PrimeiraLiga",
-      "image": "cards/result-567363.png",
-      "date": "2026-11-30T02:14:13.273437+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/direct-brest-paris-fc-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live-27-11-2026-Y5VCWP7C4BE5PBTP7Y6OWYYRDI.php",
-      "type": "news",
-      "title": "Brest-Paris FC (1-0) : revivez la défaite des Parisiens, qui manquent l'occasion de s'emparer de la première place du PSG",
-      "message": "🚨 Brest-Paris FC (1-0) : revivez la défaite des Parisiens, qui manquent l'occasion de s'emparer de la première place du PSG\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-1/direct-brest-paris-fc-suivez-le-match-de-la-12e-journee-de-ligue-1-en-live-27-11-2026-Y5VCWP7C4BE5PBTP7Y6OWYYRDI.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_direct-brest-paris-fc-sui.png",
-      "date": "2026-11-30T02:14:17.407459+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/psg/il-va-battre-tous-les-records-warren-zaire-emery-200-matchs-au-psg-a-20-ans-lhistoire-dun-phenomene-de-precocite-27-11-2026-DVSANCIYBZHSBOGEWPZKLSLCEU.php",
       "type": "news",
@@ -2259,6 +2244,22 @@
       "link": "https://www.leparisien.fr/sports/tennis/les-blessures-se-sont-enchainees-les-mots-forts-de-lois-boisson-qui-se-confie-sur-sa-saison-la-plus-compliquee-02-12-2026-CROJOTYBI5CZRO6NBA3UMBICYU.php",
       "image": "cards/news-https___www_leparisien_fr_sports_tennis_les-blessures-se-sont-enchainees-le.png",
       "date": "2026-12-04T03:35:19.997562+00:00"
+    },
+    {
+      "id": "fdgoal-559609-0-1",
+      "type": "event",
+      "title": "Toulouse 0 - 1 PSG",
+      "message": "⚽ BUUUT ! PSG marque.\n\n📊 Toulouse 0 - 1 PSG\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559609-0-1.png",
+      "date": "2026-12-04T20:05:56.635420+00:00"
+    },
+    {
+      "id": "fdgoal-564770-1-0",
+      "type": "event",
+      "title": "Alavés 1 - 0 Espanyol",
+      "message": "⚽ BUUUT ! Alavés marque.\n\n📊 Alavés 1 - 0 Espanyol\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564770-1-0.png",
+      "date": "2026-12-04T20:17:44.598288+00:00"
     }
   ],
   "feed_health": {
@@ -2656,17 +2657,21 @@
     ],
     "559609": [
       0,
-      0
+      1
     ],
     "558502": [
       0,
+      0
+    ],
+    "564770": [
+      1,
       0
     ]
   },
   "live_calls": {
     "date": "2026-12-04",
-    "n": 34,
-    "last": "2026-12-04T20:02:13.135247+00:00"
+    "n": 42,
+    "last": "2026-12-04T20:17:39.935207+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3874,8 +3879,18 @@
       "h": "Tottenham",
       "a": "Fulham",
       "n": 2
+    },
+    {
+      "h": "Toulouse",
+      "a": "PSG",
+      "n": 1
+    },
+    {
+      "h": "Alavés",
+      "a": "Espanyol",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-12-03T21:35:10.557873+00:00",
+  "apif_urgent": "2026-12-04T20:27:39.935164+00:00",
   "_cap_logged": "2026-12-02"
 }
