@@ -535,18 +535,10 @@
     "fdgoal-564770-1-0",
     "fdgoal-559609-0-2",
     "fdgoal-558502-1-0",
-    "fdgoal-564770-1-1"
+    "fdgoal-564770-1-1",
+    "fdgoal-564770-1-2"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/basket/basket-sans-wembanyama-lequipe-de-france-se-qualifie-pour-la-coupe-du-monde-2027-27-11-2026-4FWBBBDQEVGNVGXZDUPEHMIQUM.php",
-      "type": "news",
-      "title": "Basket : sans Wembanyama, l’équipe de France se qualifie pour la Coupe du monde 2027",
-      "message": "🚨 Basket : sans Wembanyama, l’équipe de France se qualifie pour la Coupe du monde 2027\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/basket/basket-sans-wembanyama-lequipe-de-france-se-qualifie-pour-la-coupe-du-monde-2027-27-11-2026-4FWBBBDQEVGNVGXZDUPEHMIQUM.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_basket_basket-sans-wembanyama-lequipe-de-f.png",
-      "date": "2026-11-30T02:44:18.360257+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/un-derby-du-93-comme-affiche-pour-une-super-fete-le-programme-du-8e-tour-de-la-coupe-de-la-france-en-ile-de-france-27-11-2026-THTO5VOAIZGHDDQZ5MLFNJHQQQ.php",
       "type": "news",
@@ -2262,6 +2254,14 @@
       "message": "⚽ BUUUT ! Espanyol marque.\n\n📊 Alavés 1 - 1 Espanyol\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
       "image": "cards/fdgoal-564770-1-1.png",
       "date": "2026-12-04T20:50:45.740509+00:00"
+    },
+    {
+      "id": "fdgoal-564770-1-2",
+      "type": "event",
+      "title": "Alavés 1 - 2 Espanyol",
+      "message": "⚽ BUUUT ! Espanyol marque.\n\n📊 Alavés 1 - 2 Espanyol\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564770-1-2.png",
+      "date": "2026-12-04T20:51:59.015387+00:00"
     }
   ],
   "feed_health": {
@@ -2676,8 +2676,8 @@
   },
   "live_calls": {
     "date": "2026-12-04",
-    "n": 59,
-    "last": "2026-12-04T20:50:41.300867+00:00"
+    "n": 66,
+    "last": "2026-12-04T21:01:52.967608+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3910,8 +3910,13 @@
       "h": "Alavés",
       "a": "Espanyol",
       "n": 2
+    },
+    {
+      "h": "Alavés",
+      "a": "Espanyol",
+      "n": 3
     }
   ],
-  "apif_urgent": "2026-12-04T21:00:41.300823+00:00",
+  "apif_urgent": "2026-12-04T21:01:54.122350+00:00",
   "_cap_logged": "2026-12-02"
 }
