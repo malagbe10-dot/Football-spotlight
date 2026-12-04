@@ -502,59 +502,15 @@
     "news-https://www.leparisien.fr/sports/rugby/rebienvenue-a-la-maison-douze-ans-apres-son-depart-le-rugbyman-charles-ollivon-de-retour-a-bayonne-en-2027-01-12-2026-6LJLOCX6BVAO3GPUW77EPBAUSI.php",
     "news-https://www.leparisien.fr/sports/football/psg/direct-parc-des-princes-negociations-entre-le-psg-et-la-ville-de-paris-projet-dagrandissement-demenagement-posez-nous-vos-questions-01-12-2026-4UHCUDHTFVDHVBOHBJVSIH7IPM.php",
     "news-https://www.leparisien.fr/sports/football/psg/ne-lachez-pas-les-cours-les-precieux-conseils-de-mamadou-sakho-et-laure-boulleau-aux-titis-du-psg-01-12-2026-FM7Q5VRFDRC4VFLCT7YGJNGYMA.php",
-    "news-https://www.leparisien.fr/sports/natation/sur-le-plot-jai-les-jambes-qui-dansent-le-twist-alain-bernard-revit-ses-folles-emotions-au-cube-deau-de-pekin-01-12-2026-5DLDHOVB5NFK3MNGLZZLPO7OOE.php"
+    "news-https://www.leparisien.fr/sports/natation/sur-le-plot-jai-les-jambes-qui-dansent-le-twist-alain-bernard-revit-ses-folles-emotions-au-cube-deau-de-pekin-01-12-2026-5DLDHOVB5NFK3MNGLZZLPO7OOE.php",
+    "news-https://www.leparisien.fr/sports/direct-mondiaux-de-natation-suivez-la-finale-du-200-m-quatre-nages-avec-leon-marchand-au-depart-01-12-2026-W43GLPIPVJF67MDTKOBAGKZJI4.php",
+    "news-https://www.leparisien.fr/sports/basket/un-grand-honneur-jusqua-ce-que-tu-te-pointes-refuser-la-visite-a-la-maison-blanche-symbole-de-lopposition-de-la-nba-a-donald-trump-01-12-2026-Z3ZRQAKOLFBTLGWZELMH7HTNC4.php",
+    "news-https://www.leparisien.fr/sports/natation/mondiaux-de-natation-en-petit-bassin-leon-marchand-explose-son-propre-record-du-monde-sur-200-m-quatre-nages-01-12-2026-WNTO4IU5MZGSNNLACD5C4QW6QM.php",
+    "news-https://www.leparisien.fr/sports/football/lespagne-a-demande-du-changement-le-football-espagnol-divise-apres-la-victoire-de-la-droite-et-lextreme-droite-aux-legislatives-01-12-2026-OVYOHC5RRZBTTMZFHDNT6H3GJM.php",
+    "news-https://www.leparisien.fr/sports/rugby/rugby-cinq-francais-dans-le-xv-de-lannee-apres-le-titre-des-bleus-lors-du-championnat-des-nations-01-12-2026-2JDJZMWNRRDTNCRJQ72EK5T3UY.php",
+    "news-https://www.leparisien.fr/sports/un-casting-de-reve-et-un-format-inedit-a-laccor-arena-de-paris-un-concours-equestre-calque-sur-un-grand-prix-de-f1-01-12-2026-IOL25TSIXFDSDLYQRGBJI3BF7U.php"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/biathlon/biathlon-premier-podium-de-la-saison-pour-julia-simon-3e-de-lindividuel-en-finlande-27-11-2026-KHJRHVZKTNATHIUO7G37Q2JA5M.php",
-      "type": "news",
-      "title": "Biathlon : premier podium de la saison pour Julia Simon, 3e de l’individuel en Finlande",
-      "message": "🚨 Biathlon : premier podium de la saison pour Julia Simon, 3e de l’individuel en Finlande\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/biathlon/biathlon-premier-podium-de-la-saison-pour-julia-simon-3e-de-lindividuel-en-finlande-27-11-2026-KHJRHVZKTNATHIUO7G37Q2JA5M.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_biathlon_biathlon-premier-podium-de-la-sai.png",
-      "date": "2026-11-30T00:04:11.880874+00:00"
-    },
-    {
-      "id": "result-561976",
-      "type": "score",
-      "title": "Swansea 3 - 0 Cardiff",
-      "message": "⏱️ TERMINÉ\n\n⚽ SWANSEA 3 - 0 CARDIFF\n\n✅ Victoire de Swansea\n🏆 Championship · Journée 18\n\n#Football #Championship",
-      "image": "cards/result-561976.png",
-      "date": "2026-11-30T00:33:50.790711+00:00"
-    },
-    {
-      "id": "result-560656",
-      "type": "score",
-      "title": "Everton 1 - 1 Liverpool",
-      "message": "⏱️ TERMINÉ\n\n⚽ EVERTON 1 - 1 LIVERPOOL\n\n🤝 Match nul\n🏆 Premier League · Journée 12\n\n#Football #PremierLeague",
-      "image": "cards/result-560656.png",
-      "date": "2026-11-30T00:34:03.937746+00:00"
-    },
-    {
-      "id": "result-564761",
-      "type": "score",
-      "title": "Valencia 1 - 1 Osasuna",
-      "message": "⏱️ TERMINÉ\n\n⚽ VALENCIA 1 - 1 OSASUNA\n\n🤝 Match nul\n🏆 Primera Division · Journée 14\n\n#Football #PrimeraDivision",
-      "image": "cards/result-564761.png",
-      "date": "2026-11-30T00:34:07.312418+00:00"
-    },
-    {
-      "id": "result-558821",
-      "type": "score",
-      "title": "Sittard 1 - 2 Heerenveen",
-      "message": "⏱️ TERMINÉ\n\n⚽ SITTARD 1 - 2 HEERENVEEN\n\n✅ Victoire de Heerenveen\n🏆 Eredivisie · Journée 14\n\n#Football #Eredivisie",
-      "image": "cards/result-558821.png",
-      "date": "2026-11-30T00:34:11.185761+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/il-nest-pas-atteint-par-la-schizophrenie-lepouse-de-tyson-fury-revient-sur-ses-propos-malgre-les-symptomes-du-boxeur-27-11-2026-NLYXHBN5HBF3LPYGZBTK4OZ4EU.php",
-      "type": "news",
-      "title": "« Il n’est pas atteint par la schizophrénie » : l’épouse de Tyson Fury revient sur ses propos malgré les « symptômes » du boxeur",
-      "message": "🚨 « Il n’est pas atteint par la schizophrénie » : l’épouse de Tyson Fury revient sur ses propos malgré les « symptômes » du boxeur\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/il-nest-pas-atteint-par-la-schizophrenie-lepouse-de-tyson-fury-revient-sur-ses-propos-malgre-les-symptomes-du-boxeur-27-11-2026-NLYXHBN5HBF3LPYGZBTK4OZ4EU.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_il-nest-pas-atteint-par-la-schizophrenie-l.png",
-      "date": "2026-11-30T00:34:14.903261+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/besoin-davoir-une-vie-privee-antoine-dupont-et-iris-mittenaere-un-couple-a-la-discretion-revendiquee-27-11-2026-JG46YHI3HJBUHAPTMEV6OHWLWY.php",
       "type": "news",
@@ -2212,6 +2168,60 @@
       "link": "https://www.leparisien.fr/sports/natation/sur-le-plot-jai-les-jambes-qui-dansent-le-twist-alain-bernard-revit-ses-folles-emotions-au-cube-deau-de-pekin-01-12-2026-5DLDHOVB5NFK3MNGLZZLPO7OOE.php",
       "image": "cards/news-https___www_leparisien_fr_sports_natation_sur-le-plot-jai-les-jambes-qui-da.png",
       "date": "2026-12-04T00:49:55.738918+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/direct-mondiaux-de-natation-suivez-la-finale-du-200-m-quatre-nages-avec-leon-marchand-au-depart-01-12-2026-W43GLPIPVJF67MDTKOBAGKZJI4.php",
+      "type": "news",
+      "title": "Mondiaux en petit bassin : le résumé de la journée des Français, avec le titre et le record du monde de Léon Marchand",
+      "message": "🚨 Mondiaux en petit bassin : le résumé de la journée des Français, avec le titre et le record du monde de Léon Marchand\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/direct-mondiaux-de-natation-suivez-la-finale-du-200-m-quatre-nages-avec-leon-marchand-au-depart-01-12-2026-W43GLPIPVJF67MDTKOBAGKZJI4.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_direct-mondiaux-de-natation-suivez-la-fina.png",
+      "date": "2026-12-04T01:19:46.286302+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/basket/un-grand-honneur-jusqua-ce-que-tu-te-pointes-refuser-la-visite-a-la-maison-blanche-symbole-de-lopposition-de-la-nba-a-donald-trump-01-12-2026-Z3ZRQAKOLFBTLGWZELMH7HTNC4.php",
+      "type": "news",
+      "title": "« Un grand honneur jusqu’à ce que tu te pointes » : refuser l’invitation à la Maison-Blanche, symbole de l’opposition de la NBA à Donald Trump",
+      "message": "🚨 « Un grand honneur jusqu’à ce que tu te pointes » : refuser l’invitation à la Maison-Blanche, symbole de l’opposition de la NBA à Donald Trump\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/basket/un-grand-honneur-jusqua-ce-que-tu-te-pointes-refuser-la-visite-a-la-maison-blanche-symbole-de-lopposition-de-la-nba-a-donald-trump-01-12-2026-Z3ZRQAKOLFBTLGWZELMH7HTNC4.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_basket_un-grand-honneur-jusqua-ce-que-tu-t.png",
+      "date": "2026-12-04T01:19:49.986296+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/natation/mondiaux-de-natation-en-petit-bassin-leon-marchand-explose-son-propre-record-du-monde-sur-200-m-quatre-nages-01-12-2026-WNTO4IU5MZGSNNLACD5C4QW6QM.php",
+      "type": "news",
+      "title": "« C’est complètement fou » : Léon Marchand explose son propre record du monde sur 200 m quatre nages aux mondiaux en petit bassin",
+      "message": "🚨 « C’est complètement fou » : Léon Marchand explose son propre record du monde sur 200 m quatre nages aux mondiaux en petit bassin\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/natation/mondiaux-de-natation-en-petit-bassin-leon-marchand-explose-son-propre-record-du-monde-sur-200-m-quatre-nages-01-12-2026-WNTO4IU5MZGSNNLACD5C4QW6QM.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_natation_mondiaux-de-natation-en-petit-bas.png",
+      "date": "2026-12-04T01:19:53.200068+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/lespagne-a-demande-du-changement-le-football-espagnol-divise-apres-la-victoire-de-la-droite-et-lextreme-droite-aux-legislatives-01-12-2026-OVYOHC5RRZBTTMZFHDNT6H3GJM.php",
+      "type": "news",
+      "title": "« L’Espagne a demandé du changement » : le football espagnol divisé après la victoire de la droite et l’extrême droite aux législatives",
+      "message": "🚨 « L’Espagne a demandé du changement » : le football espagnol divisé après la victoire de la droite et l’extrême droite aux législatives\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/lespagne-a-demande-du-changement-le-football-espagnol-divise-apres-la-victoire-de-la-droite-et-lextreme-droite-aux-legislatives-01-12-2026-OVYOHC5RRZBTTMZFHDNT6H3GJM.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_lespagne-a-demande-du-changement-.png",
+      "date": "2026-12-04T01:19:56.644730+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/rugby/rugby-cinq-francais-dans-le-xv-de-lannee-apres-le-titre-des-bleus-lors-du-championnat-des-nations-01-12-2026-2JDJZMWNRRDTNCRJQ72EK5T3UY.php",
+      "type": "news",
+      "title": "Rugby : cinq Français dans le XV de l’année après le titre des Bleus lors du Championnat des nations",
+      "message": "🚨 Rugby : cinq Français dans le XV de l’année après le titre des Bleus lors du Championnat des nations\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/rugby/rugby-cinq-francais-dans-le-xv-de-lannee-apres-le-titre-des-bleus-lors-du-championnat-des-nations-01-12-2026-2JDJZMWNRRDTNCRJQ72EK5T3UY.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_rugby_rugby-cinq-francais-dans-le-xv-de-la.png",
+      "date": "2026-12-04T01:20:00.053181+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/un-casting-de-reve-et-un-format-inedit-a-laccor-arena-de-paris-un-concours-equestre-calque-sur-un-grand-prix-de-f1-01-12-2026-IOL25TSIXFDSDLYQRGBJI3BF7U.php",
+      "type": "news",
+      "title": "Un casting de rêve et un format inédit : à l’Accor Arena de Paris, un concours équestre calqué sur un Grand Prix de F1",
+      "message": "🚨 Un casting de rêve et un format inédit : à l’Accor Arena de Paris, un concours équestre calqué sur un Grand Prix de F1\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/un-casting-de-reve-et-un-format-inedit-a-laccor-arena-de-paris-un-concours-equestre-calque-sur-un-grand-prix-de-f1-01-12-2026-IOL25TSIXFDSDLYQRGBJI3BF7U.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_un-casting-de-reve-et-un-format-inedit-a-l.png",
+      "date": "2026-12-04T01:20:03.806375+00:00"
     }
   ],
   "feed_health": {
