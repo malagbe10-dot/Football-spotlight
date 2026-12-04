@@ -514,59 +514,15 @@
     "news-https://www.leparisien.fr/sports/natation/championnats-du-monde-de-natation-en-petit-bassin-combien-le-record-du-monde-de-leon-marchand-lui-a-t-il-rapporte-01-12-2026-3MPZIOAI3ZEMFM2T3STWBTBZPE.php",
     "news-https://www.leparisien.fr/sports/natation/lhomme-se-rapproche-petit-a-petit-du-dauphin-pourquoi-les-records-du-monde-pleuvent-aux-championnats-du-monde-de-natation-01-12-2026-AZJO63GGUVFEXP7X764LFSEDOY.php",
     "news-https://www.leparisien.fr/sports/football/ligue-1/stade-rennais-thymeo-hanyurwimana-ferreira-cruz-14-ans-signe-son-premier-contrat-professionnel-01-12-2026-4RWW3P3BZ5CIVBLRYJ6ND3EPJU.php",
-    "news-https://www.leparisien.fr/sports/natation/jen-suis-reste-bouche-bee-leon-marchand-deja-un-record-du-monde-et-la-promesse-dune-semaine-en-levitation-a-pekin-01-12-2026-RQ4OQ5NT3NCSZHC5URYN7UA724.php"
+    "news-https://www.leparisien.fr/sports/natation/jen-suis-reste-bouche-bee-leon-marchand-deja-un-record-du-monde-et-la-promesse-dune-semaine-en-levitation-a-pekin-01-12-2026-RQ4OQ5NT3NCSZHC5URYN7UA724.php",
+    "news-https://www.leparisien.fr/sports/running/il-na-rien-vu-venir-quest-ce-que-la-rhabdomyolyse-le-syndrome-qui-a-cause-le-deces-dun-jeune-americain-a-la-fin-dun-marathon-01-12-2026-DJOLC465ORALDMZA2TNXL7X2NY.php",
+    "news-https://www.leparisien.fr/sports/football/il-ne-sest-rien-passe-de-grave-satisfait-de-la-reaction-de-rayan-cherki-le-coach-de-manchester-city-maintient-la-pression-01-12-2026-AHPBAEB52NCRNDWKTEMDQY3JSA.php",
+    "news-https://www.leparisien.fr/sports/football/equipe-de-france/le-retour-dhugo-ekitike-a-liverpool-reporte-huit-mois-apres-sa-rupture-du-tendon-dachille-droit-01-12-2026-VONL3F6RAFH4JDJAA5BTFRLGYU.php",
+    "news-https://www.leparisien.fr/sports/cyclisme/tour-des-flandres-lourde-amende-pour-evenepoel-et-des-coureurs-qui-avaient-franchi-un-passage-a-niveau-ferme-01-12-2026-64Z33PBNVRAH7D3WOXA7TBG2F4.php",
+    "news-https://www.leparisien.fr/sports/football/ils-nous-doivent-encore-beaucoup-le-coach-darsenal-sestime-toujours-lese-malgre-la-polemique-arbitrale-contre-manchester-city-01-12-2026-2PKXMOBAHNHFHI2GKPWDGACXVE.php",
+    "news-https://www.leparisien.fr/sports/football/equipe-de-france/coupe-du-monde-u17-les-bleuets-sen-sortent-contre-louganda-et-rejoignent-la-serbie-en-huitiemes-de-finale-01-12-2026-VCCT7GPYKJHJJGEPQKCP6ZBEPI.php"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/psg/psg-lorient-la-composition-probable-eds-parisiens-avec-le-retour-de-marquinhos-derriere-et-de-dembele-en-pointe-27-11-2026-BXZCQWDLBJFOBFBL6PKPOZ745U.php",
-      "type": "news",
-      "title": "PSG - Lorient : la composition probable des Parisiens avec le retour de Marquinhos derrière et de Dembélé en pointe",
-      "message": "🚨 PSG - Lorient : la composition probable des Parisiens avec le retour de Marquinhos derrière et de Dembélé en pointe\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/psg/psg-lorient-la-composition-probable-eds-parisiens-avec-le-retour-de-marquinhos-derriere-et-de-dembele-en-pointe-27-11-2026-BXZCQWDLBJFOBFBL6PKPOZ745U.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_psg_psg-lorient-la-composition-pr.png",
-      "date": "2026-11-30T01:04:13.678499+00:00"
-    },
-    {
-      "id": "result-560659",
-      "type": "score",
-      "title": "Brighton Hove 0 - 1 Newcastle",
-      "message": "⏱️ TERMINÉ\n\n⚽ BRIGHTON HOVE 0 - 1 NEWCASTLE\n\n✅ Victoire de Newcastle\n🏆 Premier League · Journée 12\n\n#Football #PremierLeague",
-      "image": "cards/result-560659.png",
-      "date": "2026-11-30T01:34:05.193518+00:00"
-    },
-    {
-      "id": "result-560660",
-      "type": "score",
-      "title": "Sunderland 0 - 2 Tottenham",
-      "message": "⏱️ TERMINÉ\n\n⚽ SUNDERLAND 0 - 2 TOTTENHAM\n\n✅ Victoire de Tottenham\n🏆 Premier League · Journée 12\n\n#Football #PremierLeague",
-      "image": "cards/result-560660.png",
-      "date": "2026-11-30T01:34:08.810004+00:00"
-    },
-    {
-      "id": "result-560657",
-      "type": "score",
-      "title": "Fulham 1 - 2 Bournemouth",
-      "message": "⏱️ TERMINÉ\n\n⚽ FULHAM 1 - 2 BOURNEMOUTH\n\n✅ Victoire de Bournemouth\n🏆 Premier League · Journée 12\n\n#Football #PremierLeague",
-      "image": "cards/result-560657.png",
-      "date": "2026-11-30T01:34:12.780931+00:00"
-    },
-    {
-      "id": "result-565873",
-      "type": "score",
-      "title": "Freiburg 2 - 2 RB Leipzig",
-      "message": "⏱️ TERMINÉ\n\n⚽ FREIBURG 2 - 2 RB LEIPZIG\n\n🤝 Match nul\n🏆 Bundesliga · Journée 11\n\n#Football #Bundesliga",
-      "image": "cards/result-565873.png",
-      "date": "2026-11-30T01:34:16.328585+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/je-commence-a-ressentir-la-peur-marc-marquez-revele-lune-des-raisons-inquietantes-pour-lesquelles-il-a-pris-sa-retraite-surprise-en-motogp-27-11-2026-OHDXM3YPP5AOJPC6LHFQOCXEXQ.php",
-      "type": "news",
-      "title": "« Je commence à ressentir la peur » : Marc Marquez révèle l’une des raisons inquiétantes pour lesquelles il a pris sa retraite surprise en MotoGP",
-      "message": "🚨 « Je commence à ressentir la peur » : Marc Marquez révèle l’une des raisons inquiétantes pour lesquelles il a pris sa retraite surprise en MotoGP\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/je-commence-a-ressentir-la-peur-marc-marquez-revele-lune-des-raisons-inquietantes-pour-lesquelles-il-a-pris-sa-retraite-surprise-en-motogp-27-11-2026-OHDXM3YPP5AOJPC6LHFQOCXEXQ.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_je-commence-a-ressentir-la-peur-marc-marqu.png",
-      "date": "2026-11-30T01:34:19.093910+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/running/cross-du-figaro-2026-participation-parcours-programme-tous-savoir-sur-la-54e-edition-27-11-2026-J5F5G7BOKJA5RDP5ZYX2H5H3GY.php",
       "type": "news",
@@ -2232,6 +2188,60 @@
       "link": "https://www.leparisien.fr/sports/natation/jen-suis-reste-bouche-bee-leon-marchand-deja-un-record-du-monde-et-la-promesse-dune-semaine-en-levitation-a-pekin-01-12-2026-RQ4OQ5NT3NCSZHC5URYN7UA724.php",
       "image": "cards/news-https___www_leparisien_fr_sports_natation_jen-suis-reste-bouche-bee-leon-ma.png",
       "date": "2026-12-04T02:05:09.726254+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/running/il-na-rien-vu-venir-quest-ce-que-la-rhabdomyolyse-le-syndrome-qui-a-cause-le-deces-dun-jeune-americain-a-la-fin-dun-marathon-01-12-2026-DJOLC465ORALDMZA2TNXL7X2NY.php",
+      "type": "news",
+      "title": "« Il n’a rien vu venir » : qu’est-ce que la rhabdomyolyse, le syndrome qui a causé le décès d’un jeune Américain à la fin d’un marathon ?",
+      "message": "🚨 « Il n’a rien vu venir » : qu’est-ce que la rhabdomyolyse, le syndrome qui a causé le décès d’un jeune Américain à la fin d’un marathon ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/running/il-na-rien-vu-venir-quest-ce-que-la-rhabdomyolyse-le-syndrome-qui-a-cause-le-deces-dun-jeune-americain-a-la-fin-dun-marathon-01-12-2026-DJOLC465ORALDMZA2TNXL7X2NY.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_running_il-na-rien-vu-venir-quest-ce-que-l.png",
+      "date": "2026-12-04T02:34:48.356219+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/il-ne-sest-rien-passe-de-grave-satisfait-de-la-reaction-de-rayan-cherki-le-coach-de-manchester-city-maintient-la-pression-01-12-2026-AHPBAEB52NCRNDWKTEMDQY3JSA.php",
+      "type": "news",
+      "title": "« Il ne s’est rien passé de grave » : satisfait de la réaction de Rayan Cherki, le coach de Manchester City maintient la pression",
+      "message": "🚨 « Il ne s’est rien passé de grave » : satisfait de la réaction de Rayan Cherki, le coach de Manchester City maintient la pression\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/il-ne-sest-rien-passe-de-grave-satisfait-de-la-reaction-de-rayan-cherki-le-coach-de-manchester-city-maintient-la-pression-01-12-2026-AHPBAEB52NCRNDWKTEMDQY3JSA.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_il-ne-sest-rien-passe-de-grave-sa.png",
+      "date": "2026-12-04T02:34:51.655210+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/equipe-de-france/le-retour-dhugo-ekitike-a-liverpool-reporte-huit-mois-apres-sa-rupture-du-tendon-dachille-droit-01-12-2026-VONL3F6RAFH4JDJAA5BTFRLGYU.php",
+      "type": "news",
+      "title": "Le retour d’Hugo Ekitike à Liverpool reporté, huit mois après sa rupture du tendon d’Achille droit",
+      "message": "🚨 Le retour d’Hugo Ekitike à Liverpool reporté, huit mois après sa rupture du tendon d’Achille droit\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/equipe-de-france/le-retour-dhugo-ekitike-a-liverpool-reporte-huit-mois-apres-sa-rupture-du-tendon-dachille-droit-01-12-2026-VONL3F6RAFH4JDJAA5BTFRLGYU.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_equipe-de-france_le-retour-dhugo-.png",
+      "date": "2026-12-04T02:34:55.409927+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/cyclisme/tour-des-flandres-lourde-amende-pour-evenepoel-et-des-coureurs-qui-avaient-franchi-un-passage-a-niveau-ferme-01-12-2026-64Z33PBNVRAH7D3WOXA7TBG2F4.php",
+      "type": "news",
+      "title": "Tour des Flandres : lourde amende pour Evenepoel et des coureurs qui avaient franchi un passage à niveau fermé",
+      "message": "🚨 Tour des Flandres : lourde amende pour Evenepoel et des coureurs qui avaient franchi un passage à niveau fermé\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/cyclisme/tour-des-flandres-lourde-amende-pour-evenepoel-et-des-coureurs-qui-avaient-franchi-un-passage-a-niveau-ferme-01-12-2026-64Z33PBNVRAH7D3WOXA7TBG2F4.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_cyclisme_tour-des-flandres-lourde-amende-p.png",
+      "date": "2026-12-04T02:34:59.004962+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/ils-nous-doivent-encore-beaucoup-le-coach-darsenal-sestime-toujours-lese-malgre-la-polemique-arbitrale-contre-manchester-city-01-12-2026-2PKXMOBAHNHFHI2GKPWDGACXVE.php",
+      "type": "news",
+      "title": "« Ils nous doivent encore beaucoup » : le coach d’Arsenal s’estime toujours lésé, malgré la polémique arbitrale contre Manchester City",
+      "message": "🚨 « Ils nous doivent encore beaucoup » : le coach d’Arsenal s’estime toujours lésé, malgré la polémique arbitrale contre Manchester City\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/ils-nous-doivent-encore-beaucoup-le-coach-darsenal-sestime-toujours-lese-malgre-la-polemique-arbitrale-contre-manchester-city-01-12-2026-2PKXMOBAHNHFHI2GKPWDGACXVE.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_ils-nous-doivent-encore-beaucoup-.png",
+      "date": "2026-12-04T02:35:02.980635+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/equipe-de-france/coupe-du-monde-u17-les-bleuets-sen-sortent-contre-louganda-et-rejoignent-la-serbie-en-huitiemes-de-finale-01-12-2026-VCCT7GPYKJHJJGEPQKCP6ZBEPI.php",
+      "type": "news",
+      "title": "Coupe du monde U17 : les Bleuets s’en sortent contre l’Ouganda et rejoignent la Serbie en huitièmes de finale",
+      "message": "🚨 Coupe du monde U17 : les Bleuets s’en sortent contre l’Ouganda et rejoignent la Serbie en huitièmes de finale\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/equipe-de-france/coupe-du-monde-u17-les-bleuets-sen-sortent-contre-louganda-et-rejoignent-la-serbie-en-huitiemes-de-finale-01-12-2026-VCCT7GPYKJHJJGEPQKCP6ZBEPI.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_equipe-de-france_coupe-du-monde-u.png",
+      "date": "2026-12-04T02:35:07.026539+00:00"
     }
   ],
   "feed_health": {
