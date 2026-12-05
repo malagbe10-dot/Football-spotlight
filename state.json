@@ -543,59 +543,15 @@
     "result-565882",
     "result-558502",
     "news-https://www.leparisien.fr/sports/football/bain-de-foule-et-madjer-ribery-pires-et-payet-enflamment-un-quartier-populaire-de-dakar-02-12-2026-CHLWMWKVRBD7TDK7AQL5A3QLAM.php",
-    "news-https://www.leparisien.fr/sports/mma/sekihara-sest-battu-jusqua-son-dernier-souffle-trois-semaines-apres-un-ko-un-combattant-japonais-de-33-ans-decede-de-ses-blessures-02-12-2026-ES42FSQ6GRHE7GAFGBQQMZYOA4.php"
+    "news-https://www.leparisien.fr/sports/mma/sekihara-sest-battu-jusqua-son-dernier-souffle-trois-semaines-apres-un-ko-un-combattant-japonais-de-33-ans-decede-de-ses-blessures-02-12-2026-ES42FSQ6GRHE7GAFGBQQMZYOA4.php",
+    "result-559609",
+    "result-561979",
+    "result-564770",
+    "result-567365",
+    "news-https://www.leparisien.fr/sports/football/ligue-1/ol-om-les-supporters-marseillais-interdits-de-deplacements-pour-le-choc-de-ligue-1-02-12-2026-4HB7M7AOOZHYNFI6CLDJPAJMJU.php",
+    "news-https://www.leparisien.fr/sports/football/coupe-de-france-la-programmation-complete-des-32es-avec-le-jour-lheure-et-la-chaine-tv-des-matchs-dont-ceux-du-psg-et-du-paris-fc-02-12-2026-VB2QW2HA2RAQ3LFIJFZQLKWEPI.php"
   ],
   "history": [
-    {
-      "id": "standings-PL-2026-W49",
-      "type": "standings",
-      "title": "Classement Premier League",
-      "message": "📊 Classement Premier League (top 10)\n\n🥇 Arsenal – 29 pts\n🥈 Man City – 23 pts\n🥉 Brighton Hove – 22 pts\n4. Liverpool – 22 pts\n5. Bournemouth – 21 pts\n6. Brentford – 20 pts\n7. Leeds United – 20 pts\n8. Tottenham – 18 pts\n9. Hull City – 17 pts\n10. Everton – 17 pts\n\n📌 Arsenal est en tête avec 29 points en 12 matchs, 6 point(s) d'avance sur Man City.\n\n#Football",
-      "image": "cards/standings-PL-2026-W49.png",
-      "date": "2026-12-01T00:00:57.911645+00:00"
-    },
-    {
-      "id": "standings-PD-2026-W49",
-      "type": "standings",
-      "title": "Classement Primera Division",
-      "message": "📊 Classement Primera Division (top 10)\n\n🥇 Barça – 39 pts\n🥈 Atleti – 34 pts\n🥉 Real Madrid – 33 pts\n4. Real Betis – 27 pts\n5. Sevilla FC – 22 pts\n6. Real Sociedad – 22 pts\n7. Santander – 20 pts\n8. Athletic – 19 pts\n9. Alavés – 19 pts\n10. Villarreal – 18 pts\n\n📌 Barça est en tête avec 39 points en 14 matchs, 5 point(s) d'avance sur Atleti.\n\n#Football",
-      "image": "cards/standings-PD-2026-W49.png",
-      "date": "2026-12-01T00:01:06.143203+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/faits-divers/reglement-de-comptes-durant-la-nuit-du-sacre-du-psg-a-paris-cinq-suspects-ecroues-pour-avoir-battu-imran-b-a-mort-28-11-2026-HDVZMDF53VFHBCCCVKRBGJTOKE.php",
-      "type": "news",
-      "title": "Règlement de comptes durant la nuit du sacre du PSG à Paris : cinq suspects écroués pour avoir battu Imran B. à mort",
-      "message": "🚨 Règlement de comptes durant la nuit du sacre du PSG à Paris : cinq suspects écroués pour avoir battu Imran B. à mort\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/faits-divers/reglement-de-comptes-durant-la-nuit-du-sacre-du-psg-a-paris-cinq-suspects-ecroues-pour-avoir-battu-imran-b-a-mort-28-11-2026-HDVZMDF53VFHBCCCVKRBGJTOKE.php",
-      "image": "cards/news-https___www_leparisien_fr_faits-divers_reglement-de-comptes-durant-la-nuit-.png",
-      "date": "2026-12-01T00:01:09.724954+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/il-a-realise-de-belles-choses-quand-il-est-entre-pourquoi-le-paris-fc-peut-difficilement-se-passer-de-son-joyau-ilan-kebbal-28-11-2026-VVCMJQ4YIZAILOIHCXOCCVECXA.php",
-      "type": "news",
-      "title": "« Il a réalisé de belles choses quand il est entré » : pourquoi le Paris FC peut difficilement se passer de son joyau Ilan Kebbal",
-      "message": "🚨 « Il a réalisé de belles choses quand il est entré » : pourquoi le Paris FC peut difficilement se passer de son joyau Ilan Kebbal\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-1/il-a-realise-de-belles-choses-quand-il-est-entre-pourquoi-le-paris-fc-peut-difficilement-se-passer-de-son-joyau-ilan-kebbal-28-11-2026-VVCMJQ4YIZAILOIHCXOCCVECXA.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_il-a-realise-de-belles-ch.png",
-      "date": "2026-12-01T00:01:13.186775+00:00"
-    },
-    {
-      "id": "result-558516",
-      "type": "score",
-      "title": "Lecce 1 - 2 Atalanta",
-      "message": "⏱️ TERMINÉ\n\n⚽ LECCE 1 - 2 ATALANTA\n\n✅ Victoire de Atalanta\n🏆 Serie A · Journée 13\n\n#Football #SerieA",
-      "image": "cards/result-558516.png",
-      "date": "2026-12-01T00:30:42.596042+00:00"
-    },
-    {
-      "id": "result-558510",
-      "type": "score",
-      "title": "Cagliari 0 - 1 Milan",
-      "message": "⏱️ TERMINÉ\n\n⚽ CAGLIARI 0 - 1 MILAN\n\n✅ Victoire de Milan\n🏆 Serie A · Journée 13\n\n#Football #SerieA",
-      "image": "cards/result-558510.png",
-      "date": "2026-12-01T00:30:47.332515+00:00"
-    },
     {
       "id": "result-564763",
       "type": "score",
@@ -2270,6 +2226,56 @@
       "link": "https://www.leparisien.fr/sports/mma/sekihara-sest-battu-jusqua-son-dernier-souffle-trois-semaines-apres-un-ko-un-combattant-japonais-de-33-ans-decede-de-ses-blessures-02-12-2026-ES42FSQ6GRHE7GAFGBQQMZYOA4.php",
       "image": "cards/news-https___www_leparisien_fr_sports_mma_sekihara-sest-battu-jusqua-son-dernier.png",
       "date": "2026-12-05T00:06:27.716121+00:00"
+    },
+    {
+      "id": "result-559609",
+      "type": "score",
+      "title": "Toulouse 0 - 2 PSG",
+      "message": "⏱️ TERMINÉ\n\n⚽ TOULOUSE 0 - 2 PSG\n\n✅ Victoire de PSG\n🏆 Ligue 1 · Journée 13\n\n#Football #Ligue1",
+      "image": "cards/result-559609.png",
+      "date": "2026-12-05T00:36:12.384148+00:00"
+    },
+    {
+      "id": "result-561979",
+      "type": "score",
+      "title": "Sheffield Utd 1 - 1 West Ham",
+      "message": "⏱️ TERMINÉ\n\n⚽ SHEFFIELD UTD 1 - 1 WEST HAM\n\n🤝 Match nul\n🏆 Championship · Journée 19\n\n#Football #Championship",
+      "image": "cards/result-561979.png",
+      "date": "2026-12-05T00:36:16.248598+00:00"
+    },
+    {
+      "id": "result-564770",
+      "type": "score",
+      "title": "Alavés 2 - 2 Espanyol",
+      "message": "⏱️ TERMINÉ\n\n⚽ ALAVÉS 2 - 2 ESPANYOL\n\n🤝 Match nul\n🏆 Primera Division · Journée 15\n\n#Football #PrimeraDivision",
+      "image": "cards/result-564770.png",
+      "date": "2026-12-05T00:36:20.880664+00:00"
+    },
+    {
+      "id": "result-567365",
+      "type": "score",
+      "title": "Sporting CP 3 - 2 Marítimo",
+      "message": "⏱️ TERMINÉ\n\n⚽ SPORTING CP 3 - 2 MARÍTIMO\n\n✅ Victoire de Sporting CP\n🏆 Primeira Liga · Journée 13\n\n#Football #PrimeiraLiga",
+      "image": "cards/result-567365.png",
+      "date": "2026-12-05T00:36:25.386248+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/ol-om-les-supporters-marseillais-interdits-de-deplacements-pour-le-choc-de-ligue-1-02-12-2026-4HB7M7AOOZHYNFI6CLDJPAJMJU.php",
+      "type": "news",
+      "title": "OL-OM : les supporters marseillais interdits de déplacements pour le choc de Ligue 1",
+      "message": "🚨 OL-OM : les supporters marseillais interdits de déplacements pour le choc de Ligue 1\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/ligue-1/ol-om-les-supporters-marseillais-interdits-de-deplacements-pour-le-choc-de-ligue-1-02-12-2026-4HB7M7AOOZHYNFI6CLDJPAJMJU.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_ol-om-les-supporters-mars.png",
+      "date": "2026-12-05T00:36:28.731278+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/coupe-de-france-la-programmation-complete-des-32es-avec-le-jour-lheure-et-la-chaine-tv-des-matchs-dont-ceux-du-psg-et-du-paris-fc-02-12-2026-VB2QW2HA2RAQ3LFIJFZQLKWEPI.php",
+      "type": "news",
+      "title": "Coupe de France : la programmation complète des 32es avec le jour, l’heure et la chaîne TV des matchs dont ceux du PSG et du Paris FC",
+      "message": "🚨 Coupe de France : la programmation complète des 32es avec le jour, l’heure et la chaîne TV des matchs dont ceux du PSG et du Paris FC\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/coupe-de-france-la-programmation-complete-des-32es-avec-le-jour-lheure-et-la-chaine-tv-des-matchs-dont-ceux-du-psg-et-du-paris-fc-02-12-2026-VB2QW2HA2RAQ3LFIJFZQLKWEPI.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_coupe-de-france-la-programmation-.png",
+      "date": "2026-12-05T00:36:31.978716+00:00"
     }
   ],
   "feed_health": {
