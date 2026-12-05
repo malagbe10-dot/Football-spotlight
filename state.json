@@ -606,45 +606,13 @@
     "fdgoal-565877-2-1",
     "fdgoal-565883-2-0",
     "fdgoal-565875-1-2",
-    "fdgoal-560678-0-2"
+    "fdgoal-560678-0-2",
+    "fdgoal-560674-1-1",
+    "fdgoal-559606-0-1",
+    "fdgoal-564777-2-0",
+    "fdgoal-560679-1-3"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/france-afrique-du-sud-40-34-la-video-de-lessai-completement-fou-de-theo-attissogbe-qui-offre-le-titre-aux-bleus-29-11-2026-FWMVX7NLDZFRXNOAW6XKCIIEGY.php",
-      "type": "news",
-      "title": "France-Afrique du Sud (40-34) : la vidéo de l’essai complètement fou de Théo Attissogbe qui offre le titre aux Bleus",
-      "message": "🚨 France-Afrique du Sud (40-34) : la vidéo de l’essai complètement fou de Théo Attissogbe qui offre le titre aux Bleus\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/france-afrique-du-sud-40-34-la-video-de-lessai-completement-fou-de-theo-attissogbe-qui-offre-le-titre-aux-bleus-29-11-2026-FWMVX7NLDZFRXNOAW6XKCIIEGY.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_france-afrique-du-sud-40-34-la-video.png",
-      "date": "2026-12-02T01:49:17.258211+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-40-34-leclair-attissogbe-le-sniper-ramos-verhaeghe-colossal-les-notes-du-sacre-des-bleus-29-11-2026-TXKILSJHWBFAFA7UQSENBQLNQQ.php",
-      "type": "news",
-      "title": "France-Afrique du Sud (40-34) : l’éclair Attissogbe, le sniper Ramos, Verhaeghe colossal… Les notes du sacre des Bleus",
-      "message": "🚨 France-Afrique du Sud (40-34) : l’éclair Attissogbe, le sniper Ramos, Verhaeghe colossal… Les notes du sacre des Bleus\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-40-34-leclair-attissogbe-le-sniper-ramos-verhaeghe-colossal-les-notes-du-sacre-des-bleus-29-11-2026-TXKILSJHWBFAFA7UQSENBQLNQQ.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_france-afrique-du-sud-4.png",
-      "date": "2026-12-02T02:18:56.077371+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/la-vista-de-dupont-le-talent-de-gourgues-on-a-disseque-lincroyable-essai-qui-offre-la-victoire-aux-bleus-face-aux-springboks-29-11-2026-NAAHFQBU7JDK5NKNOXB56KZ7NU.php",
-      "type": "news",
-      "title": "La vista de Dupont, le talent de Gourgues : on a disséqué l’incroyable essai qui offre la victoire aux Bleus face aux Springboks",
-      "message": "🚨 La vista de Dupont, le talent de Gourgues : on a disséqué l’incroyable essai qui offre la victoire aux Bleus face aux Springboks\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/la-vista-de-dupont-le-talent-de-gourgues-on-a-disseque-lincroyable-essai-qui-offre-la-victoire-aux-bleus-face-aux-springboks-29-11-2026-NAAHFQBU7JDK5NKNOXB56KZ7NU.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_la-vista-de-dupont-le-talent-de-gour.png",
-      "date": "2026-12-02T02:19:00.559959+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/nous-sommes-la-meilleure-nation-en-termes-de-creativite-lanalyse-du-premier-titre-mondial-du-xv-de-france-29-11-2026-QSQQMNQUXFGUXISD5BWANDLEB4.php",
-      "type": "news",
-      "title": "« Nous sommes la meilleure nation en termes de créativité » : l’analyse du premier titre Mondial du XV de France",
-      "message": "🚨 « Nous sommes la meilleure nation en termes de créativité » : l’analyse du premier titre Mondial du XV de France\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/nous-sommes-la-meilleure-nation-en-termes-de-creativite-lanalyse-du-premier-titre-mondial-du-xv-de-france-29-11-2026-QSQQMNQUXFGUXISD5BWANDLEB4.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_nous-sommes-la-meilleur.png",
-      "date": "2026-12-02T02:19:05.435916+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/arsenal-a-vraiment-ete-protege-la-colere-de-manchester-city-contre-larbitrage-apres-son-match-nul-contre-les-gunners-29-11-2026-XLTJFIQTIRD7DNAZPFUFZUFAPU.php",
       "type": "news",
@@ -2314,6 +2282,38 @@
       "message": "⚽ BUUUT ! Hull City marque.\n\n📊 Bournemouth 0 - 2 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560678-0-2.png",
       "date": "2026-12-05T16:31:36.961930+00:00"
+    },
+    {
+      "id": "fdgoal-560674-1-1",
+      "type": "event",
+      "title": "Leeds United 1 - 1 Ipswich Town",
+      "message": "⚽ BUUUT ! Ipswich Town marque.\n\n📊 Leeds United 1 - 1 Ipswich Town\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560674-1-1.png",
+      "date": "2026-12-05T16:34:03.514092+00:00"
+    },
+    {
+      "id": "fdgoal-559606-0-1",
+      "type": "event",
+      "title": "Lille 0 - 1 Auxerre",
+      "message": "⚽ BUUUT ! Auxerre marque.\n\n📊 Lille 0 - 1 Auxerre\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559606-0-1.png",
+      "date": "2026-12-05T16:35:15.997597+00:00"
+    },
+    {
+      "id": "fdgoal-564777-2-0",
+      "type": "event",
+      "title": "Rayo Vallecano 2 - 0 Levante",
+      "message": "⚽ BUUUT ! Rayo Vallecano marque.\n\n📊 Rayo Vallecano 2 - 0 Levante\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564777-2-0.png",
+      "date": "2026-12-05T16:36:28.209395+00:00"
+    },
+    {
+      "id": "fdgoal-560679-1-3",
+      "type": "event",
+      "title": "Aston Villa 1 - 3 Crystal Palace",
+      "message": "⚽ BUUUT ! Aston Villa marque.\n\n📊 Aston Villa 1 - 3 Crystal Palace\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560679-1-3.png",
+      "date": "2026-12-05T16:44:16.333287+00:00"
     }
   ],
   "feed_health": {
@@ -2758,12 +2758,12 @@
       1
     ],
     "560679": [
-      0,
+      1,
       3
     ],
     "560674": [
       1,
-      0
+      1
     ],
     "560678": [
       0,
@@ -2774,12 +2774,12 @@
       0
     ],
     "564777": [
-      1,
+      2,
       0
     ],
     "559606": [
       0,
-      0
+      1
     ]
   },
   "live_calls": {
@@ -4173,8 +4173,28 @@
       "h": "Bournemouth",
       "a": "Hull City",
       "n": 2
+    },
+    {
+      "h": "Leeds United",
+      "a": "Ipswich Town",
+      "n": 2
+    },
+    {
+      "h": "Lille",
+      "a": "Auxerre",
+      "n": 1
+    },
+    {
+      "h": "Rayo Vallecano",
+      "a": "Levante",
+      "n": 2
+    },
+    {
+      "h": "Aston Villa",
+      "a": "Crystal Palace",
+      "n": 4
     }
   ],
-  "apif_urgent": "2026-12-05T16:41:31.559291+00:00",
+  "apif_urgent": "2026-12-05T16:54:10.744501+00:00",
   "_cap_logged": "2026-12-05"
 }
