@@ -620,27 +620,11 @@
     "fdgoal-564777-2-1",
     "fdgoal-558501-1-0",
     "fdgoal-560673-3-0",
-    "fdgoal-558501-1-1"
+    "fdgoal-558501-1-1",
+    "fdgoal-558501-2-1",
+    "fdgoal-558501-3-1"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/ligue-1/un-vol-le-directeur-sportif-de-lolympique-lyonnais-sen-prend-a-larbitrage-apres-la-defaite-contre-monaco-30-11-2026-FW4GLJ2BFVHHRGWKQ2RGYKKRDQ.php",
-      "type": "news",
-      "title": "« Un vol » : le directeur sportif de l’Olympique lyonnais s’en prend à l’arbitrage après la défaite contre Monaco",
-      "message": "🚨 « Un vol » : le directeur sportif de l’Olympique lyonnais s’en prend à l’arbitrage après la défaite contre Monaco\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/ligue-1/un-vol-le-directeur-sportif-de-lolympique-lyonnais-sen-prend-a-larbitrage-apres-la-defaite-contre-monaco-30-11-2026-FW4GLJ2BFVHHRGWKQ2RGYKKRDQ.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_ligue-1_un-vol-le-directeur-sport.png",
-      "date": "2026-12-02T03:19:16.934731+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-40-34-la-video-de-la-belle-explosion-de-joie-disabelle-ithurburu-apres-lessai-de-la-victoire-tricolore-30-11-2026-QPXQS5TYORBKZJ6GOOWWYGBONI.php",
-      "type": "news",
-      "title": "France-Afrique du Sud (40-34) : quand Isabelle Ithurburu explose de joie après l’essai de la victoire tricolore",
-      "message": "🚨 France-Afrique du Sud (40-34) : quand Isabelle Ithurburu explose de joie après l’essai de la victoire tricolore\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-40-34-la-video-de-la-belle-explosion-de-joie-disabelle-ithurburu-apres-lessai-de-la-victoire-tricolore-30-11-2026-QPXQS5TYORBKZJ6GOOWWYGBONI.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_france-afrique-du-sud-4.png",
-      "date": "2026-12-02T03:19:21.813711+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/natation/moins-de-pression-plus-de-vitesse-et-de-plaisir-a-quoi-ca-sert-les-mondiaux-de-natation-en-petit-bassin-30-11-2026-ILISSY6AFJGO3BYXMPYXHU6KWI.php",
       "type": "news",
@@ -2314,6 +2298,22 @@
       "message": "⚽ BUUUT ! Inter marque.\n\n📊 Frosinone 1 - 1 Inter\n🏆 Serie A\n\n#Football #SerieA #Direct",
       "image": "cards/fdgoal-558501-1-1.png",
       "date": "2026-12-05T17:17:11.372365+00:00"
+    },
+    {
+      "id": "fdgoal-558501-2-1",
+      "type": "event",
+      "title": "Frosinone 2 - 1 Inter",
+      "message": "⚽ BUUUT ! Frosinone marque.\n\n📊 Frosinone 2 - 1 Inter\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558501-2-1.png",
+      "date": "2026-12-05T17:31:50.938969+00:00"
+    },
+    {
+      "id": "fdgoal-558501-3-1",
+      "type": "event",
+      "title": "Frosinone 3 - 1 Inter",
+      "message": "⚽ BUUUT ! Frosinone marque.\n\n📊 Frosinone 3 - 1 Inter\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558501-3-1.png",
+      "date": "2026-12-05T17:36:51.571899+00:00"
     }
   ],
   "feed_health": {
@@ -2782,8 +2782,16 @@
       1
     ],
     "558501": [
-      1,
+      3,
       1
+    ],
+    "564776": [
+      0,
+      0
+    ],
+    "560680": [
+      0,
+      0
     ]
   },
   "live_calls": {
@@ -4247,8 +4255,18 @@
       "h": "Frosinone",
       "a": "Inter",
       "n": 2
+    },
+    {
+      "h": "Frosinone",
+      "a": "Inter",
+      "n": 3
+    },
+    {
+      "h": "Frosinone",
+      "a": "Inter",
+      "n": 4
     }
   ],
-  "apif_urgent": "2026-12-05T17:27:06.112431+00:00",
+  "apif_urgent": "2026-12-05T17:46:46.183059+00:00",
   "_cap_logged": "2026-12-05"
 }
