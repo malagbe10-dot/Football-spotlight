@@ -597,27 +597,11 @@
     "fdgoal-558507-2-0",
     "fdgoal-560678-0-1",
     "fdgoal-560679-0-2",
-    "fdgoal-564777-1-0"
+    "fdgoal-564777-1-0",
+    "fdgoal-560679-0-3",
+    "fdgoal-565883-1-0"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/avec-huit-clubs-qualifies-en-32e-de-finale-de-coupe-de-france-lile-de-france-egale-un-record-qui-datait-de-42-ans-29-11-2026-2UPJN6GMDRHWDM3JTAPS5N6NVM.php",
-      "type": "news",
-      "title": "Avec huit clubs qualifiés en 32e de finale de Coupe de France, l’Île-de-France égale un record qui datait de 42 ans",
-      "message": "🚨 Avec huit clubs qualifiés en 32e de finale de Coupe de France, l’Île-de-France égale un record qui datait de 42 ans\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/avec-huit-clubs-qualifies-en-32e-de-finale-de-coupe-de-france-lile-de-france-egale-un-record-qui-datait-de-42-ans-29-11-2026-2UPJN6GMDRHWDM3JTAPS5N6NVM.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_avec-huit-clubs-qualifies-en-32e-.png",
-      "date": "2026-12-02T01:23:50.870269+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/milliardaire-dirigeante-a-succes-proche-de-bolsonaro-qui-est-leila-pereira-premiere-presidente-vainqueure-de-la-copa-libertadores-29-11-2026-XUN7HML6FZDVPABSARBZXMRVKM.php",
-      "type": "news",
-      "title": "Milliardaire, dirigeante à succès, proche de Bolsonaro… Qui est Leila Pereira, première présidente vainqueure de la Copa Libertadores ?",
-      "message": "🚨 Milliardaire, dirigeante à succès, proche de Bolsonaro… Qui est Leila Pereira, première présidente vainqueure de la Copa Libertadores ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/milliardaire-dirigeante-a-succes-proche-de-bolsonaro-qui-est-leila-pereira-premiere-presidente-vainqueure-de-la-copa-libertadores-29-11-2026-XUN7HML6FZDVPABSARBZXMRVKM.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_milliardaire-dirigeante-a-succes-.png",
-      "date": "2026-12-02T01:23:54.331872+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/rugby/direct-france-afrique-du-sud-suivez-la-finale-de-reve-du-championnat-des-nations-avec-les-bleus-en-quete-dun-nouvel-exploit-29-11-2026-TXYJJUPJRRHPFIDTI3UJW647IQ.php",
       "type": "news",
@@ -2314,6 +2298,22 @@
       "message": "⚽ BUUUT ! Rayo Vallecano marque.\n\n📊 Rayo Vallecano 1 - 0 Levante\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
       "image": "cards/fdgoal-564777-1-0.png",
       "date": "2026-12-05T15:46:42.561091+00:00"
+    },
+    {
+      "id": "fdgoal-560679-0-3",
+      "type": "event",
+      "title": "Aston Villa 0 - 3 Crystal Palace",
+      "message": "⚽ BUUUT ! Crystal Palace marque.\n\n📊 Aston Villa 0 - 3 Crystal Palace\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560679-0-3.png",
+      "date": "2026-12-05T15:51:55.925832+00:00"
+    },
+    {
+      "id": "fdgoal-565883-1-0",
+      "type": "event",
+      "title": "Augsburg 1 - 0 1. FC Köln",
+      "message": "⚽ BUUUT ! Augsburg marque.\n\n📊 Augsburg 1 - 0 1. FC Köln\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565883-1-0.png",
+      "date": "2026-12-05T16:09:56.926810+00:00"
     }
   ],
   "feed_health": {
@@ -2750,7 +2750,7 @@
       1
     ],
     "565883": [
-      0,
+      1,
       0
     ],
     "565877": [
@@ -2759,7 +2759,7 @@
     ],
     "560679": [
       0,
-      2
+      3
     ],
     "560674": [
       1,
@@ -4124,8 +4124,18 @@
       "h": "Rayo Vallecano",
       "a": "Levante",
       "n": 1
+    },
+    {
+      "h": "Aston Villa",
+      "a": "Crystal Palace",
+      "n": 3
+    },
+    {
+      "h": "Augsburg",
+      "a": "1. FC Köln",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-12-05T15:56:36.876003+00:00",
+  "apif_urgent": "2026-12-05T16:19:51.064569+00:00",
   "_cap_logged": "2026-12-05"
 }
