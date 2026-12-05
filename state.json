@@ -614,45 +614,13 @@
     "fdgoal-560679-2-3",
     "fdgoal-560678-1-2",
     "fdgoal-560673-1-0",
-    "fdgoal-560673-2-0"
+    "fdgoal-560673-2-0",
+    "fdgoal-560674-2-1",
+    "fdgoal-560679-3-3",
+    "fdgoal-564777-2-1",
+    "fdgoal-558501-1-0"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/un-coup-de-poing-et-un-carton-rouge-des-la-5e-minute-randal-kolo-muani-plombe-la-juventus-mal-en-point-en-championnat-29-11-2026-L2EFGOU2R5CP3GC3NP4FOELUUM.php",
-      "type": "news",
-      "title": "Un coup de poing et un carton rouge dès la 5e minute… Randal Kolo Muani plombe la Juventus, mal en point en championnat",
-      "message": "🚨 Un coup de poing et un carton rouge dès la 5e minute… Randal Kolo Muani plombe la Juventus, mal en point en championnat\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/un-coup-de-poing-et-un-carton-rouge-des-la-5e-minute-randal-kolo-muani-plombe-la-juventus-mal-en-point-en-championnat-29-11-2026-L2EFGOU2R5CP3GC3NP4FOELUUM.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_un-coup-de-poing-et-un-carton-rou.png",
-      "date": "2026-12-02T02:49:00.102985+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/basket/40-points-7-contres-victor-wembanyama-est-entre-dans-la-tete-des-celtics-de-boston-san-antonio-deroule-en-nba-30-11-2026-CEIWWYFEVBFSPIH4OK7PGTKD2I.php",
-      "type": "news",
-      "title": "40 points, 7 contres : Victor Wembanyama est entré dans la tête des Celtics de Boston, San Antonio déroule en NBA",
-      "message": "🚨 40 points, 7 contres : Victor Wembanyama est entré dans la tête des Celtics de Boston, San Antonio déroule en NBA\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/basket/40-points-7-contres-victor-wembanyama-est-entre-dans-la-tete-des-celtics-de-boston-san-antonio-deroule-en-nba-30-11-2026-CEIWWYFEVBFSPIH4OK7PGTKD2I.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_basket_40-points-7-contres-victor-wembanya.png",
-      "date": "2026-12-02T02:49:03.866448+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/une-erreur-flagrante-le-staff-de-lafrique-du-sud-en-colere-contre-larbitrage-et-un-plaquage-de-verhaeghe-en-fin-de-match-30-11-2026-NWCVC7EWTRF57IPWNW5TEOF3SM.php",
-      "type": "news",
-      "title": "« Une erreur flagrante » : le staff de l’Afrique du Sud en colère contre l’arbitrage et un plaquage de Verhaeghe en fin de match",
-      "message": "🚨 « Une erreur flagrante » : le staff de l’Afrique du Sud en colère contre l’arbitrage et un plaquage de Verhaeghe en fin de match\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/une-erreur-flagrante-le-staff-de-lafrique-du-sud-en-colere-contre-larbitrage-et-un-plaquage-de-verhaeghe-en-fin-de-match-30-11-2026-NWCVC7EWTRF57IPWNW5TEOF3SM.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_une-erreur-flagrante-le.png",
-      "date": "2026-12-02T02:49:07.848941+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/son-exemple-restera-grave-pour-toujours-lancien-champion-du-monde-venezuelien-de-boxe-betulio-gonzalez-decede-a-77-ans-30-11-2026-ERC2ZIA3NRCXNFHXRQFCOSGGWY.php",
-      "type": "news",
-      "title": "« Son exemple restera gravé pour toujours » : l’ancien champion du monde vénézuélien de boxe, Betulio Gonzalez, décède à 77 ans",
-      "message": "🚨 « Son exemple restera gravé pour toujours » : l’ancien champion du monde vénézuélien de boxe, Betulio Gonzalez, décède à 77 ans\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/son-exemple-restera-grave-pour-toujours-lancien-champion-du-monde-venezuelien-de-boxe-betulio-gonzalez-decede-a-77-ans-30-11-2026-ERC2ZIA3NRCXNFHXRQFCOSGGWY.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_son-exemple-restera-grave-pour-toujours-la.png",
-      "date": "2026-12-02T02:49:12.257110+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/un-total-important-la-joie-de-neymar-qui-franchit-la-barre-des-500-buts-en-carriere-apres-un-double-avec-santos-au-bresil-30-11-2026-DO2C5A5ZSJAHBCYEMJRFOV53KE.php",
       "type": "news",
@@ -2314,6 +2282,38 @@
       "message": "⚽ BUUUT ! Man United marque.\n\n📊 Man United 2 - 0 Coventry City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560673-2-0.png",
       "date": "2026-12-05T16:54:23.966826+00:00"
+    },
+    {
+      "id": "fdgoal-560674-2-1",
+      "type": "event",
+      "title": "Leeds United 2 - 1 Ipswich Town",
+      "message": "⚽ BUUUT ! Leeds United marque.\n\n📊 Leeds United 2 - 1 Ipswich Town\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560674-2-1.png",
+      "date": "2026-12-05T16:55:48.711426+00:00"
+    },
+    {
+      "id": "fdgoal-560679-3-3",
+      "type": "event",
+      "title": "Aston Villa 3 - 3 Crystal Palace",
+      "message": "⚽ BUUUT ! Aston Villa marque.\n\n📊 Aston Villa 3 - 3 Crystal Palace\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560679-3-3.png",
+      "date": "2026-12-05T16:59:36.410306+00:00"
+    },
+    {
+      "id": "fdgoal-564777-2-1",
+      "type": "event",
+      "title": "Rayo Vallecano 2 - 1 Levante",
+      "message": "⚽ BUUUT ! Levante marque.\n\n📊 Rayo Vallecano 2 - 1 Levante\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564777-2-1.png",
+      "date": "2026-12-05T16:59:41.645291+00:00"
+    },
+    {
+      "id": "fdgoal-558501-1-0",
+      "type": "event",
+      "title": "Frosinone 1 - 0 Inter",
+      "message": "⚽ BUUUT ! Frosinone marque.\n\n📊 Frosinone 1 - 0 Inter\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558501-1-0.png",
+      "date": "2026-12-05T17:10:41.526061+00:00"
     }
   ],
   "feed_health": {
@@ -2758,11 +2758,11 @@
       1
     ],
     "560679": [
-      2,
+      3,
       3
     ],
     "560674": [
-      1,
+      2,
       1
     ],
     "560678": [
@@ -2775,11 +2775,15 @@
     ],
     "564777": [
       2,
-      0
+      1
     ],
     "559606": [
       0,
       1
+    ],
+    "558501": [
+      1,
+      0
     ]
   },
   "live_calls": {
@@ -4213,8 +4217,28 @@
       "h": "Man United",
       "a": "Coventry City",
       "n": 2
+    },
+    {
+      "h": "Leeds United",
+      "a": "Ipswich Town",
+      "n": 3
+    },
+    {
+      "h": "Aston Villa",
+      "a": "Crystal Palace",
+      "n": 6
+    },
+    {
+      "h": "Rayo Vallecano",
+      "a": "Levante",
+      "n": 3
+    },
+    {
+      "h": "Frosinone",
+      "a": "Inter",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-12-05T17:04:18.631671+00:00",
+  "apif_urgent": "2026-12-05T17:20:36.412062+00:00",
   "_cap_logged": "2026-12-05"
 }
