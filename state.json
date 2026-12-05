@@ -626,17 +626,10 @@
     "fdgoal-559606-1-1",
     "fdgoal-558501-4-1",
     "fdgoal-560673-3-1",
-    "fdgoal-565878-1-1"
+    "fdgoal-565878-1-1",
+    "fdgoal-558501-4-2"
   ],
   "history": [
-    {
-      "id": "fdgoal-564855-0-4",
-      "type": "event",
-      "title": "Real Sociedad 0 - 4 Real Madrid",
-      "message": "⚽ BUUUT ! Real Madrid marque.\n\n📊 Real Sociedad 0 - 4 Real Madrid\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
-      "image": "cards/fdgoal-564855-0-4.png",
-      "date": "2026-12-02T19:52:38.038111+00:00"
-    },
     {
       "id": "fdgoal-560663-1-0",
       "type": "event",
@@ -2317,6 +2310,14 @@
       "message": "⚽ BUUUT ! Frankfurt marque.\n\n📊 Frankfurt 1 - 1 Bremen\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
       "image": "cards/fdgoal-565878-1-1.png",
       "date": "2026-12-05T18:05:01.584104+00:00"
+    },
+    {
+      "id": "fdgoal-558501-4-2",
+      "type": "event",
+      "title": "Frosinone 4 - 2 Inter",
+      "message": "⚽ BUUUT ! Inter marque.\n\n📊 Frosinone 4 - 2 Inter\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558501-4-2.png",
+      "date": "2026-12-05T18:46:37.893407+00:00"
     }
   ],
   "feed_health": {
@@ -2786,7 +2787,7 @@
     ],
     "558501": [
       4,
-      1
+      2
     ],
     "564776": [
       0,
@@ -4292,8 +4293,13 @@
       "h": "Frankfurt",
       "a": "Bremen",
       "n": 2
+    },
+    {
+      "h": "Frosinone",
+      "a": "Inter",
+      "n": 6
     }
   ],
-  "apif_urgent": "2026-12-05T18:14:55.886975+00:00",
+  "apif_urgent": "2026-12-05T18:56:28.735717+00:00",
   "_cap_logged": "2026-12-05"
 }
