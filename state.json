@@ -585,36 +585,12 @@
     "fdgoal-560676-2-0",
     "fdgoal-560676-3-0",
     "fdgoal-558507-1-0",
-    "fdgoal-565879-0-1"
+    "fdgoal-565879-0-1",
+    "fdgoal-565877-0-1",
+    "fdgoal-565879-1-1",
+    "fdgoal-565875-0-1"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-on-est-la-ou-on-souhaitait-etre-les-bleus-en-quete-dun-sacre-international-29-11-2026-EXQDSDMZPRC5HI3H2IPYZOJAJU.php",
-      "type": "news",
-      "title": "France-Afrique du Sud : « On est là où on souhaitait être », les Bleus en quête d’un sacre international",
-      "message": "🚨 France-Afrique du Sud : « On est là où on souhaitait être », les Bleus en quête d’un sacre international\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-on-est-la-ou-on-souhaitait-etre-les-bleus-en-quete-dun-sacre-international-29-11-2026-EXQDSDMZPRC5HI3H2IPYZOJAJU.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_france-afrique-du-sud-o.png",
-      "date": "2026-12-02T00:23:46.550381+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/psg/je-vis-des-moments-particuliers-luis-campos-annonce-etre-victime-dun-important-probleme-de-sante-29-11-2026-7K7XK4ADIZBRPHX5E24IVZQYD4.php",
-      "type": "news",
-      "title": "« Je vis des moments particuliers » : Luis Campos annonce être victime d’un important problème de santé",
-      "message": "🚨 « Je vis des moments particuliers » : Luis Campos annonce être victime d’un important problème de santé\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/psg/je-vis-des-moments-particuliers-luis-campos-annonce-etre-victime-dun-important-probleme-de-sante-29-11-2026-7K7XK4ADIZBRPHX5E24IVZQYD4.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_psg_je-vis-des-moments-particulie.png",
-      "date": "2026-12-02T00:23:50.535557+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/roi-de-la-provoc-et-genie-tactique-qui-est-rassie-erasmus-lintrigant-coach-de-lafrique-du-sud-suspendu-contre-la-france-29-11-2026-IVIKNATMPNFZHK6FPTAOPQQABY.php",
-      "type": "news",
-      "title": "Roi de la provoc et génie tactique : qui est Rassie Erasmus, l’intrigant coach de l’Afrique du Sud suspendu contre la France ?",
-      "message": "🚨 Roi de la provoc et génie tactique : qui est Rassie Erasmus, l’intrigant coach de l’Afrique du Sud suspendu contre la France ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/roi-de-la-provoc-et-genie-tactique-qui-est-rassie-erasmus-lintrigant-coach-de-lafrique-du-sud-suspendu-contre-la-france-29-11-2026-IVIKNATMPNFZHK6FPTAOPQQABY.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_roi-de-la-provoc-et-genie-tactique-q.png",
-      "date": "2026-12-02T00:23:53.487207+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/psg/ce-nest-pas-normal-face-a-lorient-warren-zaire-emery-a-pulverise-un-incroyable-record-de-precocite-datant-de-38-ans-29-11-2026-73DPVD6VOBFXTE6JMOONDA2B2Q.php",
       "type": "news",
@@ -2314,6 +2290,30 @@
       "message": "⚽ BUUUT ! Mainz marque.\n\n📊 RB Leipzig 0 - 1 Mainz\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
       "image": "cards/fdgoal-565879-0-1.png",
       "date": "2026-12-05T14:38:33.388904+00:00"
+    },
+    {
+      "id": "fdgoal-565877-0-1",
+      "type": "event",
+      "title": "Leverkusen 0 - 1 M'gladbach",
+      "message": "⚽ BUUUT ! M'gladbach marque.\n\n📊 Leverkusen 0 - 1 M'gladbach\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565877-0-1.png",
+      "date": "2026-12-05T14:39:46.851872+00:00"
+    },
+    {
+      "id": "fdgoal-565879-1-1",
+      "type": "event",
+      "title": "RB Leipzig 1 - 1 Mainz",
+      "message": "⚽ BUUUT ! RB Leipzig marque.\n\n📊 RB Leipzig 1 - 1 Mainz\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565879-1-1.png",
+      "date": "2026-12-05T14:46:00.081260+00:00"
+    },
+    {
+      "id": "fdgoal-565875-0-1",
+      "type": "event",
+      "title": "Union Berlin 0 - 1 HSV",
+      "message": "⚽ BUUUT ! HSV marque.\n\n📊 Union Berlin 0 - 1 HSV\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565875-0-1.png",
+      "date": "2026-12-05T14:54:23.885241+00:00"
     }
   ],
   "feed_health": {
@@ -2739,10 +2739,10 @@
     ],
     "565875": [
       0,
-      0
+      1
     ],
     "565879": [
-      0,
+      1,
       1
     ],
     "565881": [
@@ -2755,13 +2755,13 @@
     ],
     "565877": [
       0,
-      0
+      1
     ]
   },
   "live_calls": {
     "date": "2026-12-05",
-    "n": 43,
-    "last": "2026-12-05T14:38:22.182137+00:00"
+    "n": 53,
+    "last": "2026-12-05T14:54:18.481773+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -4044,8 +4044,23 @@
       "h": "RB Leipzig",
       "a": "Mainz",
       "n": 1
+    },
+    {
+      "h": "Leverkusen",
+      "a": "M'gladbach",
+      "n": 1
+    },
+    {
+      "h": "RB Leipzig",
+      "a": "Mainz",
+      "n": 2
+    },
+    {
+      "h": "Union Berlin",
+      "a": "HSV",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-12-05T14:48:22.182107+00:00",
+  "apif_urgent": "2026-12-05T15:04:18.481734+00:00",
   "_cap_logged": "2026-12-04"
 }
