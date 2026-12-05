@@ -582,33 +582,12 @@
     "fdgoal-564772-1-0",
     "fdgoal-564772-1-1",
     "fdgoal-564772-1-2",
-    "fdgoal-560676-2-0"
+    "fdgoal-560676-2-0",
+    "fdgoal-560676-3-0",
+    "fdgoal-558507-1-0",
+    "fdgoal-565879-0-1"
   ],
   "history": [
-    {
-      "id": "fdgoal-560668-2-0",
-      "type": "event",
-      "title": "Coventry City 2 - 0 Ipswich Town",
-      "message": "⚽ BUUUT ! Coventry City marque.\n\n📊 Coventry City 2 - 0 Ipswich Town\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560668-2-0.png",
-      "date": "2026-12-01T21:54:08.751920+00:00"
-    },
-    {
-      "id": "fixtures-2026-12-02",
-      "type": "fixtures",
-      "title": "Matchs du mercredi 2 décembre 2026",
-      "message": "📅 MATCHS DU JOUR – mercredi 2 décembre 2026\n\n🕒 18:00 – Real Sociedad vs Real Madrid (Primera Division)\n🕒 19:30 – Liverpool vs Sunderland (Premier League)\n🕒 19:30 – Man City vs Leeds United (Premier League)\n🕒 19:30 – Chelsea vs Crystal Palace (Premier League)\n🕒 19:30 – Hull City vs Nottingham (Premier League)\n🕒 20:15 – Bournemouth vs Brighton Hove (Premier League)\n🕒 20:15 – Brentford vs Arsenal (Premier League)\n🕒 20:15 – Aston Villa vs Everton (Premier League)\n🕒 20:15 – Newcastle vs Man United (Premier League)\n🕒 20:30 – Barça vs Atleti (Primera Division)\n\n🔥 Bon match à tous !\n\n#Football",
-      "image": "cards/fixtures-2026-12-02.png",
-      "date": "2026-12-02T00:23:39.518967+00:00"
-    },
-    {
-      "id": "result-560668",
-      "type": "score",
-      "title": "Coventry City 2 - 0 Ipswich Town",
-      "message": "⏱️ TERMINÉ\n\n⚽ COVENTRY CITY 2 - 0 IPSWICH TOWN\n\n✅ Victoire de Coventry City\n🏆 Premier League · Journée 13\n\n#Football #PremierLeague",
-      "image": "cards/result-560668.png",
-      "date": "2026-12-02T00:23:43.471648+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/france-afrique-du-sud-on-est-la-ou-on-souhaitait-etre-les-bleus-en-quete-dun-sacre-international-29-11-2026-EXQDSDMZPRC5HI3H2IPYZOJAJU.php",
       "type": "news",
@@ -2311,6 +2290,30 @@
       "message": "⚽ BUUUT ! Chelsea marque.\n\n📊 Chelsea 2 - 0 Liverpool\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560676-2-0.png",
       "date": "2026-12-05T14:19:26.149492+00:00"
+    },
+    {
+      "id": "fdgoal-560676-3-0",
+      "type": "event",
+      "title": "Chelsea 3 - 0 Liverpool",
+      "message": "⚽ BUUUT ! Chelsea marque.\n\n📊 Chelsea 3 - 0 Liverpool\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560676-3-0.png",
+      "date": "2026-12-05T14:25:27.498609+00:00"
+    },
+    {
+      "id": "fdgoal-558507-1-0",
+      "type": "event",
+      "title": "Monza 1 - 0 Como 1907",
+      "message": "⚽ BUUUT ! Monza marque.\n\n📊 Monza 1 - 0 Como 1907\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558507-1-0.png",
+      "date": "2026-12-05T14:38:27.887566+00:00"
+    },
+    {
+      "id": "fdgoal-565879-0-1",
+      "type": "event",
+      "title": "RB Leipzig 0 - 1 Mainz",
+      "message": "⚽ BUUUT ! Mainz marque.\n\n📊 RB Leipzig 0 - 1 Mainz\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565879-0-1.png",
+      "date": "2026-12-05T14:38:33.388904+00:00"
     }
   ],
   "feed_health": {
@@ -2723,7 +2726,7 @@
       0
     ],
     "560676": [
-      2,
+      3,
       0
     ],
     "564772": [
@@ -2731,14 +2734,34 @@
       2
     ],
     "558507": [
+      1,
+      0
+    ],
+    "565875": [
+      0,
+      0
+    ],
+    "565879": [
+      0,
+      1
+    ],
+    "565881": [
+      0,
+      0
+    ],
+    "565883": [
+      0,
+      0
+    ],
+    "565877": [
       0,
       0
     ]
   },
   "live_calls": {
     "date": "2026-12-05",
-    "n": 35,
-    "last": "2026-12-05T14:23:43.603924+00:00"
+    "n": 43,
+    "last": "2026-12-05T14:38:22.182137+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -4006,8 +4029,23 @@
       "h": "Chelsea",
       "a": "Liverpool",
       "n": 2
+    },
+    {
+      "h": "Chelsea",
+      "a": "Liverpool",
+      "n": 3
+    },
+    {
+      "h": "Monza",
+      "a": "Como 1907",
+      "n": 1
+    },
+    {
+      "h": "RB Leipzig",
+      "a": "Mainz",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-12-05T14:29:19.330991+00:00",
+  "apif_urgent": "2026-12-05T14:48:22.182107+00:00",
   "_cap_logged": "2026-12-04"
 }
