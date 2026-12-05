@@ -537,57 +537,15 @@
     "fdgoal-558502-1-0",
     "fdgoal-564770-1-1",
     "fdgoal-564770-1-2",
-    "fdgoal-564770-2-2"
+    "fdgoal-564770-2-2",
+    "fixtures-2026-12-05",
+    "result-558812",
+    "result-565882",
+    "result-558502",
+    "news-https://www.leparisien.fr/sports/football/bain-de-foule-et-madjer-ribery-pires-et-payet-enflamment-un-quartier-populaire-de-dakar-02-12-2026-CHLWMWKVRBD7TDK7AQL5A3QLAM.php",
+    "news-https://www.leparisien.fr/sports/mma/sekihara-sest-battu-jusqua-son-dernier-souffle-trois-semaines-apres-un-ko-un-combattant-japonais-de-33-ans-decede-de-ses-blessures-02-12-2026-ES42FSQ6GRHE7GAFGBQQMZYOA4.php"
   ],
   "history": [
-    {
-      "id": "fdgoal-558516-0-1",
-      "type": "event",
-      "title": "Lecce 0 - 1 Atalanta",
-      "message": "⚽ BUUUT ! Atalanta marque.\n\n📊 Lecce 0 - 1 Atalanta\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558516-0-1.png",
-      "date": "2026-11-30T17:43:24.739776+00:00"
-    },
-    {
-      "id": "fdgoal-558516-0-2",
-      "type": "event",
-      "title": "Lecce 0 - 2 Atalanta",
-      "message": "⚽ BUUUT ! Atalanta marque.\n\n📊 Lecce 0 - 2 Atalanta\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558516-0-2.png",
-      "date": "2026-11-30T17:44:36.975612+00:00"
-    },
-    {
-      "id": "fdgoal-558516-1-2",
-      "type": "event",
-      "title": "Lecce 1 - 2 Atalanta",
-      "message": "⚽ BUUUT ! Lecce marque.\n\n📊 Lecce 1 - 2 Atalanta\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558516-1-2.png",
-      "date": "2026-11-30T17:47:00.759633+00:00"
-    },
-    {
-      "id": "fdgoal-558510-0-1",
-      "type": "event",
-      "title": "Cagliari 0 - 1 Milan",
-      "message": "⚽ BUUUT ! Milan marque.\n\n📊 Cagliari 0 - 1 Milan\n🏆 Serie A\n\n#Football #SerieA #Direct",
-      "image": "cards/fdgoal-558510-0-1.png",
-      "date": "2026-11-30T20:01:35.016938+00:00"
-    },
-    {
-      "id": "fixtures-2026-12-01",
-      "type": "fixtures",
-      "title": "Matchs du mardi 1 décembre 2026",
-      "message": "📅 MATCHS DU JOUR – mardi 1 décembre 2026\n\n🕒 20:00 – Coventry City vs Ipswich Town (Premier League)\n\n🔥 Bon match à tous !\n\n#Football",
-      "image": "cards/fixtures-2026-12-01.png",
-      "date": "2026-12-01T00:00:40.402985+00:00"
-    },
-    {
-      "id": "standings-FL1-2026-W49",
-      "type": "standings",
-      "title": "Classement Ligue 1",
-      "message": "📊 Classement Ligue 1 (top 10)\n\n🥇 PSG – 29 pts\n🥈 Paris FC – 23 pts\n🥉 Marseille – 21 pts\n4. Brest – 21 pts\n5. Lille – 21 pts\n6. Nice – 20 pts\n7. Olympique Lyon – 20 pts\n8. Monaco – 20 pts\n9. RC Lens – 17 pts\n10. Toulouse – 17 pts\n\n📌 PSG est en tête avec 29 points en 12 matchs, 6 point(s) d'avance sur Paris FC.\n\n#Football",
-      "image": "cards/standings-FL1-2026-W49.png",
-      "date": "2026-12-01T00:00:49.400159+00:00"
-    },
     {
       "id": "standings-PL-2026-W49",
       "type": "standings",
@@ -2262,6 +2220,56 @@
       "message": "⚽ BUUUT ! Alavés marque.\n\n📊 Alavés 2 - 2 Espanyol\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
       "image": "cards/fdgoal-564770-2-2.png",
       "date": "2026-12-04T22:04:40.628534+00:00"
+    },
+    {
+      "id": "fixtures-2026-12-05",
+      "type": "fixtures",
+      "title": "Matchs du samedi 5 décembre 2026",
+      "message": "📅 MATCHS DU JOUR – samedi 5 décembre 2026\n\n🕒 12:30 – Bristol City vs Swansea (Championship)\n🕒 12:30 – Middlesbrough vs Derby County (Championship)\n🕒 12:30 – Bolton vs Blackburn (Championship)\n🕒 12:30 – Chelsea vs Liverpool (Premier League)\n🕒 12:30 – Watford vs Millwall (Championship)\n🕒 13:00 – Santander vs Deportivo (Primera Division)\n🕒 14:00 – Monza vs Como 1907 (Serie A)\n🕒 14:30 – Augsburg vs 1. FC Köln (Bundesliga)\n🕒 14:30 – Freiburg vs Hoffenheim (Bundesliga)\n🕒 14:30 – Union Berlin vs HSV (Bundesliga)\n🕒 14:30 – Leverkusen vs M'gladbach (Bundesliga)\n🕒 14:30 – RB Leipzig vs Mainz (Bundesliga)\n🕒 15:00 – Bournemouth vs Hull City (Premier League)\n🕒 15:00 – Man United vs Coventry City (Premier League)\n🕒 15:00 – Portsmouth vs West Brom (Championship)\n\n🔥 Bon match à tous !\n\n#Football",
+      "image": "cards/fixtures-2026-12-05.png",
+      "date": "2026-12-05T00:06:07.867859+00:00"
+    },
+    {
+      "id": "result-558812",
+      "type": "score",
+      "title": "Telstar 1 - 1 Groningen",
+      "message": "⏱️ TERMINÉ\n\n⚽ TELSTAR 1 - 1 GRONINGEN\n\n🤝 Match nul\n🏆 Eredivisie · Journée 15\n\n#Football #Eredivisie",
+      "image": "cards/result-558812.png",
+      "date": "2026-12-05T00:06:12.599853+00:00"
+    },
+    {
+      "id": "result-565882",
+      "type": "score",
+      "title": "Bayern 1 - 0 SC Paderborn",
+      "message": "⏱️ TERMINÉ\n\n⚽ BAYERN 1 - 0 SC PADERBORN\n\n✅ Victoire de Bayern\n🏆 Bundesliga · Journée 12\n\n#Football #Bundesliga",
+      "image": "cards/result-565882.png",
+      "date": "2026-12-05T00:06:16.507857+00:00"
+    },
+    {
+      "id": "result-558502",
+      "type": "score",
+      "title": "Bologna 1 - 0 Roma",
+      "message": "⏱️ TERMINÉ\n\n⚽ BOLOGNA 1 - 0 ROMA\n\n✅ Victoire de Bologna\n🏆 Serie A · Journée 14\n\n#Football #SerieA",
+      "image": "cards/result-558502.png",
+      "date": "2026-12-05T00:06:20.857864+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/football/bain-de-foule-et-madjer-ribery-pires-et-payet-enflamment-un-quartier-populaire-de-dakar-02-12-2026-CHLWMWKVRBD7TDK7AQL5A3QLAM.php",
+      "type": "news",
+      "title": "Bain de foule et « Madjer » : Ribéry, Pirès et Payet enflamment un quartier populaire de Dakar",
+      "message": "🚨 Bain de foule et « Madjer » : Ribéry, Pirès et Payet enflamment un quartier populaire de Dakar\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/football/bain-de-foule-et-madjer-ribery-pires-et-payet-enflamment-un-quartier-populaire-de-dakar-02-12-2026-CHLWMWKVRBD7TDK7AQL5A3QLAM.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_football_bain-de-foule-et-madjer-ribery-pi.png",
+      "date": "2026-12-05T00:06:23.941282+00:00"
+    },
+    {
+      "id": "news-https://www.leparisien.fr/sports/mma/sekihara-sest-battu-jusqua-son-dernier-souffle-trois-semaines-apres-un-ko-un-combattant-japonais-de-33-ans-decede-de-ses-blessures-02-12-2026-ES42FSQ6GRHE7GAFGBQQMZYOA4.php",
+      "type": "news",
+      "title": "« Sekihara s’est battu jusqu’à son dernier souffle » : trois semaines après un KO, un combattant japonais de 33 ans décède de ses blessures",
+      "message": "🚨 « Sekihara s’est battu jusqu’à son dernier souffle » : trois semaines après un KO, un combattant japonais de 33 ans décède de ses blessures\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
+      "link": "https://www.leparisien.fr/sports/mma/sekihara-sest-battu-jusqua-son-dernier-souffle-trois-semaines-apres-un-ko-un-combattant-japonais-de-33-ans-decede-de-ses-blessures-02-12-2026-ES42FSQ6GRHE7GAFGBQQMZYOA4.php",
+      "image": "cards/news-https___www_leparisien_fr_sports_mma_sekihara-sest-battu-jusqua-son-dernier.png",
+      "date": "2026-12-05T00:06:27.716121+00:00"
     }
   ],
   "feed_health": {
@@ -3923,5 +3931,6 @@
     }
   ],
   "apif_urgent": "2026-12-04T22:14:35.435569+00:00",
-  "_cap_logged": "2026-12-04"
+  "_cap_logged": "2026-12-04",
+  "_out_logged": true
 }
