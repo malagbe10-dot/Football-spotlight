@@ -594,18 +594,10 @@
     "fdgoal-560674-1-0",
     "fdgoal-565881-1-1",
     "fdgoal-560679-0-1",
-    "fdgoal-558507-2-0"
+    "fdgoal-558507-2-0",
+    "fdgoal-560678-0-1"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/biathlon/biathlon-eric-perrot-signe-la-premiere-victoire-francaise-de-la-saison-sur-le-sprint-de-kontiolahti-29-11-2026-BODSMEZYIRBQZH4EZ3BBP23UGM.php",
-      "type": "news",
-      "title": "Biathlon : « Que du bonheur ! », Éric Perrot signe la première victoire française de la saison en Coupe du monde sur le sprint de Kontiolahti",
-      "message": "🚨 Biathlon : « Que du bonheur ! », Éric Perrot signe la première victoire française de la saison en Coupe du monde sur le sprint de Kontiolahti\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/biathlon/biathlon-eric-perrot-signe-la-premiere-victoire-francaise-de-la-saison-sur-le-sprint-de-kontiolahti-29-11-2026-BODSMEZYIRBQZH4EZ3BBP23UGM.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_biathlon_biathlon-eric-perrot-signe-la-pre.png",
-      "date": "2026-12-02T00:53:54.890096+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/tennis/coupe-davis-2027-on-connait-ladversaire-de-lequipe-de-france-de-gael-monfils-au-premier-tour-une-premiere-depuis-69-ans-29-11-2026-ZV7TX5EPMRH3ZIRIFU2YX2BOTU.php",
       "type": "news",
@@ -2314,6 +2306,14 @@
       "message": "⚽ BUUUT ! Monza marque.\n\n📊 Monza 2 - 0 Como 1907\n🏆 Serie A\n\n#Football #SerieA #Direct",
       "image": "cards/fdgoal-558507-2-0.png",
       "date": "2026-12-05T15:25:17.826180+00:00"
+    },
+    {
+      "id": "fdgoal-560678-0-1",
+      "type": "event",
+      "title": "Bournemouth 0 - 1 Hull City",
+      "message": "⚽ BUUUT ! Hull City marque.\n\n📊 Bournemouth 0 - 1 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560678-0-1.png",
+      "date": "2026-12-05T15:36:40.210041+00:00"
     }
   ],
   "feed_health": {
@@ -2767,7 +2767,7 @@
     ],
     "560678": [
       0,
-      0
+      1
     ],
     "560673": [
       0,
@@ -4109,8 +4109,13 @@
       "h": "Monza",
       "a": "Como 1907",
       "n": 2
+    },
+    {
+      "h": "Bournemouth",
+      "a": "Hull City",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-12-05T15:35:12.439483+00:00",
+  "apif_urgent": "2026-12-05T15:46:34.385692+00:00",
   "_cap_logged": "2026-12-05"
 }
