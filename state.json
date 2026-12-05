@@ -578,27 +578,11 @@
     "news-https://www.leparisien.fr/sports/basket/nba-le-francais-maxime-raynaud-de-retour-mais-battu-avec-les-sacramento-kings-03-12-2026-LKXBQPDFXREXJMPZAVY4VTBRPE.php",
     "news-https://www.leparisien.fr/sports/tennis/je-netais-plus-heureuse-a-ses-cotes-elina-svitolina-revient-en-detail-sur-sa-separation-avec-gael-monfils-03-12-2026-RWFHQDWQPRFNNI4PWSB7B2BMYA.php",
     "news-https://www.leparisien.fr/sports/football/coupe-ditalie-le-but-exceptionnel-de-60-metres-qui-permet-a-une-equipe-de-serie-b-deliminer-come-en-8es-de-finale-03-12-2026-6CXRTXGDWBCBHM7SMJYJDUFIOQ.php",
-    "fdgoal-560676-1-0"
+    "fdgoal-560676-1-0",
+    "fdgoal-564772-1-0",
+    "fdgoal-564772-1-1"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/top-14-le-racing-92-heroique-a-domicile-face-a-pau-le-stade-francais-rejoint-a-la-derniere-minute-28-11-2026-7LSIT6HAWJCUPDHHWZNMIYJCBE.php",
-      "type": "news",
-      "title": "Top 14 : le Racing 92 héroïque à domicile face à Pau, le Stade Français rejoint en fin de match par Vannes",
-      "message": "🚨 Top 14 : le Racing 92 héroïque à domicile face à Pau, le Stade Français rejoint en fin de match par Vannes\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/top-14-le-racing-92-heroique-a-domicile-face-a-pau-le-stade-francais-rejoint-a-la-derniere-minute-28-11-2026-7LSIT6HAWJCUPDHHWZNMIYJCBE.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_top-14-le-racing-92-heroique-a-domic.png",
-      "date": "2026-12-01T03:27:33.443953+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/cest-ca-le-jeu-dont-tout-le-monde-parle-jules-kounde-sattaque-frontalement-au-phenomene-gta-6-28-11-2026-4DCPPK7OUFHODBNO7Y33LWKHJ4.php",
-      "type": "news",
-      "title": "« C’est ça le jeu dont tout le monde parle ? » : Jules Koundé s’attaque frontalement au phénomène GTA 6",
-      "message": "🚨 « C’est ça le jeu dont tout le monde parle ? » : Jules Koundé s’attaque frontalement au phénomène GTA 6\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/cest-ca-le-jeu-dont-tout-le-monde-parle-jules-kounde-sattaque-frontalement-au-phenomene-gta-6-28-11-2026-4DCPPK7OUFHODBNO7Y33LWKHJ4.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_cest-ca-le-jeu-dont-tout-le-monde.png",
-      "date": "2026-12-01T03:27:36.942762+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/ligue-des-champions/psg-as-rome-2-2-le-club-parisien-continue-denqueter-apres-les-accusations-de-racisme-visant-les-supporters-romains-28-11-2026-YADAGDF3VVDMJF2LTIW7BPP7OI.php",
       "type": "news",
@@ -2310,6 +2294,22 @@
       "message": "⚽ BUUUT ! Chelsea marque.\n\n📊 Chelsea 1 - 0 Liverpool\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560676-1-0.png",
       "date": "2026-12-05T12:55:02.885624+00:00"
+    },
+    {
+      "id": "fdgoal-564772-1-0",
+      "type": "event",
+      "title": "Santander 1 - 0 Deportivo",
+      "message": "⚽ BUUUT ! Santander marque.\n\n📊 Santander 1 - 0 Deportivo\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564772-1-0.png",
+      "date": "2026-12-05T13:33:20.321274+00:00"
+    },
+    {
+      "id": "fdgoal-564772-1-1",
+      "type": "event",
+      "title": "Santander 1 - 1 Deportivo",
+      "message": "⚽ BUUUT ! Deportivo marque.\n\n📊 Santander 1 - 1 Deportivo\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
+      "image": "cards/fdgoal-564772-1-1.png",
+      "date": "2026-12-05T13:44:57.008860+00:00"
     }
   ],
   "feed_health": {
@@ -2726,14 +2726,14 @@
       0
     ],
     "564772": [
-      0,
-      0
+      1,
+      1
     ]
   },
   "live_calls": {
     "date": "2026-12-05",
-    "n": 11,
-    "last": "2026-12-05T13:18:46.465388+00:00"
+    "n": 19,
+    "last": "2026-12-05T13:44:51.279789+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3981,8 +3981,18 @@
       "h": "Chelsea",
       "a": "Liverpool",
       "n": 1
+    },
+    {
+      "h": "Santander",
+      "a": "Deportivo",
+      "n": 1
+    },
+    {
+      "h": "Santander",
+      "a": "Deportivo",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-12-05T13:04:40.372232+00:00",
+  "apif_urgent": "2026-12-05T13:54:51.279751+00:00",
   "_cap_logged": "2026-12-04"
 }
