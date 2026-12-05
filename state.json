@@ -610,45 +610,13 @@
     "fdgoal-560674-1-1",
     "fdgoal-559606-0-1",
     "fdgoal-564777-2-0",
-    "fdgoal-560679-1-3"
+    "fdgoal-560679-1-3",
+    "fdgoal-560679-2-3",
+    "fdgoal-560678-1-2",
+    "fdgoal-560673-1-0",
+    "fdgoal-560673-2-0"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/arsenal-a-vraiment-ete-protege-la-colere-de-manchester-city-contre-larbitrage-apres-son-match-nul-contre-les-gunners-29-11-2026-XLTJFIQTIRD7DNAZPFUFZUFAPU.php",
-      "type": "news",
-      "title": "« Arsenal a vraiment été protégé » : la colère de Manchester City contre l’arbitrage après son match nul contre les Gunners",
-      "message": "🚨 « Arsenal a vraiment été protégé » : la colère de Manchester City contre l’arbitrage après son match nul contre les Gunners\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/arsenal-a-vraiment-ete-protege-la-colere-de-manchester-city-contre-larbitrage-apres-son-match-nul-contre-les-gunners-29-11-2026-XLTJFIQTIRD7DNAZPFUFZUFAPU.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_arsenal-a-vraiment-ete-protege-la.png",
-      "date": "2026-12-02T02:19:09.524979+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/lexploit-des-bleus-face-a-lafrique-du-sud-raconte-de-linterieur-cest-un-essai-de-survivants-on-na-pas-voulu-mourir-29-11-2026-VNAG3MVVGNHCTFTN5BSNGAOTJA.php",
-      "type": "news",
-      "title": "L’exploit des Bleus face à l’Afrique du Sud raconté de l’intérieur : « C’est un essai de survivants, on n’a pas voulu mourir »",
-      "message": "🚨 L’exploit des Bleus face à l’Afrique du Sud raconté de l’intérieur : « C’est un essai de survivants, on n’a pas voulu mourir »\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/lexploit-des-bleus-face-a-lafrique-du-sud-raconte-de-linterieur-cest-un-essai-de-survivants-on-na-pas-voulu-mourir-29-11-2026-VNAG3MVVGNHCTFTN5BSNGAOTJA.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_lexploit-des-bleus-face.png",
-      "date": "2026-12-02T02:19:14.048623+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/france-afrique-du-sud-40-34-on-craint-le-pire-pour-louis-bielle-biarrey-une-fracture-du-perone-redoutee-29-11-2026-447Y2H6GCBEKJI5PAPRUUPAKWE.php",
-      "type": "news",
-      "title": "France-Afrique du Sud (40-34) : on craint le pire pour Louis Bielle-Biarrey, une fracture du péroné redoutée",
-      "message": "🚨 France-Afrique du Sud (40-34) : on craint le pire pour Louis Bielle-Biarrey, une fracture du péroné redoutée\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/france-afrique-du-sud-40-34-on-craint-le-pire-pour-louis-bielle-biarrey-une-fracture-du-perone-redoutee-29-11-2026-447Y2H6GCBEKJI5PAPRUUPAKWE.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_france-afrique-du-sud-40-34-on-crain.png",
-      "date": "2026-12-02T02:19:17.799354+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/france-afrique-du-sud-40-34-pleurs-mimes-par-dupont-bousculade-avec-ramos-etzebeth-reproche-aux-bleus-davoir-ete-puerils-29-11-2026-USTWBNTM3ZCC7IGQUFENUUALT4.php",
-      "type": "news",
-      "title": "France-Afrique du Sud (40-34) : « Des images sorties de leur contexte » se défend Dupont après ses pleurs mimés, Etzebeth reproche aux Bleus d’avoir été « puérils »",
-      "message": "🚨 France-Afrique du Sud (40-34) : « Des images sorties de leur contexte » se défend Dupont après ses pleurs mimés, Etzebeth reproche aux Bleus d’avoir été « puérils »\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/france-afrique-du-sud-40-34-pleurs-mimes-par-dupont-bousculade-avec-ramos-etzebeth-reproche-aux-bleus-davoir-ete-puerils-29-11-2026-USTWBNTM3ZCC7IGQUFENUUALT4.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_france-afrique-du-sud-40-34-pleurs-m.png",
-      "date": "2026-12-02T02:48:55.957024+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/un-coup-de-poing-et-un-carton-rouge-des-la-5e-minute-randal-kolo-muani-plombe-la-juventus-mal-en-point-en-championnat-29-11-2026-L2EFGOU2R5CP3GC3NP4FOELUUM.php",
       "type": "news",
@@ -2314,6 +2282,38 @@
       "message": "⚽ BUUUT ! Aston Villa marque.\n\n📊 Aston Villa 1 - 3 Crystal Palace\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
       "image": "cards/fdgoal-560679-1-3.png",
       "date": "2026-12-05T16:44:16.333287+00:00"
+    },
+    {
+      "id": "fdgoal-560679-2-3",
+      "type": "event",
+      "title": "Aston Villa 2 - 3 Crystal Palace",
+      "message": "⚽ BUUUT ! Aston Villa marque.\n\n📊 Aston Villa 2 - 3 Crystal Palace\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560679-2-3.png",
+      "date": "2026-12-05T16:47:53.346405+00:00"
+    },
+    {
+      "id": "fdgoal-560678-1-2",
+      "type": "event",
+      "title": "Bournemouth 1 - 2 Hull City",
+      "message": "⚽ BUUUT ! Bournemouth marque.\n\n📊 Bournemouth 1 - 2 Hull City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560678-1-2.png",
+      "date": "2026-12-05T16:51:54.394314+00:00"
+    },
+    {
+      "id": "fdgoal-560673-1-0",
+      "type": "event",
+      "title": "Man United 1 - 0 Coventry City",
+      "message": "⚽ BUUUT ! Man United marque.\n\n📊 Man United 1 - 0 Coventry City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560673-1-0.png",
+      "date": "2026-12-05T16:51:59.802655+00:00"
+    },
+    {
+      "id": "fdgoal-560673-2-0",
+      "type": "event",
+      "title": "Man United 2 - 0 Coventry City",
+      "message": "⚽ BUUUT ! Man United marque.\n\n📊 Man United 2 - 0 Coventry City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560673-2-0.png",
+      "date": "2026-12-05T16:54:23.966826+00:00"
     }
   ],
   "feed_health": {
@@ -2758,7 +2758,7 @@
       1
     ],
     "560679": [
-      1,
+      2,
       3
     ],
     "560674": [
@@ -2766,11 +2766,11 @@
       1
     ],
     "560678": [
-      0,
+      1,
       2
     ],
     "560673": [
-      0,
+      2,
       0
     ],
     "564777": [
@@ -4193,8 +4193,28 @@
       "h": "Aston Villa",
       "a": "Crystal Palace",
       "n": 4
+    },
+    {
+      "h": "Aston Villa",
+      "a": "Crystal Palace",
+      "n": 5
+    },
+    {
+      "h": "Bournemouth",
+      "a": "Hull City",
+      "n": 3
+    },
+    {
+      "h": "Man United",
+      "a": "Coventry City",
+      "n": 1
+    },
+    {
+      "h": "Man United",
+      "a": "Coventry City",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-12-05T16:54:10.744501+00:00",
+  "apif_urgent": "2026-12-05T17:04:18.631671+00:00",
   "_cap_logged": "2026-12-05"
 }
