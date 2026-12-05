@@ -622,18 +622,10 @@
     "fdgoal-560673-3-0",
     "fdgoal-558501-1-1",
     "fdgoal-558501-2-1",
-    "fdgoal-558501-3-1"
+    "fdgoal-558501-3-1",
+    "fdgoal-559606-1-1"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/natation/moins-de-pression-plus-de-vitesse-et-de-plaisir-a-quoi-ca-sert-les-mondiaux-de-natation-en-petit-bassin-30-11-2026-ILISSY6AFJGO3BYXMPYXHU6KWI.php",
-      "type": "news",
-      "title": "Moins de pression, plus de vitesse et de plaisir : à quoi ça sert, les Mondiaux de natation en petit bassin ?",
-      "message": "🚨 Moins de pression, plus de vitesse et de plaisir : à quoi ça sert, les Mondiaux de natation en petit bassin ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/natation/moins-de-pression-plus-de-vitesse-et-de-plaisir-a-quoi-ca-sert-les-mondiaux-de-natation-en-petit-bassin-30-11-2026-ILISSY6AFJGO3BYXMPYXHU6KWI.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_natation_moins-de-pression-plus-de-vitesse.png",
-      "date": "2026-12-02T03:19:26.300436+00:00"
-    },
     {
       "id": "fdgoal-564855-0-1",
       "type": "event",
@@ -2314,6 +2306,14 @@
       "message": "⚽ BUUUT ! Frosinone marque.\n\n📊 Frosinone 3 - 1 Inter\n🏆 Serie A\n\n#Football #SerieA #Direct",
       "image": "cards/fdgoal-558501-3-1.png",
       "date": "2026-12-05T17:36:51.571899+00:00"
+    },
+    {
+      "id": "fdgoal-559606-1-1",
+      "type": "event",
+      "title": "Lille 1 - 1 Auxerre",
+      "message": "⚽ BUUUT ! Lille marque.\n\n📊 Lille 1 - 1 Auxerre\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559606-1-1.png",
+      "date": "2026-12-05T17:49:41.535114+00:00"
     }
   ],
   "feed_health": {
@@ -2778,7 +2778,7 @@
       1
     ],
     "559606": [
-      0,
+      1,
       1
     ],
     "558501": [
@@ -4265,8 +4265,13 @@
       "h": "Frosinone",
       "a": "Inter",
       "n": 4
+    },
+    {
+      "h": "Lille",
+      "a": "Auxerre",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-12-05T17:46:46.183059+00:00",
+  "apif_urgent": "2026-12-05T17:59:36.010702+00:00",
   "_cap_logged": "2026-12-05"
 }
