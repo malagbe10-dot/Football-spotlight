@@ -634,17 +634,10 @@
     "fdgoal-564776-2-0",
     "fdgoal-565878-2-1",
     "fdgoal-564776-2-1",
-    "fdgoal-564776-3-1"
+    "fdgoal-564776-3-1",
+    "fdgoal-559604-0-1"
   ],
   "history": [
-    {
-      "id": "fdgoal-560665-0-1",
-      "type": "event",
-      "title": "Chelsea 0 - 1 Crystal Palace",
-      "message": "⚽ BUUUT ! Crystal Palace marque.\n\n📊 Chelsea 0 - 1 Crystal Palace\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
-      "image": "cards/fdgoal-560665-0-1.png",
-      "date": "2026-12-02T20:42:51.797871+00:00"
-    },
     {
       "id": "fdgoal-560667-0-1",
       "type": "event",
@@ -2325,6 +2318,14 @@
       "message": "⚽ BUUUT ! Villarreal marque.\n\n📊 Villarreal 3 - 1 Real Sociedad\n🏆 Primera Division\n\n#Football #PrimeraDivision #Direct",
       "image": "cards/fdgoal-564776-3-1.png",
       "date": "2026-12-05T19:21:10.282509+00:00"
+    },
+    {
+      "id": "fdgoal-559604-0-1",
+      "type": "event",
+      "title": "Monaco 0 - 1 Angers SCO",
+      "message": "⚽ BUUUT ! Angers SCO marque.\n\n📊 Monaco 0 - 1 Angers SCO\n🏆 Ligue 1\n\n#Football #Ligue1 #Direct",
+      "image": "cards/fdgoal-559604-0-1.png",
+      "date": "2026-12-05T19:56:36.664494+00:00"
     }
   ],
   "feed_health": {
@@ -2807,6 +2808,26 @@
     "565878": [
       2,
       1
+    ],
+    "559604": [
+      0,
+      1
+    ],
+    "558508": [
+      0,
+      0
+    ],
+    "559611": [
+      0,
+      0
+    ],
+    "559605": [
+      0,
+      0
+    ],
+    "559610": [
+      0,
+      0
     ]
   },
   "live_calls": {
@@ -2826,11 +2847,6 @@
     1635731
   ],
   "goal_keys": [
-    {
-      "h": "RB Leipzig",
-      "a": "RC Lens",
-      "n": 1
-    },
     {
       "h": "Arsenal",
       "a": "Borussia Dortmund",
@@ -4325,8 +4341,13 @@
       "h": "Villarreal",
       "a": "Real Sociedad",
       "n": 4
+    },
+    {
+      "h": "Monaco",
+      "a": "Angers SCO",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-12-05T19:31:05.041352+00:00",
+  "apif_urgent": "2026-12-05T20:06:31.663085+00:00",
   "_cap_logged": "2026-12-05"
 }
