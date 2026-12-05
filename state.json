@@ -588,36 +588,12 @@
     "fdgoal-565879-0-1",
     "fdgoal-565877-0-1",
     "fdgoal-565879-1-1",
-    "fdgoal-565875-0-1"
+    "fdgoal-565875-0-1",
+    "fdgoal-565875-1-1",
+    "fdgoal-565881-1-0",
+    "fdgoal-560674-1-0"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/psg/ce-nest-pas-normal-face-a-lorient-warren-zaire-emery-a-pulverise-un-incroyable-record-de-precocite-datant-de-38-ans-29-11-2026-73DPVD6VOBFXTE6JMOONDA2B2Q.php",
-      "type": "news",
-      "title": "« Ce n’est pas normal » : face à Lorient, Warren Zaïre-Emery a pulvérisé un incroyable record de précocité datant de 38 ans",
-      "message": "🚨 « Ce n’est pas normal » : face à Lorient, Warren Zaïre-Emery a pulvérisé un incroyable record de précocité datant de 38 ans\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/psg/ce-nest-pas-normal-face-a-lorient-warren-zaire-emery-a-pulverise-un-incroyable-record-de-precocite-datant-de-38-ans-29-11-2026-73DPVD6VOBFXTE6JMOONDA2B2Q.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_psg_ce-nest-pas-normal-face-a-lor.png",
-      "date": "2026-12-02T00:23:56.509976+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/football-quand-marcus-thuram-celebre-son-but-avec-milan-en-rendant-hommage-a-lucia-de-gta-6-29-11-2026-XLZK7AT7FFDNNMSNDOESUYNWBI.php",
-      "type": "news",
-      "title": "Football : quand Marcus Thuram célèbre son but avec Milan en rendant hommage à… Lucia de GTA 6",
-      "message": "🚨 Football : quand Marcus Thuram célèbre son but avec Milan en rendant hommage à… Lucia de GTA 6\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/football-quand-marcus-thuram-celebre-son-but-avec-milan-en-rendant-hommage-a-lucia-de-gta-6-29-11-2026-XLZK7AT7FFDNNMSNDOESUYNWBI.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_football-quand-marcus-thuram-cele.png",
-      "date": "2026-12-02T00:53:37.926074+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/je-suis-un-observateur-privilegie-je-vis-des-choses-irreelles-le-photographe-du-xv-de-france-devoile-les-coulisses-du-rugby-29-11-2026-AX56X3LGEZCK7PH2P4Y3NMP6PM.php",
-      "type": "news",
-      "title": "« Je suis un observateur privilégié, je vis des choses irréelles » : le photographe du XV de France dévoile les coulisses du rugby",
-      "message": "🚨 « Je suis un observateur privilégié, je vis des choses irréelles » : le photographe du XV de France dévoile les coulisses du rugby\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/je-suis-un-observateur-privilegie-je-vis-des-choses-irreelles-le-photographe-du-xv-de-france-devoile-les-coulisses-du-rugby-29-11-2026-AX56X3LGEZCK7PH2P4Y3NMP6PM.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_je-suis-un-observateur-.png",
-      "date": "2026-12-02T00:53:41.446648+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/formule-1/quest-ce-qui-est-le-plus-dangereux-quand-le-president-de-la-fia-provoque-la-gene-de-russell-et-norris-en-evoquant-la-securite-au-qatar-29-11-2026-2COYMZDV4JBPZIDK7X34VU3C6Y.php",
       "type": "news",
@@ -2314,6 +2290,30 @@
       "message": "⚽ BUUUT ! HSV marque.\n\n📊 Union Berlin 0 - 1 HSV\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
       "image": "cards/fdgoal-565875-0-1.png",
       "date": "2026-12-05T14:54:23.885241+00:00"
+    },
+    {
+      "id": "fdgoal-565875-1-1",
+      "type": "event",
+      "title": "Union Berlin 1 - 1 HSV",
+      "message": "⚽ BUUUT ! Union Berlin marque.\n\n📊 Union Berlin 1 - 1 HSV\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565875-1-1.png",
+      "date": "2026-12-05T14:56:50.638521+00:00"
+    },
+    {
+      "id": "fdgoal-565881-1-0",
+      "type": "event",
+      "title": "Freiburg 1 - 0 Hoffenheim",
+      "message": "⚽ BUUUT ! Freiburg marque.\n\n📊 Freiburg 1 - 0 Hoffenheim\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565881-1-0.png",
+      "date": "2026-12-05T15:03:21.075839+00:00"
+    },
+    {
+      "id": "fdgoal-560674-1-0",
+      "type": "event",
+      "title": "Leeds United 1 - 0 Ipswich Town",
+      "message": "⚽ BUUUT ! Leeds United marque.\n\n📊 Leeds United 1 - 0 Ipswich Town\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560674-1-0.png",
+      "date": "2026-12-05T15:10:57.450263+00:00"
     }
   ],
   "feed_health": {
@@ -2738,7 +2738,7 @@
       0
     ],
     "565875": [
-      0,
+      1,
       1
     ],
     "565879": [
@@ -2746,7 +2746,7 @@
       1
     ],
     "565881": [
-      0,
+      1,
       0
     ],
     "565883": [
@@ -2756,12 +2756,28 @@
     "565877": [
       0,
       1
+    ],
+    "560679": [
+      0,
+      0
+    ],
+    "560674": [
+      1,
+      0
+    ],
+    "560678": [
+      0,
+      0
+    ],
+    "560673": [
+      0,
+      0
     ]
   },
   "live_calls": {
     "date": "2026-12-05",
-    "n": 53,
-    "last": "2026-12-05T14:54:18.481773+00:00"
+    "n": 63,
+    "last": "2026-12-05T15:10:26.580302+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -4059,8 +4075,23 @@
       "h": "Union Berlin",
       "a": "HSV",
       "n": 1
+    },
+    {
+      "h": "Union Berlin",
+      "a": "HSV",
+      "n": 2
+    },
+    {
+      "h": "Freiburg",
+      "a": "Hoffenheim",
+      "n": 1
+    },
+    {
+      "h": "Leeds United",
+      "a": "Ipswich Town",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-12-05T15:04:18.481734+00:00",
+  "apif_urgent": "2026-12-05T15:20:52.097979+00:00",
   "_cap_logged": "2026-12-04"
 }
