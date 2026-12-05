@@ -618,27 +618,11 @@
     "fdgoal-560674-2-1",
     "fdgoal-560679-3-3",
     "fdgoal-564777-2-1",
-    "fdgoal-558501-1-0"
+    "fdgoal-558501-1-0",
+    "fdgoal-560673-3-0",
+    "fdgoal-558501-1-1"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/un-total-important-la-joie-de-neymar-qui-franchit-la-barre-des-500-buts-en-carriere-apres-un-double-avec-santos-au-bresil-30-11-2026-DO2C5A5ZSJAHBCYEMJRFOV53KE.php",
-      "type": "news",
-      "title": "« Un total important » : la joie de Neymar qui franchit la barre des 500 buts en carrière, après un doublé avec Santos au Brésil",
-      "message": "🚨 « Un total important » : la joie de Neymar qui franchit la barre des 500 buts en carrière, après un doublé avec Santos au Brésil\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/un-total-important-la-joie-de-neymar-qui-franchit-la-barre-des-500-buts-en-carriere-apres-un-double-avec-santos-au-bresil-30-11-2026-DO2C5A5ZSJAHBCYEMJRFOV53KE.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_un-total-important-la-joie-de-ney.png",
-      "date": "2026-12-02T02:49:16.558494+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/xv-de-france/hakuna-matata-match-de-fou-et-selfies-de-dupont-dans-les-coulisses-du-sacre-du-xv-de-france-contre-les-springboks-30-11-2026-OYLN3DH2Y5D7RNZSARUK7FZ6UA.php",
-      "type": "news",
-      "title": "« Hakuna Matata », « match de fou » et selfies de Dupont : dans les coulisses du sacre du XV de France contre les Springboks",
-      "message": "🚨 « Hakuna Matata », « match de fou » et selfies de Dupont : dans les coulisses du sacre du XV de France contre les Springboks\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/xv-de-france/hakuna-matata-match-de-fou-et-selfies-de-dupont-dans-les-coulisses-du-sacre-du-xv-de-france-contre-les-springboks-30-11-2026-OYLN3DH2Y5D7RNZSARUK7FZ6UA.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_xv-de-france_hakuna-matata-match-de-.png",
-      "date": "2026-12-02T03:19:12.310043+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/ligue-1/un-vol-le-directeur-sportif-de-lolympique-lyonnais-sen-prend-a-larbitrage-apres-la-defaite-contre-monaco-30-11-2026-FW4GLJ2BFVHHRGWKQ2RGYKKRDQ.php",
       "type": "news",
@@ -2314,6 +2298,22 @@
       "message": "⚽ BUUUT ! Frosinone marque.\n\n📊 Frosinone 1 - 0 Inter\n🏆 Serie A\n\n#Football #SerieA #Direct",
       "image": "cards/fdgoal-558501-1-0.png",
       "date": "2026-12-05T17:10:41.526061+00:00"
+    },
+    {
+      "id": "fdgoal-560673-3-0",
+      "type": "event",
+      "title": "Man United 3 - 0 Coventry City",
+      "message": "⚽ BUUUT ! Man United marque.\n\n📊 Man United 3 - 0 Coventry City\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560673-3-0.png",
+      "date": "2026-12-05T17:14:46.655525+00:00"
+    },
+    {
+      "id": "fdgoal-558501-1-1",
+      "type": "event",
+      "title": "Frosinone 1 - 1 Inter",
+      "message": "⚽ BUUUT ! Inter marque.\n\n📊 Frosinone 1 - 1 Inter\n🏆 Serie A\n\n#Football #SerieA #Direct",
+      "image": "cards/fdgoal-558501-1-1.png",
+      "date": "2026-12-05T17:17:11.372365+00:00"
     }
   ],
   "feed_health": {
@@ -2770,7 +2770,7 @@
       2
     ],
     "560673": [
-      2,
+      3,
       0
     ],
     "564777": [
@@ -2783,7 +2783,7 @@
     ],
     "558501": [
       1,
-      0
+      1
     ]
   },
   "live_calls": {
@@ -4237,8 +4237,18 @@
       "h": "Frosinone",
       "a": "Inter",
       "n": 1
+    },
+    {
+      "h": "Man United",
+      "a": "Coventry City",
+      "n": 3
+    },
+    {
+      "h": "Frosinone",
+      "a": "Inter",
+      "n": 2
     }
   ],
-  "apif_urgent": "2026-12-05T17:20:36.412062+00:00",
+  "apif_urgent": "2026-12-05T17:27:06.112431+00:00",
   "_cap_logged": "2026-12-05"
 }
