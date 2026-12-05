@@ -599,36 +599,12 @@
     "fdgoal-560679-0-2",
     "fdgoal-564777-1-0",
     "fdgoal-560679-0-3",
-    "fdgoal-565883-1-0"
+    "fdgoal-565883-1-0",
+    "fdgoal-565877-1-1",
+    "fdgoal-565879-1-2",
+    "fdgoal-565879-1-3"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/direct-france-afrique-du-sud-suivez-la-finale-de-reve-du-championnat-des-nations-avec-les-bleus-en-quete-dun-nouvel-exploit-29-11-2026-TXYJJUPJRRHPFIDTI3UJW647IQ.php",
-      "type": "news",
-      "title": "France-Afrique du Sud (40-34) : revivez le succès des Bleus, vainqueurs du Championnat des Nations au bout du suspense",
-      "message": "🚨 France-Afrique du Sud (40-34) : revivez le succès des Bleus, vainqueurs du Championnat des Nations au bout du suspense\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/direct-france-afrique-du-sud-suivez-la-finale-de-reve-du-championnat-des-nations-avec-les-bleus-en-quete-dun-nouvel-exploit-29-11-2026-TXYJJUPJRRHPFIDTI3UJW647IQ.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_direct-france-afrique-du-sud-suivez-.png",
-      "date": "2026-12-02T01:23:57.135809+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/je-nai-pas-apprecie-sa-facon-de-travailler-rayan-cherki-ecarte-par-son-entraineur-pour-le-choc-entre-arsenal-et-manchester-city-29-11-2026-DULDY4C7ZJAX7K5BALVF65SSIA.php",
-      "type": "news",
-      "title": "« Je n’ai pas apprécié sa façon de travailler » : Rayan Cherki écarté par son entraîneur pour le choc entre Arsenal et Manchester City",
-      "message": "🚨 « Je n’ai pas apprécié sa façon de travailler » : Rayan Cherki écarté par son entraîneur pour le choc entre Arsenal et Manchester City\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/je-nai-pas-apprecie-sa-facon-de-travailler-rayan-cherki-ecarte-par-son-entraineur-pour-le-choc-entre-arsenal-et-manchester-city-29-11-2026-DULDY4C7ZJAX7K5BALVF65SSIA.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_je-nai-pas-apprecie-sa-facon-de-t.png",
-      "date": "2026-12-02T01:24:00.277764+00:00"
-    },
-    {
-      "id": "news-https://www.leparisien.fr/sports/rugby/france-afrique-du-sud-pourquoi-lessai-dantoine-dupont-a-t-il-ete-refuse-en-debut-de-match-29-11-2026-VGUFUPO3RRERDPOPCPC6IDBF7Q.php",
-      "type": "news",
-      "title": "France-Afrique du Sud : pourquoi l’essai d’Antoine Dupont a-t-il été refusé en début de match ?",
-      "message": "🚨 France-Afrique du Sud : pourquoi l’essai d’Antoine Dupont a-t-il été refusé en début de match ?\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/rugby/france-afrique-du-sud-pourquoi-lessai-dantoine-dupont-a-t-il-ete-refuse-en-debut-de-match-29-11-2026-VGUFUPO3RRERDPOPCPC6IDBF7Q.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_rugby_france-afrique-du-sud-pourquoi-lessa.png",
-      "date": "2026-12-02T01:48:57.085672+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/football/psg/ce-qui-ne-te-tue-pas-doit-te-rendre-plus-fort-face-a-la-maladie-luis-campos-mene-un-combat-personnel-sans-decrocher-du-psg-29-11-2026-RPJAAL43ONERNGMYPL2HPMVH2Q.php",
       "type": "news",
@@ -2314,6 +2290,30 @@
       "message": "⚽ BUUUT ! Augsburg marque.\n\n📊 Augsburg 1 - 0 1. FC Köln\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
       "image": "cards/fdgoal-565883-1-0.png",
       "date": "2026-12-05T16:09:56.926810+00:00"
+    },
+    {
+      "id": "fdgoal-565877-1-1",
+      "type": "event",
+      "title": "Leverkusen 1 - 1 M'gladbach",
+      "message": "⚽ BUUUT ! Leverkusen marque.\n\n📊 Leverkusen 1 - 1 M'gladbach\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565877-1-1.png",
+      "date": "2026-12-05T16:13:47.886634+00:00"
+    },
+    {
+      "id": "fdgoal-565879-1-2",
+      "type": "event",
+      "title": "RB Leipzig 1 - 2 Mainz",
+      "message": "⚽ BUUUT ! Mainz marque.\n\n📊 RB Leipzig 1 - 2 Mainz\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565879-1-2.png",
+      "date": "2026-12-05T16:18:48.533734+00:00"
+    },
+    {
+      "id": "fdgoal-565879-1-3",
+      "type": "event",
+      "title": "RB Leipzig 1 - 3 Mainz",
+      "message": "⚽ BUUUT ! Mainz marque.\n\n📊 RB Leipzig 1 - 3 Mainz\n🏆 Bundesliga\n\n#Football #Bundesliga #Direct",
+      "image": "cards/fdgoal-565879-1-3.png",
+      "date": "2026-12-05T16:21:14.096768+00:00"
     }
   ],
   "feed_health": {
@@ -2743,7 +2743,7 @@
     ],
     "565879": [
       1,
-      1
+      3
     ],
     "565881": [
       1,
@@ -2754,7 +2754,7 @@
       0
     ],
     "565877": [
-      0,
+      1,
       1
     ],
     "560679": [
@@ -2775,6 +2775,10 @@
     ],
     "564777": [
       1,
+      0
+    ],
+    "559606": [
+      0,
       0
     ]
   },
@@ -4134,8 +4138,23 @@
       "h": "Augsburg",
       "a": "1. FC Köln",
       "n": 1
+    },
+    {
+      "h": "Leverkusen",
+      "a": "M'gladbach",
+      "n": 2
+    },
+    {
+      "h": "RB Leipzig",
+      "a": "Mainz",
+      "n": 3
+    },
+    {
+      "h": "RB Leipzig",
+      "a": "Mainz",
+      "n": 4
     }
   ],
-  "apif_urgent": "2026-12-05T16:19:51.064569+00:00",
+  "apif_urgent": "2026-12-05T16:31:07.555626+00:00",
   "_cap_logged": "2026-12-05"
 }
