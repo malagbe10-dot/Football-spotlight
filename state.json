@@ -577,18 +577,10 @@
     "news-https://www.leparisien.fr/sports/running/marathon-de-paris-2027-des-champs-elysees-a-letoile-decouvrez-la-carte-du-nouveau-parcours-03-12-2026-3SYKLD5N2ZF6NLUTKYBQ6QFTXU.php",
     "news-https://www.leparisien.fr/sports/basket/nba-le-francais-maxime-raynaud-de-retour-mais-battu-avec-les-sacramento-kings-03-12-2026-LKXBQPDFXREXJMPZAVY4VTBRPE.php",
     "news-https://www.leparisien.fr/sports/tennis/je-netais-plus-heureuse-a-ses-cotes-elina-svitolina-revient-en-detail-sur-sa-separation-avec-gael-monfils-03-12-2026-RWFHQDWQPRFNNI4PWSB7B2BMYA.php",
-    "news-https://www.leparisien.fr/sports/football/coupe-ditalie-le-but-exceptionnel-de-60-metres-qui-permet-a-une-equipe-de-serie-b-deliminer-come-en-8es-de-finale-03-12-2026-6CXRTXGDWBCBHM7SMJYJDUFIOQ.php"
+    "news-https://www.leparisien.fr/sports/football/coupe-ditalie-le-but-exceptionnel-de-60-metres-qui-permet-a-une-equipe-de-serie-b-deliminer-come-en-8es-de-finale-03-12-2026-6CXRTXGDWBCBHM7SMJYJDUFIOQ.php",
+    "fdgoal-560676-1-0"
   ],
   "history": [
-    {
-      "id": "news-https://www.leparisien.fr/sports/football/equipe-de-france-feminine/cest-naturel-pour-moi-daller-vers-les-filles-griedge-mbock-la-capitaine-psychologue-des-bleues-aux-100-selections-28-11-2026-RLAXLNRPNJHCZBZA4HPX2IWWSI.php",
-      "type": "news",
-      "title": "« C’est naturel pour moi d’aller vers les filles » : Griedge Mbock, la capitaine-psychologue des Bleues aux 100 sélections",
-      "message": "🚨 « C’est naturel pour moi d’aller vers les filles » : Griedge Mbock, la capitaine-psychologue des Bleues aux 100 sélections\n\n📰 Source : Le Parisien Sport\n\n#Football #Actu",
-      "link": "https://www.leparisien.fr/sports/football/equipe-de-france-feminine/cest-naturel-pour-moi-daller-vers-les-filles-griedge-mbock-la-capitaine-psychologue-des-bleues-aux-100-selections-28-11-2026-RLAXLNRPNJHCZBZA4HPX2IWWSI.php",
-      "image": "cards/news-https___www_leparisien_fr_sports_football_equipe-de-france-feminine_cest-na.png",
-      "date": "2026-12-01T03:27:29.978631+00:00"
-    },
     {
       "id": "news-https://www.leparisien.fr/sports/rugby/top-14-le-racing-92-heroique-a-domicile-face-a-pau-le-stade-francais-rejoint-a-la-derniere-minute-28-11-2026-7LSIT6HAWJCUPDHHWZNMIYJCBE.php",
       "type": "news",
@@ -2310,6 +2302,14 @@
       "link": "https://www.leparisien.fr/sports/football/coupe-ditalie-le-but-exceptionnel-de-60-metres-qui-permet-a-une-equipe-de-serie-b-deliminer-come-en-8es-de-finale-03-12-2026-6CXRTXGDWBCBHM7SMJYJDUFIOQ.php",
       "image": "cards/news-https___www_leparisien_fr_sports_football_coupe-ditalie-le-but-exceptionnel.png",
       "date": "2026-12-05T03:10:16.439958+00:00"
+    },
+    {
+      "id": "fdgoal-560676-1-0",
+      "type": "event",
+      "title": "Chelsea 1 - 0 Liverpool",
+      "message": "⚽ BUUUT ! Chelsea marque.\n\n📊 Chelsea 1 - 0 Liverpool\n🏆 Premier League\n\n#Football #PremierLeague #Direct",
+      "image": "cards/fdgoal-560676-1-0.png",
+      "date": "2026-12-05T12:55:02.885624+00:00"
     }
   ],
   "feed_health": {
@@ -2722,14 +2722,14 @@
       0
     ],
     "560676": [
-      0,
+      1,
       0
     ]
   },
   "live_calls": {
     "date": "2026-12-05",
-    "n": 3,
-    "last": "2026-12-05T12:29:23.167350+00:00"
+    "n": 4,
+    "last": "2026-12-05T12:54:40.372275+00:00"
   },
   "live_fixtures": [
     1635641,
@@ -3972,8 +3972,13 @@
       "h": "Alavés",
       "a": "Espanyol",
       "n": 4
+    },
+    {
+      "h": "Chelsea",
+      "a": "Liverpool",
+      "n": 1
     }
   ],
-  "apif_urgent": "2026-12-04T22:14:35.435569+00:00",
+  "apif_urgent": "2026-12-05T13:04:40.372232+00:00",
   "_cap_logged": "2026-12-04"
 }
